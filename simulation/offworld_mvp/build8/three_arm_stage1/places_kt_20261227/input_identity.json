@@ -1,0 +1,38 @@
+{
+  "authored_ownership_sha256": "2114b864e5396b8c085942518e692f4fb4e1def98f705466522d4bb1095596e2",
+  "authored_scenario_sha256": "4c239140baf13c30791716aca27d05ae6898961a0fd62ef9616653c088ac9c8d",
+  "base_scenario_sha256": "0e761d2ff122c6ea48510a337b3ae79c0bd707fa371fccb2ba65e93d5243c34c",
+  "baseline_commit": "1a0370157843c78ab65ccfc1b70f368112be5007",
+  "baseline_input_hash": "016f208b5f3e8b89cec44d7a91add7ea80450e0c03c8406bbf8cf8d2465ec5c7",
+  "cases": [
+    {
+      "annual_inflow": "1000",
+      "conversion": true,
+      "mission_type": "rendezvous",
+      "name": "share_1_price_x1_sales_4",
+      "price_multiplier": "1",
+      "refill_share": "1"
+    }
+  ],
+  "family_table_sha256": "c2cf5c3d382211044fc3e1621612087a74ab8306c89a38620f53a40923cf006b",
+  "price_table_sha256": "49fbd0f1015268d24e931b9e1d7083cb8a0cd3f6c02a4942a130d0885695922f",
+  "return_routing": {
+    "('resource_export_to_earth_buyer', 'financier')": [
+      "financier_claim_account",
+      0
+    ],
+    "('resource_export_to_earth_buyer', 'private_company')": [
+      "company_funds",
+      0
+    ],
+    "('resource_export_to_earth_buyer', 'public_agency')": [
+      "country_treasury",
+      3
+    ]
+  },
+  "run_identity_sha256": "847d702714d7bbdfe9079fce8730f92afad8a1b4464dbfbb49ec36125234b6bb",
+  "world_db_before_sha256": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "world_id": "BUILD7-PERMANENT-RUNTIME-20261009-A",
+  "world_realization_digest": "af69471c2d44ccd1a5bc62cb22db3bf8f992db602c1ca20d66cf7967642dc2b5",
+  "world_scenario_id": "a1b3eb6e-567a-5345-8420-05406459b013"
+}

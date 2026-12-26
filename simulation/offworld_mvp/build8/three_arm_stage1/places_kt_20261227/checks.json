@@ -1,0 +1,2045 @@
+{
+  "assets": 56,
+  "assets_by_family": {
+    "METALS": 26,
+    "ORGANICS": 3,
+    "SILICATES": 1,
+    "VOLATILES": 26
+  },
+  "assets_by_owner_type": {
+    "private_company": 27,
+    "public_agency": 29
+  },
+  "assets_missing_from_table": [],
+  "baseline_input_hash": "016f208b5f3e8b89cec44d7a91add7ea80450e0c03c8406bbf8cf8d2465ec5c7",
+  "bodies_added": [],
+  "bodies_pursued_by_family": {
+    "METALS": 26,
+    "ORGANICS": 3,
+    "SILICATES": 1,
+    "VOLATILES": 26
+  },
+  "bodies_pursued_highest_found_price": 56,
+  "bodies_pursued_highest_table_price": 26,
+  "bodies_removed": [
+    "VENUS"
+  ],
+  "bodies_retained_changed": [
+    "APOPHIS",
+    "ARIEL",
+    "ASTEROID_6178",
+    "BENNU",
+    "BORRELLY",
+    "BRAILLE",
+    "DAVIDA",
+    "DEIMOS",
+    "DIDYMOS",
+    "DINKINESH",
+    "DIONE",
+    "DONALDJOHANSON",
+    "EUROPA",
+    "EURYBATES",
+    "GANYMEDE",
+    "GASPRA",
+    "HARTLEY2",
+    "HYGIEA",
+    "IDA",
+    "INTERAMNIA",
+    "ITOKAWA",
+    "JUNO",
+    "KLEOPATRA",
+    "LUTETIA",
+    "MARS",
+    "MATHILDE",
+    "MERCURY",
+    "MIMAS",
+    "OBERON",
+    "ORUS",
+    "PALLAS",
+    "PATROCLUS",
+    "PHOBOS",
+    "PSYCHE",
+    "RHEA",
+    "RYUGU",
+    "STEINS",
+    "TEMPEL1",
+    "THEMIS",
+    "TITAN",
+    "TOUTATIS",
+    "VESTA",
+    "WILD2"
+  ],
+  "bodies_studied": 90,
+  "bodies_with_asset": 56,
+  "bodies_with_family_found": {
+    "METALS": 36,
+    "ORGANICS": 46,
+    "SILICATES": 52,
+    "VOLATILES": 75
+  },
+  "bodies_with_multiple_families": 72,
+  "bodies_without_assets": [
+    "ARROKOTH",
+    "ATLAS3I",
+    "BORISOV",
+    "CHARON",
+    "CHIRON",
+    "COMET_HALLEY",
+    "DACTYL",
+    "ERIS",
+    "GONGGONG",
+    "HAUMEA",
+    "HYDRA",
+    "HYPERION",
+    "IXION",
+    "KERBEROS",
+    "MAKEMAKE",
+    "MIRANDA",
+    "MS4",
+    "NEREID",
+    "NIX",
+    "ORCUS",
+    "OUMUAMUA",
+    "PLUTO",
+    "PROTEUS",
+    "QUAOAR",
+    "SALACIA",
+    "SEDNA",
+    "SELAM",
+    "STYX",
+    "SWIFTTUTTLE",
+    "TITANIA",
+    "TRITON",
+    "UMBRIEL",
+    "VARUNA",
+    "VENUS"
+  ],
+  "body_catalog_count": 90,
+  "body_changes": {
+    "APOPHIS": {
+      "family_pursued": {
+        "new": "SILICATES",
+        "old": "VOLATILES"
+      }
+    },
+    "ARIEL": {
+      "owner": {
+        "new": "Blue Origin",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "ASTEROID_6178": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "BENNU": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "BORRELLY": {
+      "owner": {
+        "new": "Interlune",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      },
+      "year_commissioned": {
+        "new": 2063,
+        "old": 2064
+      }
+    },
+    "BRAILLE": {
+      "owner": {
+        "new": "Isar Aerospace",
+        "old": "STATE:DEU"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "DAVIDA": {
+      "family_pursued": {
+        "new": "ORGANICS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "SpaceX",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "DEIMOS": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Starlab",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "DIDYMOS": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "ispace",
+        "old": "STATE:JPN"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "DINKINESH": {
+      "family_pursued": {
+        "new": "ORGANICS",
+        "old": "VOLATILES"
+      }
+    },
+    "DIONE": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Axiom",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "DONALDJOHANSON": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "LandSpace",
+        "old": "STATE:CHN"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "EUROPA": {
+      "owner": {
+        "new": "SpaceX",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "EURYBATES": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "year_commissioned": {
+        "new": 2038,
+        "old": 2040
+      }
+    },
+    "GANYMEDE": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Axiom",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "GASPRA": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Isar Aerospace",
+        "old": "STATE:DEU"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "HARTLEY2": {
+      "owner": {
+        "new": "Starlab",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "HYGIEA": {
+      "owner": {
+        "new": "Blue Origin",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "IDA": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "INTERAMNIA": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "ITOKAWA": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "JUNO": {
+      "owner": {
+        "new": "Blue Origin",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "KLEOPATRA": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "LUTETIA": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "MARS": {
+      "owner": {
+        "new": "Interlune",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "MATHILDE": {
+      "owner": {
+        "new": "Isar Aerospace",
+        "old": "STATE:DEU"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "MERCURY": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "year_commissioned": {
+        "new": 2040,
+        "old": 2041
+      }
+    },
+    "MIMAS": {
+      "owner": {
+        "new": "Interlune",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      },
+      "year_commissioned": {
+        "new": 2055,
+        "old": 2056
+      }
+    },
+    "OBERON": {
+      "owner": {
+        "new": "LandSpace",
+        "old": "STATE:CHN"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "ORUS": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "PALLAS": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Axiom",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "PATROCLUS": {
+      "owner": {
+        "new": "Axiom",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "PHOBOS": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "PSYCHE": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Interlune",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "RHEA": {
+      "owner": {
+        "new": "ispace",
+        "old": "STATE:JPN"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      },
+      "year_commissioned": {
+        "new": 2049,
+        "old": 2050
+      }
+    },
+    "RYUGU": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "STEINS": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      }
+    },
+    "TEMPEL1": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Starlab",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "THEMIS": {
+      "family_pursued": {
+        "new": "ORGANICS",
+        "old": "VOLATILES"
+      }
+    },
+    "TITAN": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Axiom",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "TOUTATIS": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "SpaceX",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    },
+    "VENUS": {
+      "removed": {
+        "asset_id": "ASSET:portfolio:087_VENUS_ESA",
+        "body": "VENUS",
+        "decision_reference": "evt-001197",
+        "owner": "STATE:DEU",
+        "project_id": "PORTFOLIO:087_VENUS_ESA",
+        "sponsor": "ESA",
+        "thing_type": "PRODUCTIVE",
+        "year_commissioned": 2038
+      }
+    },
+    "VESTA": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Interlune",
+        "old": "STATE:USA"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      },
+      "year_commissioned": {
+        "new": 2043,
+        "old": 2044
+      }
+    },
+    "WILD2": {
+      "family_pursued": {
+        "new": "METALS",
+        "old": "VOLATILES"
+      },
+      "owner": {
+        "new": "Isar Aerospace",
+        "old": "STATE:DEU"
+      },
+      "owner_type": {
+        "new": "private_company",
+        "old": "public_agency"
+      }
+    }
+  },
+  "ceres_equivalence": {
+    "event_collection_counts": {
+      "kernel._boundary_event_deltas": 0,
+      "kernel.event_log": 1432,
+      "kernel.events": 290,
+      "state.fcf_events": 2
+    },
+    "event_count": 290,
+    "first_mismatch": null,
+    "ordered_zero_tolerance": true,
+    "result": "PASS",
+    "runtimes": [
+      14.949340523220599,
+      15.279529670253396
+    ],
+    "transaction_counts": [
+      8798,
+      8798
+    ]
+  },
+  "control_hash": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+  "cumulative_by_year": [
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2026
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2027
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2028
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2029
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2030
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2031
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2032
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2033
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2034
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2035
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2036
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 0,
+      "year": 2037
+    },
+    {
+      "commissioned": 15,
+      "cumulative_assets": 15,
+      "year": 2038
+    },
+    {
+      "commissioned": 10,
+      "cumulative_assets": 25,
+      "year": 2039
+    },
+    {
+      "commissioned": 8,
+      "cumulative_assets": 33,
+      "year": 2040
+    },
+    {
+      "commissioned": 1,
+      "cumulative_assets": 34,
+      "year": 2041
+    },
+    {
+      "commissioned": 3,
+      "cumulative_assets": 37,
+      "year": 2042
+    },
+    {
+      "commissioned": 2,
+      "cumulative_assets": 39,
+      "year": 2043
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 39,
+      "year": 2044
+    },
+    {
+      "commissioned": 1,
+      "cumulative_assets": 40,
+      "year": 2045
+    },
+    {
+      "commissioned": 2,
+      "cumulative_assets": 42,
+      "year": 2046
+    },
+    {
+      "commissioned": 2,
+      "cumulative_assets": 44,
+      "year": 2047
+    },
+    {
+      "commissioned": 1,
+      "cumulative_assets": 45,
+      "year": 2048
+    },
+    {
+      "commissioned": 2,
+      "cumulative_assets": 47,
+      "year": 2049
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 47,
+      "year": 2050
+    },
+    {
+      "commissioned": 1,
+      "cumulative_assets": 48,
+      "year": 2051
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 48,
+      "year": 2052
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 48,
+      "year": 2053
+    },
+    {
+      "commissioned": 1,
+      "cumulative_assets": 49,
+      "year": 2054
+    },
+    {
+      "commissioned": 2,
+      "cumulative_assets": 51,
+      "year": 2055
+    },
+    {
+      "commissioned": 1,
+      "cumulative_assets": 52,
+      "year": 2056
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 52,
+      "year": 2057
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 52,
+      "year": 2058
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 52,
+      "year": 2059
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 52,
+      "year": 2060
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 52,
+      "year": 2061
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 52,
+      "year": 2062
+    },
+    {
+      "commissioned": 1,
+      "cumulative_assets": 53,
+      "year": 2063
+    },
+    {
+      "commissioned": 2,
+      "cumulative_assets": 55,
+      "year": 2064
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2065
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2066
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2067
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2068
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2069
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2070
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2071
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2072
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2073
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2074
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2075
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2076
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2077
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2078
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2079
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2080
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2081
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2082
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2083
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2084
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2085
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2086
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2087
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2088
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2089
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2090
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2091
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2092
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2093
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2094
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2095
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2096
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2097
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2098
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2099
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2100
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2101
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2102
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2103
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2104
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2105
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2106
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2107
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2108
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2109
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2110
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2111
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2112
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2113
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2114
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2115
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2116
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2117
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2118
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2119
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2120
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2121
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2122
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2123
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2124
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2125
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2126
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2127
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2128
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2129
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2130
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2131
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2132
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2133
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2134
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2135
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2136
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2137
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 55,
+      "year": 2138
+    },
+    {
+      "commissioned": 1,
+      "cumulative_assets": 56,
+      "year": 2139
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2140
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2141
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2142
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2143
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2144
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2145
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2146
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2147
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2148
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2149
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2150
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2151
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2152
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2153
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2154
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2155
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2156
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2157
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2158
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2159
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2160
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2161
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2162
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2163
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2164
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2165
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2166
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2167
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2168
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2169
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2170
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2171
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2172
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2173
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2174
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2175
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2176
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2177
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2178
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2179
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2180
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2181
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2182
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2183
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2184
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2185
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2186
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2187
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2188
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2189
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2190
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2191
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2192
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2193
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2194
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2195
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2196
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2197
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2198
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2199
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2200
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2201
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2202
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2203
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2204
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2205
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2206
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2207
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2208
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2209
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2210
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2211
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2212
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2213
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2214
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2215
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2216
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2217
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2218
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2219
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2220
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2221
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2222
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2223
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2224
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2225
+    },
+    {
+      "commissioned": 0,
+      "cumulative_assets": 56,
+      "year": 2226
+    }
+  ],
+  "database_sha256_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "database_sha256_before": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "duplicate_asset_rows": 0,
+  "first_commissioning_year": 2038,
+  "input_hash": "847d702714d7bbdfe9079fce8730f92afad8a1b4464dbfbb49ec36125234b6bb",
+  "kernel_productive_assets": 56,
+  "last_commissioning_year": 2139,
+  "lookup_combinations": 18090,
+  "max_absolute_existing_decimal_callback_residual": "4.0E-28",
+  "missing_decision_references": [],
+  "money_returned": "9.336000",
+  "no_family_found": [
+    "VENUS"
+  ],
+  "owner_receipt_counts": {
+    "private_company": 108,
+    "public_agency": 116
+  },
+  "owner_return_totals": {
+    "private_company": "3.979500",
+    "public_agency": "4.189500"
+  },
+  "physical_commission_records": 56,
+  "projects_finished_operations": 56,
+  "projects_missing_from_table": [],
+  "projects_reached_commissioning": 56,
+  "projects_started": 56,
+  "public_appropriation_count": 116,
+  "public_appropriations_pending": [],
+  "public_refilled": "4.189500",
+  "selector_firewall": {
+    "clean_input": "PASS",
+    "deliberate_hidden_field": "REJECTED",
+    "leak_removed": true,
+    "reason": "selection input schema violation: extra=['hidden_world_field'] missing=[]"
+  },
+  "sponsor_catalog_count": 20,
+  "sponsors_with_asset": 20,
+  "sponsors_without_assets": [],
+  "started_not_commissioned": [],
+  "study_findings_by_body": {
+    "AMUN": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "APOPHIS": [
+      "SILICATES"
+    ],
+    "ARIEL": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "ARROKOTH": [
+      "VOLATILES"
+    ],
+    "ASTEROID_6178": [
+      "METALS"
+    ],
+    "ATLAS3I": [
+      "VOLATILES"
+    ],
+    "BENNU": [
+      "METALS",
+      "VOLATILES"
+    ],
+    "BORISOV": [
+      "METALS",
+      "ORGANICS"
+    ],
+    "BORRELLY": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "BRAILLE": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "CALLISTO": [
+      "VOLATILES"
+    ],
+    "CERES": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "CHARON": [
+      "METALS",
+      "VOLATILES"
+    ],
+    "CHIRON": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "COMET_67P": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "COMET_HALLEY": [
+      "VOLATILES"
+    ],
+    "DACTYL": [
+      "VOLATILES"
+    ],
+    "DAVIDA": [
+      "ORGANICS"
+    ],
+    "DEIMOS": [
+      "METALS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "DIDYMOS": [
+      "METALS"
+    ],
+    "DINKINESH": [
+      "ORGANICS",
+      "SILICATES"
+    ],
+    "DIONE": [
+      "METALS",
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "DONALDJOHANSON": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "ENCELADUS": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "ERIS": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "EROS": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "EUROPA": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "EURYBATES": [
+      "METALS",
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "GANYMEDE": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "GASPRA": [
+      "METALS",
+      "SILICATES"
+    ],
+    "GONGGONG": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "HARTLEY2": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "HAUMEA": [
+      "VOLATILES"
+    ],
+    "HYDRA": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "HYGIEA": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "HYPERION": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "IAPETUS": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "IDA": [
+      "METALS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "INTERAMNIA": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "IO": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "ITOKAWA": [
+      "METALS"
+    ],
+    "IXION": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "JUNO": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "KERBEROS": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "KLEOPATRA": [
+      "METALS",
+      "VOLATILES"
+    ],
+    "LEUCUS": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "LUTETIA": [
+      "METALS",
+      "VOLATILES"
+    ],
+    "MAKEMAKE": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "MARS": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "MATHILDE": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "MERCURY": [
+      "METALS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "MIMAS": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "MIRANDA": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "MOON": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "MS4": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "NEREID": [
+      "METALS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "NIX": [
+      "VOLATILES"
+    ],
+    "OBERON": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "ORCUS": [
+      "METALS",
+      "VOLATILES"
+    ],
+    "ORUS": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "OUMUAMUA": [
+      "METALS",
+      "SILICATES"
+    ],
+    "PALLAS": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "PATROCLUS": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "PHOBOS": [
+      "METALS"
+    ],
+    "PHOEBE": [
+      "VOLATILES"
+    ],
+    "PLUTO": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "POLYMELE": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "PROTEUS": [
+      "VOLATILES"
+    ],
+    "PSYCHE": [
+      "METALS",
+      "SILICATES"
+    ],
+    "QUAOAR": [
+      "METALS",
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "RHEA": [
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "RYUGU": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "SALACIA": [
+      "METALS",
+      "VOLATILES"
+    ],
+    "SEDNA": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "SELAM": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "STEINS": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "STYX": [
+      "METALS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "SWIFTTUTTLE": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "TEMPEL1": [
+      "METALS",
+      "ORGANICS",
+      "VOLATILES"
+    ],
+    "TETHYS": [
+      "VOLATILES"
+    ],
+    "THEMIS": [
+      "ORGANICS"
+    ],
+    "TITAN": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "TITANIA": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "TOUTATIS": [
+      "METALS",
+      "SILICATES"
+    ],
+    "TRITON": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "UMBRIEL": [
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "VARUNA": [
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ],
+    "VENUS": [],
+    "VESTA": [
+      "METALS",
+      "SILICATES"
+    ],
+    "WILD2": [
+      "METALS",
+      "ORGANICS",
+      "SILICATES",
+      "VOLATILES"
+    ]
+  },
+  "table_assets_missing_from_kernel": [],
+  "table_assets_missing_from_physical_history": [],
+  "table_projects_without_resolution": [],
+  "total_committed": "118.6903583173757684",
+  "transactions": 10440,
+  "unobserved_bodies": [],
+  "world_id": "BUILD7-PERMANENT-RUNTIME-20261009-A",
+  "world_realization_digest": "af69471c2d44ccd1a5bc62cb22db3bf8f992db602c1ca20d66cf7967642dc2b5",
+  "world_scenario_id": "a1b3eb6e-567a-5345-8420-05406459b013"
+}
