@@ -1,0 +1,69 @@
+{
+  "byte_identical": [
+    "body_year_status.csv",
+    "cash_blocks.json",
+    "checks.json",
+    "cumulative_by_year.csv",
+    "deposit_events.json",
+    "deposits_yearly.csv",
+    "earmark_receipts.json",
+    "expansion_decisions.json",
+    "inventory.csv",
+    "inventory.json",
+    "pooled_spending.json",
+    "selection_decisions.json",
+    "settlement/body_year.csv",
+    "settlement/canon_body.csv",
+    "settlement/canon_system.csv",
+    "settlement/yearly.csv",
+    "site_lifecycle.json",
+    "sponsor_limit_blocks.json",
+    "targets.csv",
+    "yearly.csv"
+  ],
+  "metadata_difference_paths": {
+    "body_year_status.json": [
+      "/run_identity_sha256"
+    ],
+    "input_identity.json": [
+      "/fast_source_sha256",
+      "/run_identity_sha256"
+    ],
+    "settlement/REPORT.md": [
+      "text report displays identity and time"
+    ],
+    "settlement/body_year.json": [
+      "/run_identity_sha256"
+    ],
+    "settlement/identity.json": [
+      "/run_identity_sha256",
+      "/source_files/status/path",
+      "/source_files/status/sha256",
+      "/source_files/targets/path",
+      "/source_files/targets/sha256",
+      "/source_identity"
+    ],
+    "settlement/summary.json": [
+      "/identity",
+      "/runtime_seconds"
+    ],
+    "share_1_price_x1_sales_4_report.json": [
+      "/runtime_seconds"
+    ],
+    "summary.json": [
+      "/identity",
+      "/runtime_seconds",
+      "/settlement/identity",
+      "/settlement/runtime_seconds"
+    ],
+    "targets.json": [
+      "/run_identity_sha256"
+    ]
+  },
+  "missing": [],
+  "slow_seconds": 69.01541116274893,
+  "fast_seconds": 39.64422015566379,
+  "speedup": 1.7408694354879122,
+  "first_projects": 56,
+  "further_projects": 224
+}
