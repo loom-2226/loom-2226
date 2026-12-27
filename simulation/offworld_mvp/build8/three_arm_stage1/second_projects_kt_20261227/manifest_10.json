@@ -1,0 +1,2135 @@
+{
+  "pinned_place_inputs": [
+    {
+      "name": "inventory",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/places_kt_20261227/inventory.json",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 109276,
+      "sha256": "b9833506abe78e8fa2a3d79fdcc018f5897b3ad2ec2d0c1c3168b741cbecb7b2"
+    },
+    {
+      "name": "checks",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/places_kt_20261227/checks.json",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 37207,
+      "sha256": "0b8e85028bc89879a61dec1d072fea4be736e65072e4ffbc448bd4910232e32d"
+    },
+    {
+      "name": "identity",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/places_kt_20261227/input_identity.json",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 1596,
+      "sha256": "b52c2b730781698cab12df116a0f5c719c8aef6f5761aef7d2d0989aac172429"
+    },
+    {
+      "name": "baseline_control",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/summary.json",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 7265,
+      "sha256": "b3c2b5d62d3815eb74e969a0a9ac558215be34760e70419d19ca52c5277df476"
+    },
+    {
+      "name": "original_control",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/RENDEZVOUS_V2_PAIRED_REPLAY_REPORT_TEST_ONLY.json",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 18636,
+      "sha256": "ab986efbe35b049422b8936631b68b9adfd0710ff8bc912957464926a6cccf03"
+    },
+    {
+      "name": "merged_prices",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/precedence_merged_prices.json",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 1173304,
+      "sha256": "49fbd0f1015268d24e931b9e1d7083cb8a0cd3f6c02a4942a130d0885695922f"
+    },
+    {
+      "name": "rendezvous_v2_prices",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/RENDEZVOUS_V2_PRICES_TEST_ONLY.csv",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 47167,
+      "sha256": "fcbbd92236f436c5ec33717680496215b579caabb4642e5dc4d22bd3eac440cd"
+    },
+    {
+      "name": "combined_prices",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/A_VEHICLE_MISSION_PAIRS.csv",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 14485,
+      "sha256": "72ebceab82626e2c6e2f595a83f67f8ee838e965ab8a0d4231ca20af045d38fd"
+    },
+    {
+      "name": "portfolio_scenario",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/places_kt_20261227/scenario_portfolio.json",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 1748,
+      "sha256": "a86cb3c73cc54b5ead31fe256cdb96e34c3a036e02330cac20f706f9af113bbf"
+    },
+    {
+      "name": "source_scenario",
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/places_kt_20261227/scenario.json",
+      "revision": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+      "size_bytes": 3528,
+      "sha256": "4c239140baf13c30791716aca27d05ae6898961a0fd62ef9616653c088ac9c8d"
+    }
+  ],
+  "source_revision": "efba1a84d284abd5c6b5f631132c8ff01227d9c2",
+  "step5_revision": "b50e6a7b572329fec926df4736ce1e0527131d2f",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-1013-aws-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.5.3",
+    "numba": "0.68.0",
+    "spiceypy": "6.0.3",
+    "psycopg": "3.3.6"
+  },
+  "inputs": [
+    {
+      "path": "data/LOOM_2226.sqlite3",
+      "size_bytes": 4882432,
+      "sha256": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/site_life_kt_20261227/scenario.json",
+      "size_bytes": 4328,
+      "sha256": "57934ac5af3cc9ee552ad6865abb3bc6224b34b9d26be7539789409d03542baa"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/settlement_layer_kt_20261227/settings.json",
+      "size_bytes": 4869,
+      "sha256": "e5c9fd909bd229b00b87efcb3ff2d3ea3f006168de849cd35190eaedc3f7cbd1"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/site_life_kt_20261227/replay_evidence/A0.json.gz",
+      "size_bytes": 78734,
+      "sha256": "6e0e19efacda338690cfab34bcfccffdcebb0708bdb0b8b8bd31e0d560bc033b"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/site_life_kt_20261227/A0/inventory.json",
+      "size_bytes": 109276,
+      "sha256": "b9833506abe78e8fa2a3d79fdcc018f5897b3ad2ec2d0c1c3168b741cbecb7b2"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/site_life_kt_20261227/A0/site_lifecycle.json",
+      "size_bytes": 39419,
+      "sha256": "1260828654637e7c427e7c14bcbfa2de5ba0f898b9f961bf3045d0382272001e"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/site_life_kt_20261227/A0/cash_blocks.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/site_life_kt_20261227/replay_evidence/C.json.gz",
+      "size_bytes": 703287,
+      "sha256": "10c70f9f7720060b13846cfdc18f5051bd5d4cda85676c027070f60ebeb41473"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/site_life_kt_20261227/C/inventory.json",
+      "size_bytes": 110209,
+      "sha256": "2bfe032cc7b21dbae50dce34bc06db9238d9eafa17ba683a367534a4af47b5d8"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/site_life_kt_20261227/C/site_lifecycle.json",
+      "size_bytes": 100168,
+      "sha256": "2508789dee2c1fbcdf55ac7dfae1f7849424fb8a35a42b7bfc7c76138cd7a879"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/site_life_kt_20261227/C/cash_blocks.json",
+      "size_bytes": 75356,
+      "sha256": "f63d039df87d17c39d3691bdc861a94334cd12740c6d5fb6a39a21571543b311"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 1906663,
+      "sha256": "3c9b59f77503d95458c38ef10c7b381a93c31d1dfd077c2797de7756d1375542"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/body_funnel.json",
+      "size_bytes": 16300,
+      "sha256": "f6465623e59d43655a34ebecde3916c11c9e44aef8d185801d2572bcd96d994d"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/input_identity.json",
+      "size_bytes": 1032,
+      "sha256": "5d7e52556faf2717450bd21ac84b3d69776b7aa277c504191e23f81cdf0425a9"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/scenario_portfolio.json",
+      "size_bytes": 1781,
+      "sha256": "559d07c771da7b8bb11e95ff7aee7164f3b571879e263b36a171dcfaa34c4550"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/ceres_equivalence_report.json",
+      "size_bytes": 381,
+      "sha256": "e4e0e999da14595f7aa84fb39ba7992a8ac3bc2c4b49c4adc0aa0928468be6af"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/precedence_merged_prices.json",
+      "size_bytes": 1173304,
+      "sha256": "49fbd0f1015268d24e931b9e1d7083cb8a0cd3f6c02a4942a130d0885695922f"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/ceres_equivalence_generic_projection.json",
+      "size_bytes": 4437031,
+      "sha256": "65ab462230d8eafb5434d3bc1e9189093796cf4ea63a2456392060dc35a7de01"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/ceres_equivalence_reference_projection.json",
+      "size_bytes": 4437031,
+      "sha256": "65ab462230d8eafb5434d3bc1e9189093796cf4ea63a2456392060dc35a7de01"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/sponsor_owner_routing.json",
+      "size_bytes": 4291,
+      "sha256": "4a79aa960e8119b99053ed7e26583dd45fa03933df5d4578cd50ef805a090817"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/summary.json",
+      "size_bytes": 7265,
+      "sha256": "b3c2b5d62d3815eb74e969a0a9ac558215be34760e70419d19ca52c5277df476"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/scenario.json",
+      "size_bytes": 2569,
+      "sha256": "711dd89ac4f11aa54c258581068ab07b63aec46c0c11586d2006b4913c681d90"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/moon_price_precedence_kt_20261023/floor_audit.json",
+      "size_bytes": 44231,
+      "sha256": "c0f951b366eab417c007ff86459a9a202732a65ff93305c4b0c6210fa50e52cb"
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/places_kt_20261227/replay_artifacts/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 1858442,
+      "sha256": "0c11ae7330d6367be2af841305677857b1558ecb4cac16c5d9ce403f39aadca0"
+    }
+  ],
+  "files": [
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/body_year_status.csv",
+      "size_bytes": 1899562,
+      "sha256": "6460b7ba877f463d32adade83e34e44b266103cf2344e9f0b14663ef94c69b3b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/body_year_status.json",
+      "size_bytes": 3855405,
+      "sha256": "cf4102f9af0e2ccf9e5248701d4dadd9c3e3920960c8d18258966d5f541a250f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/cash_blocks.json",
+      "size_bytes": 1792203,
+      "sha256": "ac12bef523f5754f1c3504e672f9b9925e7043541ec39bd33db30c5bc73f3d7c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/checks.json",
+      "size_bytes": 18709,
+      "sha256": "f70818a392f4430c424329acbfbe1fa8d1d455ec17ca768c7d4b86f0a454c2a5",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/cumulative_by_year.csv",
+      "size_bytes": 9675,
+      "sha256": "bb30ad55faaf5af0b13d2814e20e9d3d8714b3a61fed3d37def1e66f81bcb886",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/deposit_events.json",
+      "size_bytes": 2353571,
+      "sha256": "0ad33fc65ee206e4c1f1c2f8ab987ba9acaebaf324df998a05b6ed2bbcfe5efa",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/deposits_yearly.csv",
+      "size_bytes": 1221408,
+      "sha256": "6200cac7a15698b4e346b6e7cd1f6ad4c8e79098b0614234d8844816a81a91d8",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/earmark_receipts.json",
+      "size_bytes": 2813156,
+      "sha256": "e60175226f0e259fa16234396cbcec81e5e8bc1a3a6db7f6a86b28f433973402",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/expansion_decisions.json",
+      "size_bytes": 4509809,
+      "sha256": "f13f99af012cfbe0f57aa61b8bcee36154cc83a12ab8777404d7da55bfa758fd",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/input_identity.json",
+      "size_bytes": 1402,
+      "sha256": "0b711a18a69e41ef512c2a70c2b8d57dc8c66b9a3ca86b4e7d53d61b87093700",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/inventory.csv",
+      "size_bytes": 223298,
+      "sha256": "0a900d5ac0072d597f4bbc6f77cc8ce81df6a8bfff033a8559e0a4d0df4a866f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/inventory.json",
+      "size_bytes": 753838,
+      "sha256": "d566e949250e78b054bb1a9bd42e4c2b09e989a890f6fd4d6ee7130603d93a34",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/pooled_spending.json",
+      "size_bytes": 18839,
+      "sha256": "1746fa7d8ecadb406a08d3d974424795d247165799b78274a6ed5a8f91667b8d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/selection_decisions.json",
+      "size_bytes": 169438,
+      "sha256": "70b44ea87f827e4e60ca71cecd8cc5966f1d4f8619da3d0446ddb89b47db97fa",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/settlement/REPORT.md",
+      "size_bytes": 11414,
+      "sha256": "a9d5d2c3fd99f2997d4984b275d4e5652baf349856ab4fc0cb7ff9847d7cecdf",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/settlement/body_year.csv",
+      "size_bytes": 10991604,
+      "sha256": "e2957f46660642a14c807e78d8bae5dc5d010d30c5b8366af8cde1801a734873",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/settlement/body_year.json",
+      "size_bytes": 12322320,
+      "sha256": "acefacc4a55507a7732f7323e60ca684364f665083952efabb371731e2af68b1",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/settlement/canon_body.csv",
+      "size_bytes": 10250,
+      "sha256": "a4fe411fd0db7cb2b3ff45175ce998420bb6d86f5980f7bc108edea8ac75b384",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/settlement/canon_system.csv",
+      "size_bytes": 1773,
+      "sha256": "676f1e02b85f6f9385d973b4f4958a53103a030ddea5bc90cba216d90b17704a",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/settlement/identity.json",
+      "size_bytes": 1090,
+      "sha256": "bcde8384ff547f4a8ba272b500342c098c913d28fb62ac5873deed28af3704ba",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/settlement/summary.json",
+      "size_bytes": 3638,
+      "sha256": "4a99c4dd49f5308f84c77cf9e3d950ba54b6b1d805d855d0f5b85727f080e3a8",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/settlement/yearly.csv",
+      "size_bytes": 25671,
+      "sha256": "f5676b3d9dee882e1b34629ba3b53fd1f2a68e1729be8194cbc47bdc7996ebcc",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 22440319,
+      "sha256": "fa058d5137a7d108e48e420917f8d789017c896b6fa227df904dbe9afeeaa36a",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/site_lifecycle.json",
+      "size_bytes": 612257,
+      "sha256": "2c4bcf4095260f1fd0c335aad20e8c0b8062b651508c8ec7799361a1c16bb9e9",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/sponsor_limit_blocks.json",
+      "size_bytes": 128170,
+      "sha256": "ecb7e3bc200df8a91a1c3d42888f28023dbeda3cff5b47b9e395b4bda77323d1",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/summary.json",
+      "size_bytes": 50997,
+      "sha256": "9f341378d97ca67619be9dc41bb4967578715fa02574de1ee08914c4fa79363e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/targets.csv",
+      "size_bytes": 4944655,
+      "sha256": "342927d8b6b16b605c4f7cc749c634f3d5fd366387182b0eab1805d3b130094f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/targets.json",
+      "size_bytes": 12750992,
+      "sha256": "47173c41496446518fc9633d24d6bc82f27bc197b4bcbf6f23b6eefb1de3a172",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K0.5/yearly.csv",
+      "size_bytes": 16657,
+      "sha256": "a18acea3e984db5924df59eaf63dce336547a7ae6fc9407273f9355121d31ca6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/body_year_status.csv",
+      "size_bytes": 1898896,
+      "sha256": "a73d07393a15aef0eac5793f6366c508716ddea98b6db2fe8c2014fc4abfd8f6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/body_year_status.json",
+      "size_bytes": 3854739,
+      "sha256": "b1682287b13b7490c67a041f1c4857c1f26145a3bbd8dc6351ff00e46df75ea0",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/cash_blocks.json",
+      "size_bytes": 371538,
+      "sha256": "0e246623202c534fb31039a25be733068d766465ea73d5355138b118e7f7b49e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/checks.json",
+      "size_bytes": 18671,
+      "sha256": "e93ea2bfb58db8bd8152f14f27b8511e3b5668b55a1b6efeee8a52b118dfce2b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/cumulative_by_year.csv",
+      "size_bytes": 9637,
+      "sha256": "8f824edd071f69d384adb9bed9be97ff6dd2de08cd8aac5758747a4d40514d58",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/deposit_events.json",
+      "size_bytes": 1975641,
+      "sha256": "3788910d61586626cb189def08c7cbb1bbe2c25b0a38cb8eeb9b14d5d85ecca7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/deposits_yearly.csv",
+      "size_bytes": 1219993,
+      "sha256": "362b8725118d9e8fe4f6d995f6847a0fad5069b171ab363d7350dd550e16b94b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/earmark_receipts.json",
+      "size_bytes": 2358663,
+      "sha256": "2f6f44fdcbf4bdb51c7e0a80f700a6c0f56c09b155bf0bda89740e1094baa9b2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/expansion_decisions.json",
+      "size_bytes": 3448310,
+      "sha256": "5be3e67206a41b562dabf481cd80ddb6254dcbd8727b657e241ff0b64cceb5b5",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/input_identity.json",
+      "size_bytes": 1398,
+      "sha256": "6b6698f0dbd57fff7eabf1dd4c77b8493a3e23f30f75ad10656603cef5dc1cdc",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/inventory.csv",
+      "size_bytes": 110639,
+      "sha256": "b36c8ff52fa24e993a9a55c332dc94d545adec86ca4bdf887f77bd0e37c284ec",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/inventory.json",
+      "size_bytes": 405360,
+      "sha256": "5c557c4fe3c2f709d0ed9c89db6b77f068c690c89ee1cba21d0338472f984e12",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/pooled_spending.json",
+      "size_bytes": 23996,
+      "sha256": "043414af75ef8317ec572e78048e88e8e7c143d39b8c714a958651b8365fb980",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/selection_decisions.json",
+      "size_bytes": 84171,
+      "sha256": "36eb75deefe852368254664af0bbad11dd49e91d1c768c2113f66b5be444d701",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/settlement/REPORT.md",
+      "size_bytes": 11409,
+      "sha256": "7ea945b2d36e7969edfb7d450f6f427de0eff91971b0148d8bfaf3ea37d171ae",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/settlement/body_year.csv",
+      "size_bytes": 8171421,
+      "sha256": "00ca22e658641da935c6fb78d875d2946ae60771f80dfab02e09ee8aa91c9def",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/settlement/body_year.json",
+      "size_bytes": 9503015,
+      "sha256": "28386957f9042924b5710993c546a169b2eb51c3748c3154bf17f124caeba92e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/settlement/canon_body.csv",
+      "size_bytes": 10189,
+      "sha256": "dd731a98e4e67e4673d2c0e98b78f0243d73aca344fef2882a5cf2ed054d52c2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/settlement/canon_system.csv",
+      "size_bytes": 1773,
+      "sha256": "b823d0b5a2b4764162a68d0943f0d55904264bbcf6fe15516f2f988fcf1db11d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/settlement/identity.json",
+      "size_bytes": 1082,
+      "sha256": "74b851ba562cfbb573a4d3b9ca4ec15640b4d766b2d8c181018fb3800d69153e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/settlement/summary.json",
+      "size_bytes": 3633,
+      "sha256": "d3e48ce6b47f879daecf6243ebc2f5976f76e9397c3e06f18c2ff52371b4d9a7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/settlement/yearly.csv",
+      "size_bytes": 25658,
+      "sha256": "55e2aadb81fad4c7e925b19e5227e9301cd79a0bac0bf2f8ae8f20a40b009e66",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 18670629,
+      "sha256": "66a11cbdd179a8e1c3033ff95b5cba87459a23e2afb495aae3fa0d9717f8ee4c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/site_lifecycle.json",
+      "size_bytes": 344941,
+      "sha256": "1106a645657f46a51a32870660237546e235e5d187a56a2164c0b44d4f65cf17",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/sponsor_limit_blocks.json",
+      "size_bytes": 12909,
+      "sha256": "659bf59e92b87f9c6deafdba5ccdc2ed005bacd83038b7e3d932a7aac0f0aee0",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/summary.json",
+      "size_bytes": 44834,
+      "sha256": "6286755168aa3a1d24dfdb95c88b6eafe89a7dc18d6f2422d1e4f7f6dd40c2ed",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/targets.csv",
+      "size_bytes": 3891498,
+      "sha256": "943318f0f208b606791e19a2f4788e24295dde978c435947267105d8ec7f9e26",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/targets.json",
+      "size_bytes": 10191040,
+      "sha256": "639f170cdf7927e6e96ae41528fedde6523f2e52e14982e451a9c345b2d95004",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0.5_K1/yearly.csv",
+      "size_bytes": 16219,
+      "sha256": "9b62244c3a9db5b90f9bb9028f66188e719687f6f861398ddf23382e0240d890",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/body_year_status.csv",
+      "size_bytes": 1898602,
+      "sha256": "a4064c2a048a47134e85329487ff1e34a5c6de4d3dc7fb5424d390412080b937",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/body_year_status.json",
+      "size_bytes": 3854445,
+      "sha256": "b91bfe90a7efe462af2a8f6fa3c01193f619539b00859fd2022915b8570bfa9b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/cash_blocks.json",
+      "size_bytes": 2065087,
+      "sha256": "110cf1bb1f0d8ebd10a6d95d8f58995e6bb5804dccb737f0c2eb6eb1b8186e16",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/checks.json",
+      "size_bytes": 18716,
+      "sha256": "e6b4137710cd421692e4ce344c58c419d4039558f720bd3445088511f47cfe10",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/cumulative_by_year.csv",
+      "size_bytes": 9682,
+      "sha256": "d25aa9444fc52a5fe5cf70f43059c5abbe23bc312de4127884e5ff8c8b2f4d86",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/deposit_events.json",
+      "size_bytes": 2411414,
+      "sha256": "593da566a96daeb41a207084452066b0aaa16636963cf5a49babe581d09fd879",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/deposits_yearly.csv",
+      "size_bytes": 1221348,
+      "sha256": "13d9a9ca9616ebc83cdfe6fe93b972ad60d9caeb1e94825dd301602ab3fb2260",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/earmark_receipts.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/expansion_decisions.json",
+      "size_bytes": 2550411,
+      "sha256": "0e9cb4f30ded3319b3aca4d402d3887378e72f101e1d6e821943def0c031491b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/input_identity.json",
+      "size_bytes": 1398,
+      "sha256": "a75ee3c15e0aa505f4601dacca94bf1b059fe52d8eee5b52f00a1bbf9f8d132b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/inventory.csv",
+      "size_bytes": 226598,
+      "sha256": "e00d11f2999d1194cf16f41c83f3903bcd8543bd485de520d299927d9fe81c64",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/inventory.json",
+      "size_bytes": 764060,
+      "sha256": "1cdf17f435c70e113db732513c4e89d6b07f9d6f863041016e1d70eba6dc720c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/pooled_spending.json",
+      "size_bytes": 22592,
+      "sha256": "b2e0283c45afc5cdf9c7a2c1642e722ee5d2d760c4e070ac9ced81b3cdb5b963",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/selection_decisions.json",
+      "size_bytes": 171970,
+      "sha256": "3d3421307cb3ec1b0d2e0aa6d644b0af6f2a985f42b49e517015085e45d3938a",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/settlement/REPORT.md",
+      "size_bytes": 11408,
+      "sha256": "ea288c2f259dd90e77928f62f963ec42da068c21338604d848f51d89356e4da6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/settlement/body_year.csv",
+      "size_bytes": 11022312,
+      "sha256": "9ff7bf02c628a3783a6c1708566ade79da7c0169563a4bc886d0428240c64bfb",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/settlement/body_year.json",
+      "size_bytes": 12352914,
+      "sha256": "faa9756e6453c9d9dd79ca3b32809a7033343b285c2d1bb6bb661e66a29e2677",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/settlement/canon_body.csv",
+      "size_bytes": 10188,
+      "sha256": "dcf2ccfa422a34e21485bcaaae7090a35913ba3fb6b4f9d9ae74f1f8f8249fd0",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/settlement/canon_system.csv",
+      "size_bytes": 1773,
+      "sha256": "d03c7df13ed4b2013fe792dc34001d56def3c11690095d48c20506678767d0ed",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/settlement/identity.json",
+      "size_bytes": 1082,
+      "sha256": "6fc8ee81ceab1e827a4d3ad8321d0ca18f58e862a3435aca0fc669ee68368f91",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/settlement/summary.json",
+      "size_bytes": 3634,
+      "sha256": "b4b150d5aa8fa76f6f974824abd711e6fc00be7b5469316a49de7d995af781b5",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/settlement/yearly.csv",
+      "size_bytes": 25682,
+      "sha256": "0192298deec71aff676042ac283ecb307f827b0e6e829ea61b8fa18e2ec834d9",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 22826217,
+      "sha256": "6c0eccd752c5f122a77f27cfdbffd7759b5f3a3d3110a14f32495414078d4558",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/site_lifecycle.json",
+      "size_bytes": 622476,
+      "sha256": "dfd0e95dc3336e97bf465652397d22f692f33eb5860064642f740d338b2624c3",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/sponsor_limit_blocks.json",
+      "size_bytes": 140560,
+      "sha256": "c1fc96557a285b69c05ce3fbacb16243562ec442cee1feab12c2358c3ac28b7c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/summary.json",
+      "size_bytes": 52391,
+      "sha256": "6775f72c15f365e2d9f19a5d37ef66794bfbd791a4d0dfea832032ca44c6e56e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/targets.csv",
+      "size_bytes": 5065060,
+      "sha256": "894d840616851c0df38e8dc1f1cb8f39736684e5f8b6fb06b8025fc96d6f3866",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/targets.json",
+      "size_bytes": 13061615,
+      "sha256": "9af8d392623401fad0d415c44c6683cf0f84ecaecfc13f04726c778082a4039a",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K0.5/yearly.csv",
+      "size_bytes": 16265,
+      "sha256": "e8d290f9a7e71092cfb1a95386face557a82a165daccd5f2122d9a0610cf44d1",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/body_year_status.csv",
+      "size_bytes": 1898496,
+      "sha256": "c77cc517692d5cbb3bf8b58f49d2da1183a6a02d63f6d2cb4dc1e2a6374a0708",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/body_year_status.json",
+      "size_bytes": 3854339,
+      "sha256": "cf84343e3ef88fee3e6a4770d0ff2c6406d908b4062a51dc7d0f538a6b21d2fd",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/cash_blocks.json",
+      "size_bytes": 416248,
+      "sha256": "c152fe85a66ba65222b53dcca4909a58011db445993c9c487f0091b79a92ae1f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/checks.json",
+      "size_bytes": 18669,
+      "sha256": "fe7672f05fcebf6918c72680bc46667c258312b52e36912526192c6948c1831a",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/cumulative_by_year.csv",
+      "size_bytes": 9635,
+      "sha256": "1bebc39dec103c6520847607d8776ef7796150fabaf8f6d1b7612d9b8295511f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/deposit_events.json",
+      "size_bytes": 1982467,
+      "sha256": "a91c5fc68c47f570a1fb402b4ca541b36cf98c66ef27127660f3538495b5ce07",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/deposits_yearly.csv",
+      "size_bytes": 1220222,
+      "sha256": "7b5033666d3320438811781de406f12bcb9c1ca2ed0ca5cf0fcc85bc738b6e1d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/earmark_receipts.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/expansion_decisions.json",
+      "size_bytes": 1813119,
+      "sha256": "8a2243433959bf7ec184e10783200fca7fe8d99d12aa94cc531d45da175609e6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/input_identity.json",
+      "size_bytes": 1394,
+      "sha256": "46ee84e4f56860b1864a5d8b2685fc9d044208f912b8276766e734c5ec65b283",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/inventory.csv",
+      "size_bytes": 110609,
+      "sha256": "7e3a57b57f31991a2fc377ad5b1ea7854a1f2a4b7ddb6a32b1c5838bfe8c63a7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/inventory.json",
+      "size_bytes": 405304,
+      "sha256": "577fb59cee331643f98573dbcfb27c2232d56affddc57083ff107335e1db46fb",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/pooled_spending.json",
+      "size_bytes": 38924,
+      "sha256": "fc230190cc2186d7cc91b166b58398a4163715d5e8837066247fcd06aa1ee267",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/selection_decisions.json",
+      "size_bytes": 84153,
+      "sha256": "e99382ac415d6964651c2496fea4c9ebf4d2ce423fa2ea482567c37d2c296858",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/settlement/REPORT.md",
+      "size_bytes": 11404,
+      "sha256": "25cfbe7932c9548e465bf1511e1603404cfa8041b400857488dcfa079867be0f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/settlement/body_year.csv",
+      "size_bytes": 8162675,
+      "sha256": "c1d1d458c98e80479e264bf06cbe962cefcc7598a64c8ca701c83635f3de539f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/settlement/body_year.json",
+      "size_bytes": 9494123,
+      "sha256": "10e6632c56c1e6f8631daeb71c681b64e9e0a953bc77a32f03beef773615ade6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/settlement/canon_body.csv",
+      "size_bytes": 10189,
+      "sha256": "9edf109c2a6855bb108b3bcf7aa9325d816ef69b4cc6a626b72a62dbb2423195",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/settlement/canon_system.csv",
+      "size_bytes": 1772,
+      "sha256": "99170cf39281d0b180090b580692ca1062d84356344ca3d096e0e59297ac80e2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/settlement/identity.json",
+      "size_bytes": 1074,
+      "sha256": "dfb5dac910524b8281b0ec8cfdd26bd3ab2a96bc452451d4e5512c73af48e510",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/settlement/summary.json",
+      "size_bytes": 3629,
+      "sha256": "d187ede83a939dca133b229ed9769b509b6060d84287be85e0e6cba4e6f39971",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/settlement/yearly.csv",
+      "size_bytes": 25662,
+      "sha256": "38fa2e0838457aa7fb166b02f12694fe09dc0f71914eb0ca3bf3dd84cfc1e66c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 18719479,
+      "sha256": "90d88af35a4a428cc29f1375172cc8f558c15ea1ec62db70fe5cedd80b847596",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/site_lifecycle.json",
+      "size_bytes": 345289,
+      "sha256": "3070d534fd30f7cf1ff9a7bdcfa4b9c56814fea9093fea9a9325cb1e700285c4",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/sponsor_limit_blocks.json",
+      "size_bytes": 14119,
+      "sha256": "c5cd9531579023fa6210a6e1a2b84a6e7b404864fd33db0d0afad20de2167c25",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/summary.json",
+      "size_bytes": 45089,
+      "sha256": "0633a9c678bb8c75eedd0d1f4448eca99535cdd81da42cfc20d240c141404d90",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/targets.csv",
+      "size_bytes": 3904992,
+      "sha256": "edeb87a3c912e744c722942ec996e02fec8d8c0f54f80e9627fc613d92530957",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/targets.json",
+      "size_bytes": 10227901,
+      "sha256": "d847a20e6ff28fb66d99e927f13394a45fff17f3fa980ff58da5e10686b2e661",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R0_K1/yearly.csv",
+      "size_bytes": 15818,
+      "sha256": "f507bfadde4a2d2235eb9e2c3a607b46eec634fa90e1a1fd045151df3e22a8b2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/body_year_status.csv",
+      "size_bytes": 1899596,
+      "sha256": "318045ae973d217247c70a4974a48a1046c9ee367f384413d3d351a5d2132925",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/body_year_status.json",
+      "size_bytes": 3855439,
+      "sha256": "8b3b35d71e1b1030c45207e90101f252472cac4f1145bc390c752bce70ccb4df",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/cash_blocks.json",
+      "size_bytes": 1890765,
+      "sha256": "1e3fad4009a08d05ff8bc0d32ea2e06c138d6e0980cc6024f078aa9e3913c4c3",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/checks.json",
+      "size_bytes": 18717,
+      "sha256": "b07807fc02480c14bbf81e7fd84c97b6b825d9c972848b3d9165b4e5c18d4965",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/cumulative_by_year.csv",
+      "size_bytes": 9683,
+      "sha256": "2d6ca8006c0a60cfe3b10686190bed2d61a6df0559e89afee0293513789c2266",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/deposit_events.json",
+      "size_bytes": 2371241,
+      "sha256": "c3afa8e036507cc357754a83707f790c9f2114e8aa60209650973d3065bce14a",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/deposits_yearly.csv",
+      "size_bytes": 1221383,
+      "sha256": "8cb620cbe4af38883ac97032a19c9f6a718ca5b37442d85229d021fd1aca58b5",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/earmark_receipts.json",
+      "size_bytes": 2824994,
+      "sha256": "645e2e93c7ff98b2c59ce517ed013d9d983a9cf827627c9379c2347ced062f5f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/expansion_decisions.json",
+      "size_bytes": 2605173,
+      "sha256": "ded934ae1b329c516b0dee9be88611d262c29200ec57cb930a4c6d5e26e7852f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/input_identity.json",
+      "size_bytes": 1398,
+      "sha256": "eb9717dd5a502ddba5c613d6f0ec52baeac029ee3b40ab30e64274161e2329f2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/inventory.csv",
+      "size_bytes": 225333,
+      "sha256": "7e5b16a7e9689380e1a3a8a74f464f30466f528133c5741a19971a64664bae25",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/inventory.json",
+      "size_bytes": 760261,
+      "sha256": "7eb6525871cbc3d4f7b940d0da25f581b21db1387618c4bf0c49267dbb32f8e2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/pooled_spending.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/selection_decisions.json",
+      "size_bytes": 171008,
+      "sha256": "a1959d8fd03a25e67b4badc460521aa1568143b0b6e83d7206362a21ed07c5ee",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/settlement/REPORT.md",
+      "size_bytes": 11410,
+      "sha256": "505d614fa72127e71dee783169d1cf53df30cf0c82a41081785aa88f6a674576",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/settlement/body_year.csv",
+      "size_bytes": 11038828,
+      "sha256": "6f51e164597357a581a8c5706080150616d00349fb40819ea9543eb52225f9a6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/settlement/body_year.json",
+      "size_bytes": 12369730,
+      "sha256": "478cce94f62f6f0de0f55c273dcde5810c8c740d1e4f6e200059c2b04eb2c5cf",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/settlement/canon_body.csv",
+      "size_bytes": 10191,
+      "sha256": "c069db2cbd855b30f09480c0885b4951f1eaa631dca07c4533eeabeccec137d5",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/settlement/canon_system.csv",
+      "size_bytes": 1773,
+      "sha256": "77b32e317c68f18ef5394a7129181c79763cf83cf644053338f383291349e20b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/settlement/identity.json",
+      "size_bytes": 1082,
+      "sha256": "fa71d5ab0e188b276d1ea8f9fa1ee987f6a5f8f0b1480348328572f486097dbc",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/settlement/summary.json",
+      "size_bytes": 3634,
+      "sha256": "d885d6132c67229370f95d4a2cfa1ef596282c3933d4b26d1fdb56449cd578c0",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/settlement/yearly.csv",
+      "size_bytes": 25685,
+      "sha256": "5279e95d8b29fc7ddb2f72e394f800b2ef19d0f1fdee22b5dae7feb8b18349f9",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 22577629,
+      "sha256": "2391c4fb8e379dc67bd3301cc0449e93588c43522a5fe9938022622652b98a4f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/site_lifecycle.json",
+      "size_bytes": 617777,
+      "sha256": "8444135fca2b74e413681e0bd81dedbe33709f24b38fc54eb99314e0b8c01208",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/sponsor_limit_blocks.json",
+      "size_bytes": 123473,
+      "sha256": "7469c8f0dc3f7783ff638a0b9afcd77b08529d74ccd002f6e599b37406d37f90",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/summary.json",
+      "size_bytes": 51395,
+      "sha256": "76ae4dd04e3ab54aaaee25ed9c108496d7567a5cdbb29fad6ffa76cfe291d12a",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/targets.csv",
+      "size_bytes": 4985741,
+      "sha256": "8431feb17cb372760c0c5b879ebe8bb69ca89cc3f17640466a05f54841f05019",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/targets.json",
+      "size_bytes": 12854421,
+      "sha256": "f3acd3d7fc7fd1428f7715bce3b2462028b1ae8f8989256f3b46ffa6a5091b78",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K0.5/yearly.csv",
+      "size_bytes": 16271,
+      "sha256": "a0de549b02d413f7391a176c96191dbea0df6f772b63c401c6dd93a2ace856ae",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/body_year_status.csv",
+      "size_bytes": 1898968,
+      "sha256": "be70ac986480647b23b4f3af4a359b05c7358292bec6a791c96c091278a5ae6f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/body_year_status.json",
+      "size_bytes": 3854811,
+      "sha256": "ab083f0616c5e01aef2c341a2948ab3e8d68303d59e5fff7129ddd6c8c04d315",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/cash_blocks.json",
+      "size_bytes": 350732,
+      "sha256": "81951b16c9ebf50591c6537baf16121483816b83b790710a7b3757b9cad2e684",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/checks.json",
+      "size_bytes": 18673,
+      "sha256": "265905a0b8a30f03c5487455b9f9c9237b25f14fba43adaa22993e1a0322a7b3",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/cumulative_by_year.csv",
+      "size_bytes": 9639,
+      "sha256": "f657beaff6a0ddfbbb96886e5b515e5251071e100e64738bf4718cd0dc364202",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/deposit_events.json",
+      "size_bytes": 2001836,
+      "sha256": "a724311ebf8fd7c1a48eeca06aacddddd8c01149125cab4cb2d90fdadc036b9c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/deposits_yearly.csv",
+      "size_bytes": 1219899,
+      "sha256": "d267f7344ba1e867f86a754cdc248c990831c0a7fffd72241227e34bdec817ca",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/earmark_receipts.json",
+      "size_bytes": 2380988,
+      "sha256": "d27bf35af90d2fd0b240bf9554284cc509573dae0082bc9b343853dcf4e57ac9",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/expansion_decisions.json",
+      "size_bytes": 1911259,
+      "sha256": "f043696db443bfa77dad97c071caa0f108eca33d122f7e8284884bb02418d57f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/input_identity.json",
+      "size_bytes": 1394,
+      "sha256": "7c2034500858d0fd807c2da044a0d5d112c4c9fa7b896b2f579d66480b976536",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/inventory.csv",
+      "size_bytes": 112389,
+      "sha256": "bda6bc833f7c95cf3fc449bd2fe2476f9ac87c395e561851226ea183edf84ecf",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/inventory.json",
+      "size_bytes": 410883,
+      "sha256": "c987fded51d5812ae6373365d22f279a12feafa5769dfe86db88bdb31264e169",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/pooled_spending.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/selection_decisions.json",
+      "size_bytes": 85454,
+      "sha256": "df41c8c768fb7d12922c67324a5922c19079d0257af4f65e688c130a51f41fa1",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/settlement/REPORT.md",
+      "size_bytes": 11408,
+      "sha256": "ab14874f4e42783c357a1647e00bdac2be4d67cb5f673ea64aad81cdfb9e7bd7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/settlement/body_year.csv",
+      "size_bytes": 8202657,
+      "sha256": "f5b2c5edbb0e18d86e890f7962b49bca2e7b5d36159ffad1bd02e94603a655fa",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/settlement/body_year.json",
+      "size_bytes": 9534417,
+      "sha256": "07f42f32561e7fa06aa0ab40f108a17e8bb9fe9a9d1c72bb63bfc50ff8dcf951",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/settlement/canon_body.csv",
+      "size_bytes": 10129,
+      "sha256": "30f24788f7c8d8dc6219689a289a9abf60f4217dc336e7462486bfd722504184",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/settlement/canon_system.csv",
+      "size_bytes": 1773,
+      "sha256": "332b218207d7e852371b21a9abed39a050c8dd62054301b20d5177fab6e1d074",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/settlement/identity.json",
+      "size_bytes": 1074,
+      "sha256": "7976307a448da324a5e72a52f19951e6e1370ef4acab9997eb8904eb3a873ee7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/settlement/summary.json",
+      "size_bytes": 3628,
+      "sha256": "17557699cfe3a879ed85df1d18864a8b092f1115263d964544b16b156af59ac3",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/settlement/yearly.csv",
+      "size_bytes": 25661,
+      "sha256": "8eba7fbfcb5689a80c3947f059eac896434275fd706798b274e166f58bc128b1",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 18823027,
+      "sha256": "17b36a760035fef33d7d45b35c0e365bdaedeae3fc40883d59eacfcbb2bd3f73",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/site_lifecycle.json",
+      "size_bytes": 350164,
+      "sha256": "23316c79bdff76ba64746af4671a095b818797049ceb8febbde251feff2126b0",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/sponsor_limit_blocks.json",
+      "size_bytes": 11542,
+      "sha256": "2f996f52042d1da7f0be5da450790a6f3dfba3aaf321b710a6671c5ccb4b65be",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/summary.json",
+      "size_bytes": 44921,
+      "sha256": "6ad5e2a2478e4e83b230c8a1543d79ceb0b1285703f72b563357c8261867cc16",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/targets.csv",
+      "size_bytes": 3944798,
+      "sha256": "616c10115a81c4f7a33b0d845df189bfc62a80b9df2f1adda4bd8704bf185e58",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/targets.json",
+      "size_bytes": 10330653,
+      "sha256": "53d74b41df1f2a7b2690bfb18531ddd68e8b2d43610fc4fabcb24cf021658673",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/C_R1_K1/yearly.csv",
+      "size_bytes": 15822,
+      "sha256": "427c4d6df987c2b5569a0a703ba07b297ef163a40b385849e22c2045c6668a3e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/body_year_status.csv",
+      "size_bytes": 1909236,
+      "sha256": "24784f92693d1f6ec3232e38648e0e98434bb3e608396b0769b9251e4c1d58ed",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/body_year_status.json",
+      "size_bytes": 3865079,
+      "sha256": "4bbe6a9d1e1e7b73a3699217375845aa3dd98574768be5622bdc2c059e442905",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/cash_blocks.json",
+      "size_bytes": 230794,
+      "sha256": "ff98b0d8ca8fed06ad3029f52880376f9b7d8beca08ebbc1d899625330bb930e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/checks.json",
+      "size_bytes": 18672,
+      "sha256": "7f97c3858e2a378cf019437e616dc5e7e0ad918b2827ac05094c360dcfb743af",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/cumulative_by_year.csv",
+      "size_bytes": 9638,
+      "sha256": "5d4001fc55dd63ddad5d9c73a9be31e0657526412eb0758a1527078e0427e8b2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/deposit_events.json",
+      "size_bytes": 715360,
+      "sha256": "7e8b12982ee13e5b00967a688db7ab67284811c20efcbff7048d0be1ac31fa2c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/deposits_yearly.csv",
+      "size_bytes": 1180219,
+      "sha256": "b7bdc454a9031205b9c67088d5fceade2edb5fc18a87aeff61a4242fbe9ecfd8",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/earmark_receipts.json",
+      "size_bytes": 812233,
+      "sha256": "23c03c0a409ee7fc19ceb284b493f57b3190e4541aab5c14ced0ebe72267adc7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/expansion_decisions.json",
+      "size_bytes": 534283,
+      "sha256": "7db200e1de1743148a52fe1ef0e42fcc833170b361e4c5ee5a2677e866624abd",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/input_identity.json",
+      "size_bytes": 1396,
+      "sha256": "62a2dbb60e602f6925b688d4bc378ca323e9e24ac946e08345782d30b3731894",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/inventory.csv",
+      "size_bytes": 43615,
+      "sha256": "df65ce73d34d5dcaca91de0412106f4f53b798f4defb907c81100fdba2cb2eb8",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/inventory.json",
+      "size_bytes": 196298,
+      "sha256": "641ed9028d8da37a14961492900523dab6b67f4ab8d559084d01963b1c4e18ee",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/pooled_spending.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/selection_decisions.json",
+      "size_bytes": 33321,
+      "sha256": "ad3e9b9e3519a2fd7ca9e759357986b8b9a14b491d24252f21a5cdaa0dadab20",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/settlement/REPORT.md",
+      "size_bytes": 11388,
+      "sha256": "43812a611d9c6983b1ae3afd961314bad5d419dbb643762a145e220056985ec7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/settlement/body_year.csv",
+      "size_bytes": 6850814,
+      "sha256": "b03bcb55f0d344016a672a5398b25be84b3d1ee63358b526d62c0913f9d27862",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/settlement/body_year.json",
+      "size_bytes": 8182576,
+      "sha256": "3619bb7b683bb52863ec5efd7e3d55f5e8e453b44500dda8081c172fccc212a2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/settlement/canon_body.csv",
+      "size_bytes": 10244,
+      "sha256": "45be70771ede5e7b93768101ccaf3a1626c8a36c7db483fabba885e449f137a1",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/settlement/canon_system.csv",
+      "size_bytes": 1770,
+      "sha256": "870e4dbf445f5f4f8749bd62ce31862151d3a028b7af9bdc10686357aa751cb4",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/settlement/identity.json",
+      "size_bytes": 1085,
+      "sha256": "f1c490ede8445ed130d845cebb87164e80d909b9f379315f9620c958973ef107",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/settlement/summary.json",
+      "size_bytes": 3632,
+      "sha256": "1f9ff720af310456f63b3b718462aa04ea5b925ec0cf874261ebefdb3d23a2f8",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/settlement/yearly.csv",
+      "size_bytes": 25210,
+      "sha256": "4dbe7657d1d17b6093cb04b4afcc6326bae152d24e8e722fe7c63409ded7157d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 7243013,
+      "sha256": "39075264df114c032acacd1f832c37212dbae85a028b92fc19bceacf795c664f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/site_lifecycle.json",
+      "size_bytes": 132612,
+      "sha256": "c33341654cf65e1e30d0c4339157de80c59a9ac3418a4dbb23d6ef04bcc1c6d9",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/sponsor_limit_blocks.json",
+      "size_bytes": 4551,
+      "sha256": "c366336e938eaf95bf97d661dca8f61b0483023dad8a381ee2872f6232347bb2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/summary.json",
+      "size_bytes": 42177,
+      "sha256": "5d2a6a79d14b9c6a69aaee0e6486d80e33fa054063e0abc99e1a087f1913c7bf",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/targets.csv",
+      "size_bytes": 1383100,
+      "sha256": "fc17a77cbe55781b3481730fb1cc02ecc1b41e264a8ed674927ef5f6937f1528",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/targets.json",
+      "size_bytes": 3632217,
+      "sha256": "47c19f6167e0785c648752c16b93ca4bb02bf8e614effe6e43c9fa9ef25de475",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0/yearly.csv",
+      "size_bytes": 15898,
+      "sha256": "1895988bec51c0b934b9cc95b888a9332b252d390648d24e1b6c36551728b653",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/body_year_status.csv",
+      "size_bytes": 1905178,
+      "sha256": "7a63da3d228954ad74e7ca045e120717e2b0e706f58560b9be873f14b3d98ff3",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/body_year_status.json",
+      "size_bytes": 3861021,
+      "sha256": "89e47819fa649e8ca92c39ec8e29820ea71b782a09acfc042b3e4465a62709f2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/cash_blocks.json",
+      "size_bytes": 3440798,
+      "sha256": "4598c0959119bea5348d0618b1eb36d207933860b4cf9dcce246ff29cd427c43",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/checks.json",
+      "size_bytes": 18672,
+      "sha256": "09f6f270d32671735d841d6ae0697585969dfde3dc832ce1dccfeb8b95641ff6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/cumulative_by_year.csv",
+      "size_bytes": 9638,
+      "sha256": "05cd30fb5a246eb7a4b2dec274039d348bd4f72a614d483144b323f0e5edcab5",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/deposit_events.json",
+      "size_bytes": 2234508,
+      "sha256": "ad7af279f133b5f4918674c37a2c9ea9a15c288901c35cdb5c1c552c65e59752",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/deposits_yearly.csv",
+      "size_bytes": 1238982,
+      "sha256": "8d4ec505bbe5f61f0b3de058e88fbc84d1fa514f76a7c0174d88f7ef0ac7260f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/earmark_receipts.json",
+      "size_bytes": 1330062,
+      "sha256": "29acc28f294d0da9eb23b2ba8362e5a484c5773695c70a148164547fefd86a92",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/expansion_decisions.json",
+      "size_bytes": 924253,
+      "sha256": "cf67c1b8706bf4cad8e2b112ea5b28771ef7a204596b0e221355805251d7eb4c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/input_identity.json",
+      "size_bytes": 1402,
+      "sha256": "d762498e350c56b11c5a4571160c8655ec52f365f204fcdb455d3da07f946a4d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/inventory.csv",
+      "size_bytes": 60330,
+      "sha256": "41902e39411560d99e194bb9304daa7aa424fad84367dd3828dc11960a5ba9ec",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/inventory.json",
+      "size_bytes": 248262,
+      "sha256": "e920fbb0ff80f08313e75b02fca8a8e0f12f014719de268fbe981c86f5e37b87",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/pooled_spending.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/selection_decisions.json",
+      "size_bytes": 46081,
+      "sha256": "f6366ca1b80b37d67d93d533c886ee895a4be8b51841e3767160bcf3163b8ac3",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/settlement/REPORT.md",
+      "size_bytes": 11401,
+      "sha256": "70bb32729ed1734c9563286f8d58de69b88a1dd5b290df37f11c3db957992bc6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/settlement/body_year.csv",
+      "size_bytes": 7230564,
+      "sha256": "5e92bed073f0447b7f802bfd302eef347a6f92264833729779f1598d95924c57",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/settlement/body_year.json",
+      "size_bytes": 8562336,
+      "sha256": "fc90e013f700f173bd26663bd8170d5f3d30751ae4757bdd4f41eb500d7e176e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/settlement/canon_body.csv",
+      "size_bytes": 10249,
+      "sha256": "a551b0b26cafa37e5ca92359efe810744eafdda2601fde83ded7f7ade0c62fe2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/settlement/canon_system.csv",
+      "size_bytes": 1772,
+      "sha256": "e6840e29a3bf23379a7d36995b8ab4729ed41affe05351fb8cddb9586b89dfcf",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/settlement/identity.json",
+      "size_bytes": 1097,
+      "sha256": "15c03fa25eefed66c3bc3db3460d28545ecd5a2dfd5ed8196fd241d7103b64ec",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/settlement/summary.json",
+      "size_bytes": 3637,
+      "sha256": "069390760997bc531c403a1b08b14a4bbd50008827e13ea5e4ac1593a210432f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/settlement/yearly.csv",
+      "size_bytes": 25363,
+      "sha256": "b32c791ede57d431664a74a26f7747337292119a46c5cb552a0f2966f818ae7f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 10859790,
+      "sha256": "5e360eac33d24c790f59e2922a35b1ac09d92a2215717b3f471cb8421aaafcf2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/site_lifecycle.json",
+      "size_bytes": 192446,
+      "sha256": "de0976e37300456bfb1f361ea6bb846f614ef7c005d35c77fd0bac9cf9b2c5a1",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/sponsor_limit_blocks.json",
+      "size_bytes": 6504,
+      "sha256": "1da55c6b6ea9de765d10a8bcb16416f6f215f7becd115ff61b1a5d03e613225d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/summary.json",
+      "size_bytes": 47626,
+      "sha256": "7de6854025a9baa7d4dd78a34258a597b9ffaa66bff27903983d3c29d076d10f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/targets.csv",
+      "size_bytes": 2201591,
+      "sha256": "ef00de35560f83853e40a88326a7f145fcec3d05b71d1fbee2cb8e0e52a30a3d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/targets.json",
+      "size_bytes": 5788585,
+      "sha256": "d7df28278d56e179d0babb96730fc9166d53e108857bf5549ba337a828b9c759",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/E_R1_K1_G0.25/yearly.csv",
+      "size_bytes": 17868,
+      "sha256": "b1bded25b1c674dabf41b2bd9423802f474072e6f6fd281cd79864501fd54d67",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/REPORT_10.md",
+      "size_bytes": 79126,
+      "sha256": "66b23961ff5b18c022ca2d2d79660ec85064fa9954924b1cdacd3ffe03375ed7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/body_year_status.csv",
+      "size_bytes": 1927724,
+      "sha256": "7a35bfd31c3b49ec79bbc967f9c78a7d21c3875135162be2005d337c6ffb6d1c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/body_year_status.json",
+      "size_bytes": 3883567,
+      "sha256": "844febb208b4b706721b6955e5bf141ce3ff1339750a2f79f9ecd1a3e3485f86",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/cash_blocks.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/checks.json",
+      "size_bytes": 18513,
+      "sha256": "fe8905653433ffaa77408e39fa4e1cc69227224109c3d8bba17ee9cfc4639058",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/control_comparison.json",
+      "size_bytes": 331,
+      "sha256": "8684452d31509bd97e739b3c0227ccc04db49ac211f061529bbdf7874015f5c5",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/cumulative_by_year.csv",
+      "size_bytes": 9483,
+      "sha256": "c0e63c91e9e8f2ae333dcde9c392d317a3ffa05f5759373900afe0badb280d34",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/deposit_events.json",
+      "size_bytes": 100004,
+      "sha256": "8ebf93672fbc06fc6a839a57851d24825c0cf125f8edd79dd1f0f9f3491b2089",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/deposits_yearly.csv",
+      "size_bytes": 1174245,
+      "sha256": "f82147b7ca6e36a0706d9db1512b2324629e13d31091acca15e47bbf5ecd9a8b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/earmark_receipts.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/expansion_decisions.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/input_identity.json",
+      "size_bytes": 1394,
+      "sha256": "3c384f2f485aac80d17183fe8cd8d84795da4373d5adff09f702bb0a642d4288",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/inventory.csv",
+      "size_bytes": 15685,
+      "sha256": "32744db453957f9845a0fed9d7bcf775943cf429bb35d4c8cc54aeb97824017d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/inventory.json",
+      "size_bytes": 109276,
+      "sha256": "b9833506abe78e8fa2a3d79fdcc018f5897b3ad2ec2d0c1c3168b741cbecb7b2",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/pooled_spending.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/selection_decisions.json",
+      "size_bytes": 12033,
+      "sha256": "2ec9727ddc50e7270ac7acfdc6f3252f4d1631f20915258b92a467e7cc241666",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/settlement/REPORT.md",
+      "size_bytes": 10917,
+      "sha256": "d4514088a57e6e6d320c6e4fc997198b25b47264c11c42a6407ed509b09aa07e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/settlement/body_year.csv",
+      "size_bytes": 5685529,
+      "sha256": "a9ee8b3e8cede2fcf67ab47e25f5eb311c74f86c079198c607934cf530cda32a",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/settlement/body_year.json",
+      "size_bytes": 7033637,
+      "sha256": "c7e31e8dcdc2ff6e488b2f5c71c6ef3b7c564ee10be27beec43c95639166e201",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/settlement/canon_body.csv",
+      "size_bytes": 8702,
+      "sha256": "4f237066ca3eebdb1ee226b8b8878c07b653ac6f0de3446efb4b6bc4781324e9",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/settlement/canon_system.csv",
+      "size_bytes": 1667,
+      "sha256": "24c71c149b46dc232a12a90aba439f8c874ea0e4e134be812de9e9f380767fe9",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/settlement/identity.json",
+      "size_bytes": 1064,
+      "sha256": "b0b73d79977d94e65acba76a24a57cfbd7dc06e1fcaa6ac307164b490c4d7743",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/settlement/summary.json",
+      "size_bytes": 3103,
+      "sha256": "edfd5b6847f6b150057068fdf98ed548c1de3cbad506c3ad09466bc9847606ba",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/settlement/yearly.csv",
+      "size_bytes": 24263,
+      "sha256": "10c3ddf7f093554f80b5de563be5d36c5fec12b4dbf04e6981f96c9b02842a33",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 1871080,
+      "sha256": "2c5989c958bfd0e9e6a86cbf01ac2f9866652e438ecc0da583ebf56649336cf5",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/site_lifecycle.json",
+      "size_bytes": 39419,
+      "sha256": "1260828654637e7c427e7c14bcbfa2de5ba0f898b9f961bf3045d0382272001e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/sponsor_limit_blocks.json",
+      "size_bytes": 2944,
+      "sha256": "f133f2234d79009a7d933d67b14387467f197ba79941e773f9cc05ae2a1c306e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/summary.json",
+      "size_bytes": 36619,
+      "sha256": "a40d72326f97f388087d0803f7961a32964bd10192c26e6d77f204b7f510d67c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/targets.csv",
+      "size_bytes": 165713,
+      "sha256": "af08b97293f9fbd43711bf0885d70105b2e70e049283acc777148588e7bcda51",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/targets.json",
+      "size_bytes": 418695,
+      "sha256": "dde18037a0773925b0c51b6136e2eb91765f0ac37cdee9e031b74ade4a41e1e7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_A0/yearly.csv",
+      "size_bytes": 14235,
+      "sha256": "d6ce28b9a28ad22d962160510ea30d5c57f2f1657c1c18089177b343da7768b4",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/body_year_status.csv",
+      "size_bytes": 1902532,
+      "sha256": "0293e00acbc90100fcc083dabc9bcc9341b3db408b6afaf07a723ff8d9990504",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/body_year_status.json",
+      "size_bytes": 3858375,
+      "sha256": "9ef41eec9a695fd1c47d31926e9db331ac04c01f0bac19d6bf14ee7d249b95a0",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/cash_blocks.json",
+      "size_bytes": 75356,
+      "sha256": "f63d039df87d17c39d3691bdc861a94334cd12740c6d5fb6a39a21571543b311",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/checks.json",
+      "size_bytes": 18513,
+      "sha256": "29f6ac0c414c21b36affc406643375e036cb978eeb6979d12147f382a6de4667",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/control_comparison.json",
+      "size_bytes": 331,
+      "sha256": "8684452d31509bd97e739b3c0227ccc04db49ac211f061529bbdf7874015f5c5",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/cumulative_by_year.csv",
+      "size_bytes": 9483,
+      "sha256": "ea29dba0e84795df915c89d31352acc7e03bf515ba6cab634804f35b395f990e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/deposit_events.json",
+      "size_bytes": 1097165,
+      "sha256": "2a2102c7e4601d103fc9db2b54bcff707b66a535b4126b1476bfd45708d91f5f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/deposits_yearly.csv",
+      "size_bytes": 1219169,
+      "sha256": "852d3e1a93d812c70b89049f93d6389b7c5dfc8e3d492c65876f09ec62cb53d3",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/earmark_receipts.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/expansion_decisions.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/input_identity.json",
+      "size_bytes": 1392,
+      "sha256": "1dfc895a0dab74f8c96f45775479fa09c4d3da9308f07600e7383d8e8a776568",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/inventory.csv",
+      "size_bytes": 15990,
+      "sha256": "2957945153bdd1db13f7389020a5a8a003b67f16d46507a5c36d58a9cd5a8b97",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/inventory.json",
+      "size_bytes": 110209,
+      "sha256": "2bfe032cc7b21dbae50dce34bc06db9238d9eafa17ba683a367534a4af47b5d8",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/pooled_spending.json",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/selection_decisions.json",
+      "size_bytes": 12254,
+      "sha256": "fd60a536d8282bc964dd929e06f3498f7b85adfffe509af94e26a319f0c7e3ef",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/settlement/REPORT.md",
+      "size_bytes": 10976,
+      "sha256": "be345550f7d6d241944b5a5b50d1bd1ed08de8f9be7c74cf10621ec093d2289c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/settlement/body_year.csv",
+      "size_bytes": 5656302,
+      "sha256": "983fabe622a4bc30fba545860e19f28ba3b1266361bc4962cd92cead80e24d4d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/settlement/body_year.json",
+      "size_bytes": 7003876,
+      "sha256": "25db60ced196d37d0d934f88602890374c7e22f9d75ab7c416f3937c6453e849",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/settlement/canon_body.csv",
+      "size_bytes": 8821,
+      "sha256": "a03571759f33954cec5960699ba6a538c2bfd44aeae8ef0d0f7494f2642cd1a6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/settlement/canon_system.csv",
+      "size_bytes": 1667,
+      "sha256": "8df14b0bb0a65f133ffb37ca48f2fb9185e40c77ad77283c546b3cc321a4756e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/settlement/identity.json",
+      "size_bytes": 1061,
+      "sha256": "e850d0a241032438ecc833e65369f4d30619f2965557052a1e998ec268e52894",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/settlement/summary.json",
+      "size_bytes": 3127,
+      "sha256": "81a127bfdffb2efe7e7d50e7a15eb7c1dc3746e0457c12ca92bd55649737361b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/settlement/yearly.csv",
+      "size_bytes": 24958,
+      "sha256": "92e764b3d3256f20f28f017073afc6ab8b43db4942c80eba48264b0f09ce2f83",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/share_1_price_x1_sales_4_report.json",
+      "size_bytes": 11749319,
+      "sha256": "d5ea4667b9aa246685a2abb6972a3dbcad5c881f1cc180ac7d2fe34dea40fa27",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/site_lifecycle.json",
+      "size_bytes": 100168,
+      "sha256": "2508789dee2c1fbcdf55ac7dfae1f7849424fb8a35a42b7bfc7c76138cd7a879",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/sponsor_limit_blocks.json",
+      "size_bytes": 2944,
+      "sha256": "f133f2234d79009a7d933d67b14387467f197ba79941e773f9cc05ae2a1c306e",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/summary.json",
+      "size_bytes": 34407,
+      "sha256": "367e556709fc1e5ffeb92ed402775cee6ff21df9b4bfe130962aea49c70bf63b",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/targets.csv",
+      "size_bytes": 2298627,
+      "sha256": "4675ab5256b400054702c79fd1c7bd1874e732e530eca9ccde510d5465856a28",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/targets.json",
+      "size_bytes": 6244899,
+      "sha256": "cc6a8af9fae0817888fd44504d1f3e803108d8b0be018c289230acf746898ef7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/S0_C/yearly.csv",
+      "size_bytes": 14814,
+      "sha256": "fda7c149083d249eac7824f61bd87acfe15b9e2a29dcd28a251194988f600ed6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/build_targets.py",
+      "size_bytes": 16527,
+      "sha256": "c54085354dd68d514e3f95175b797b2e023e1496a47b63697efd47ef67e508e7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/database_hashes_10.json",
+      "size_bytes": 162,
+      "sha256": "9abfcba3d39b2805539b2fc9492a3d9d4c080e6d5468e6021dad3f512f68b987",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/equivalence/ceres_equivalence_generic_projection.json",
+      "size_bytes": 4437245,
+      "sha256": "87cb798b0b856134f948c1158f08b60e047acda76c52277d792ab18cfd75b245",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/equivalence/ceres_equivalence_reference_projection.json",
+      "size_bytes": 4437245,
+      "sha256": "87cb798b0b856134f948c1158f08b60e047acda76c52277d792ab18cfd75b245",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/equivalence/ceres_equivalence_report.json",
+      "size_bytes": 593,
+      "sha256": "f36dcc3c66cbc3b326df4e1133361d819df77fc9aadddb6e0df6cdeafc0bb56d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/equivalence.json",
+      "size_bytes": 379,
+      "sha256": "77f2a50606ba50ce2115198488e7ee9bda714e06d217a784e278359f218ec501",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/expansion.py",
+      "size_bytes": 19117,
+      "sha256": "5b33220cadc4551d3269e27963a3d05405d6a4b14c90ffc821cde770224e4ff6",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/finalize.py",
+      "size_bytes": 9533,
+      "sha256": "d81321f43a31f42f83276947fafff4963c289640bf172b67052e57a0bf00ff34",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/finalize_first10.py",
+      "size_bytes": 10507,
+      "sha256": "36abed11e4c1cd82539eb62843d02235623155dd6eedb0c56522da6edc5e6e7c",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/hidden_field_test.json",
+      "size_bytes": 182,
+      "sha256": "0e24d48a9da3260f8484a4ea43adb8d67117a6fa100b8d101e863a3df4d23139",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/inventory.py",
+      "size_bytes": 7441,
+      "sha256": "c18b24434abd33cfd238d8541a6268c50c72a15e9417beff114bd9c39a3b9aa3",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/lifecycle.py",
+      "size_bytes": 34893,
+      "sha256": "40f1a3c4601fb7c1901974c29e080471f9d8088506d2581db56157e398ae81a0",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/place_settings.json",
+      "size_bytes": 3821,
+      "sha256": "67bf9c97002e81901b191867ef18740d494427bca8548fb3ff6c733f3f720108",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/results_10.json",
+      "size_bytes": 497767,
+      "sha256": "9caeaaa8eb68715cd93d61b3e91a07b62ff3faf274aafc49e3dc71856bf4afa7",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_case.py",
+      "size_bytes": 10434,
+      "sha256": "87f2c5d287d651c07ded049459c002af7f4b1ea46ac112af68866a7181237c20",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_life.py",
+      "size_bytes": 18996,
+      "sha256": "6e82286bc0e83f6bdc7995b4df7225192fed36ed9c767f3983cd247275c6f4ee",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_multi_project.py",
+      "size_bytes": 26364,
+      "sha256": "892f96f5851118c1f8beb2492112b372a591a0e7d8cc91d317cfb3ea54f6ecbc",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_second.py",
+      "size_bytes": 13272,
+      "sha256": "8f08f13d4a85cbe3843f66283d2bb25b8c329990957a15dbfcd44121640d01c3",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_sweep.py",
+      "size_bytes": 19773,
+      "sha256": "b78d3607483486f13e4af2609142d5038a27cebb54dbd8c9acebca84917395e8",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/scenario.json",
+      "size_bytes": 61618,
+      "sha256": "14064e25d4b2b336a13bbc6e6d3f6b5406b8bcdab7a788d092f446e9eb6fa8f1",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/scenario_portfolio.json",
+      "size_bytes": 1748,
+      "sha256": "a86cb3c73cc54b5ead31fe256cdb96e34c3a036e02330cac20f706f9af113bbf",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/settings.json",
+      "size_bytes": 4869,
+      "sha256": "e5c9fd909bd229b00b87efcb3ff2d3ea3f006168de849cd35190eaedc3f7cbd1",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/settlements.py",
+      "size_bytes": 38428,
+      "sha256": "6f5121d4369ba6433c67c8e5cddab89b2ea2c811fb8f221d8916a17dc99f9edf",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/study.py",
+      "size_bytes": 4580,
+      "sha256": "c4f1a062855de54b09ead8b6198ef10e66efa0072a2e8ed6e269234d1388c94f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/targets.py",
+      "size_bytes": 13187,
+      "sha256": "736411d5425b3979567ed671902a6368e735d81527580d5d79addeeb5da6988f",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/verify_output.py",
+      "size_bytes": 8601,
+      "sha256": "2ca7ab13593b7e4403fd89095fa2f254870205ab2d705f0d452e6e3d9c65cd8d",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/yearly_chart_10.csv",
+      "size_bytes": 174935,
+      "sha256": "486cb072f418d359489d8c26a0e2b68d557a91fac19f70daeea29175aa79f866",
+      "commit_raw": true
+    },
+    {
+      "path": "simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/yearly_totals_10.csv",
+      "size_bytes": 158697,
+      "sha256": "fce6fce2a5f2e0b2698ad50412e660dcbd76dce0bf18f9fbde3a2d5ad23d5505",
+      "commit_raw": true
+    }
+  ],
+  "external": "Existing runtime VM PostgreSQL service, world ID and metadata identity are recorded per run; credentials never included; original DB stays external."
+}
