@@ -1,0 +1,357 @@
+{
+  "body_catalog": [
+    "AMUN",
+    "APOPHIS",
+    "ARIEL",
+    "ARROKOTH",
+    "ASTEROID_6178",
+    "ATLAS3I",
+    "BENNU",
+    "BORISOV",
+    "BORRELLY",
+    "BRAILLE",
+    "CALLISTO",
+    "CERES",
+    "CHARON",
+    "CHIRON",
+    "COMET_67P",
+    "COMET_HALLEY",
+    "DACTYL",
+    "DAVIDA",
+    "DEIMOS",
+    "DIDYMOS",
+    "DINKINESH",
+    "DIONE",
+    "DONALDJOHANSON",
+    "ENCELADUS",
+    "ERIS",
+    "EROS",
+    "EUROPA",
+    "EURYBATES",
+    "GANYMEDE",
+    "GASPRA",
+    "GONGGONG",
+    "HARTLEY2",
+    "HAUMEA",
+    "HYDRA",
+    "HYGIEA",
+    "HYPERION",
+    "IAPETUS",
+    "IDA",
+    "INTERAMNIA",
+    "IO",
+    "ITOKAWA",
+    "IXION",
+    "JUNO",
+    "KERBEROS",
+    "KLEOPATRA",
+    "LEUCUS",
+    "LUTETIA",
+    "MAKEMAKE",
+    "MARS",
+    "MATHILDE",
+    "MERCURY",
+    "MIMAS",
+    "MIRANDA",
+    "MOON",
+    "MS4",
+    "NEREID",
+    "NIX",
+    "OBERON",
+    "ORCUS",
+    "ORUS",
+    "OUMUAMUA",
+    "PALLAS",
+    "PATROCLUS",
+    "PHOBOS",
+    "PHOEBE",
+    "PLUTO",
+    "POLYMELE",
+    "PROTEUS",
+    "PSYCHE",
+    "QUAOAR",
+    "RHEA",
+    "RYUGU",
+    "SALACIA",
+    "SEDNA",
+    "SELAM",
+    "STEINS",
+    "STYX",
+    "SWIFTTUTTLE",
+    "TEMPEL1",
+    "TETHYS",
+    "THEMIS",
+    "TITAN",
+    "TITANIA",
+    "TOUTATIS",
+    "TRITON",
+    "UMBRIEL",
+    "VARUNA",
+    "VENUS",
+    "VESTA",
+    "WILD2"
+  ],
+  "body_year_cells": 18090,
+  "classification": "TEST_ONLY_NONCANON_DERIVED_NO_ECONOMIC_FEEDBACK",
+  "control_sha256": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+  "control_verification": "Recorded digest matched three pinned reports; not recomputed (no saved stable projection; no re-simulation)",
+  "database_sha256_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "database_sha256_before": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "destination_market_counts": {
+    "earth_market": 224
+  },
+  "hidden_field_clean_inputs_accepted": 1,
+  "hidden_field_injections_rejected": 2,
+  "missing_destination_location_count": 224,
+  "missing_project_decision_traces": [],
+  "missing_reference_flight_days": [
+    {
+      "body": "MOON",
+      "year": 2039
+    },
+    {
+      "body": "MOON",
+      "year": 2040
+    },
+    {
+      "body": "MOON",
+      "year": 2041
+    },
+    {
+      "body": "MOON",
+      "year": 2042
+    }
+  ],
+  "missing_sale_amounts": [
+    {
+      "body": "CERES",
+      "year": 2039
+    },
+    {
+      "body": "CERES",
+      "year": 2040
+    },
+    {
+      "body": "CERES",
+      "year": 2041
+    },
+    {
+      "body": "CERES",
+      "year": 2042
+    }
+  ],
+  "missing_sale_transaction_refs": [
+    {
+      "body": "CERES",
+      "year": 2039
+    },
+    {
+      "body": "CERES",
+      "year": 2040
+    },
+    {
+      "body": "CERES",
+      "year": 2041
+    },
+    {
+      "body": "CERES",
+      "year": 2042
+    }
+  ],
+  "missing_shipment_travel_time_count": 224,
+  "operation_calendar_years_counts": {
+    "5": 56
+  },
+  "operation_elapsed_years_counts": {
+    "4": 56
+  },
+  "orbital_sensitivity": {
+    "default": {
+      "nodes": 29,
+      "start_year_counts": {
+        "2039": 7,
+        "2040": 4,
+        "2041": 3,
+        "2042": 1,
+        "2044": 1,
+        "2046": 1,
+        "2047": 2,
+        "2048": 1,
+        "2049": 1,
+        "2050": 1,
+        "2052": 1,
+        "2056": 1,
+        "2057": 1,
+        "2064": 1,
+        "2065": 2,
+        "2140": 1
+      },
+      "threshold": "1.5",
+      "unknown_bodies": [
+        "CERES"
+      ]
+    },
+    "high": {
+      "nodes": 0,
+      "start_year_counts": {},
+      "threshold": "2",
+      "unknown_bodies": [
+        "CERES"
+      ]
+    },
+    "low": {
+      "nodes": 55,
+      "start_year_counts": {
+        "2039": 14,
+        "2040": 10,
+        "2041": 8,
+        "2042": 1,
+        "2043": 3,
+        "2044": 2,
+        "2046": 1,
+        "2047": 2,
+        "2048": 2,
+        "2049": 1,
+        "2050": 2,
+        "2052": 1,
+        "2055": 1,
+        "2056": 2,
+        "2057": 1,
+        "2064": 1,
+        "2065": 2,
+        "2140": 1
+      },
+      "threshold": "1",
+      "unknown_bodies": [
+        "CERES"
+      ]
+    }
+  },
+  "orbital_unknown_from_year": {
+    "CERES": 2039
+  },
+  "record_counts": {
+    "FLOWS": 224,
+    "INSTITUTIONS": 56,
+    "ORBITAL_INFRASTRUCTURE": 29,
+    "POPULATIONS": 86,
+    "SURFACE_INFRASTRUCTURE": 56
+  },
+  "run_identity_sha256": "5f5a8316f8f52b2ab1f6c868739a7ac0aac97e69db3f0ac502648ddca43bf62d",
+  "settings_sha256": "67bf9c97002e81901b191867ef18740d494427bca8548fb3ff6c733f3f720108",
+  "sites_without_last_sale": [],
+  "sponsor_catalog": [
+    "Australian Space Agency",
+    "Axiom",
+    "Blue Origin",
+    "CNES",
+    "CNSA",
+    "CSA",
+    "DLR",
+    "ESA",
+    "ISRO",
+    "Interlune",
+    "Isar Aerospace",
+    "JAXA",
+    "KASA",
+    "LandSpace",
+    "NASA",
+    "Roscosmos",
+    "SpaceX",
+    "Starlab",
+    "UAE Space Agency",
+    "ispace"
+  ],
+  "staff_sensitivity": {
+    "default": {
+      "crew_person_years": "5100",
+      "job_slots_across_sites": "1020",
+      "peak_simultaneous_crew": "656",
+      "peak_years": [
+        2042
+      ],
+      "resident_site_years": 90,
+      "resident_sites": 30,
+      "staff_per_capacity": "4"
+    },
+    "double": {
+      "crew_person_years": "10200",
+      "job_slots_across_sites": "2040",
+      "peak_simultaneous_crew": "1312",
+      "peak_years": [
+        2042
+      ],
+      "resident_site_years": 168,
+      "resident_sites": 56,
+      "staff_per_capacity": "8"
+    },
+    "half": {
+      "crew_person_years": "2550.0",
+      "job_slots_across_sites": "510.0",
+      "peak_simultaneous_crew": "328.0",
+      "peak_years": [
+        2042
+      ],
+      "resident_site_years": 0,
+      "resident_sites": 0,
+      "staff_per_capacity": "2.0"
+    }
+  },
+  "status_counts": {
+    "FLOWS": {
+      "NONE_HERE": 17866,
+      "NOT_MODELED": 0,
+      "PRESENT": 224
+    },
+    "INSTITUTIONS": {
+      "NONE_HERE": 7889,
+      "NOT_MODELED": 0,
+      "PRESENT": 10201
+    },
+    "LOCAL_INSTITUTIONS": {
+      "NONE_HERE": 0,
+      "NOT_MODELED": 18090,
+      "PRESENT": 0
+    },
+    "ORBITAL_INFRASTRUCTURE": {
+      "NONE_HERE": 12747,
+      "NOT_MODELED": 188,
+      "PRESENT": 5155
+    },
+    "POPULATIONS": {
+      "NONE_HERE": 17810,
+      "NOT_MODELED": 0,
+      "PRESENT": 280
+    },
+    "RESIDENT_HEADCOUNT": {
+      "NONE_HERE": 0,
+      "NOT_MODELED": 18090,
+      "PRESENT": 0
+    },
+    "RESIDENT_PRESENCE": {
+      "NONE_HERE": 18000,
+      "NOT_MODELED": 0,
+      "PRESENT": 90
+    },
+    "SHIPS": {
+      "NONE_HERE": 0,
+      "NOT_MODELED": 18090,
+      "PRESENT": 0
+    },
+    "SURFACE_INFRASTRUCTURE": {
+      "NONE_HERE": 7889,
+      "NOT_MODELED": 0,
+      "PRESENT": 10201
+    }
+  },
+  "surface_size_counts": {
+    "LARGE": 2,
+    "MEDIUM": 6,
+    "SMALL": 48
+  },
+  "world_id": "BUILD7-PERMANENT-RUNTIME-20261009-A",
+  "year_range": [
+    2026,
+    2226
+  ]
+}
