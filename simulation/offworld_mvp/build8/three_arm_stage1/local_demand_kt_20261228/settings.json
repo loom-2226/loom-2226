@@ -1,0 +1,102 @@
+{
+  "classification": "TEST_ONLY_NONCANON_DERIVED_NO_ECONOMIC_FEEDBACK",
+  "source_commit": "efba1a84d284abd5c6b5f631132c8ff01227d9c2",
+  "inputs": {
+    "step4": "../site_life_kt_20261227",
+    "place_settings": "../site_life_kt_20261227/place_settings.json",
+    "original_control": "../RENDEZVOUS_V2_PAIRED_REPLAY_REPORT_TEST_ONLY.json",
+    "baseline_control": "../moon_price_precedence_kt_20261023/summary.json",
+    "database": "data/LOOM_2226.sqlite3",
+    "canon_amendment": "canon/current/LOOM_2226_Earth_Biosynthetic_Canon_Amendment_v2.4b.md"
+  },
+  "expected_control_sha256": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+  "expected_database_sha256": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "baseline_runs": [
+    "A0",
+    "B",
+    "C",
+    "E"
+  ],
+  "sweep_runs": [
+    "C",
+    "E"
+  ],
+  "sweep_parameters": [
+    "service_multiplier",
+    "leaving_share",
+    "housing_capacity_per_capital",
+    "base_birth_rate"
+  ],
+  "sweep_factors": {
+    "half": "0.5",
+    "double": "2"
+  },
+  "inherited": {
+    "staff_per_capacity": "4",
+    "resident_jobs_threshold": "18",
+    "resident_consecutive_years": 3,
+    "operating_interval": "Commissioning to last sale inclusive, unchanged Step 3 rule"
+  },
+  "values": {
+    "service_multiplier": "0.5",
+    "founding_residents_per_base_job": "1.5",
+    "housing_capacity_per_capital": "100",
+    "base_birth_rate": "0.02",
+    "base_death_rate": "0.008",
+    "birth_crowding_slope": "1.0",
+    "death_crowding_slope": "0.004",
+    "leaving_share": "0.02",
+    "required_import_tonnes_per_person_year": "1"
+  },
+  "initial_population": "0",
+  "occupied_settlement_min_expected_residents": "1",
+  "flow_decimal_places": 18,
+  "decimal_working_precision": 80,
+  "rounding": "ROUND_HALF_EVEN",
+  "report_years": [
+    2040,
+    2100,
+    2226
+  ],
+  "raw_file_limit_bytes": 25000000,
+  "canon": {
+    "population": "biological",
+    "match": "Exact normalized body name only; no subdivision or reassignment of shared/free-space population",
+    "outside_model_systems": [
+      "Earth",
+      "Earth Orbit"
+    ],
+    "shared_body_notes": {
+      "PATROCLUS": "Canon Patroclus–Menoetius joint figure; no independent allocation.",
+      "PLUTO": "Pluto–Charon network separately retained.",
+      "CHARON": "Pluto–Charon network separately retained.",
+      "QUAOAR": "Quaoar–Orcus–Gonggong network only; no independent allocation.",
+      "ORCUS": "Quaoar–Orcus–Gonggong network only; no independent allocation.",
+      "GONGGONG": "Quaoar–Orcus–Gonggong network only; no independent allocation."
+    },
+    "unmatched_label": "Unmatched catalog bodies",
+    "source_status": "Atlas v3.2 body_zone_census biological allocations; Earth and synthetic figures are outside this offworld stock comparison."
+  },
+  "basis": {
+    "service_multiplier": "Placeholder: one service job for every two base jobs.",
+    "founding_residents_per_base_job": "Placeholder: workers and some dependants; no measured founder population.",
+    "housing_capacity_per_capital": "Placeholder: 100 residents per model currency committed; Step 4 Ceres capital 0.8973420490819302 gives about 90 capacity. This includes operating float, not measured housing.",
+    "base_birth_rate": "Illustrative young-settlement demographic, 0.02 births per resident-year at negligible density.",
+    "base_death_rate": "Illustrative young-settlement demographic, 0.008 deaths per resident-year at negligible density.",
+    "birth_crowding_slope": "Dimensionless placeholder: halves births per resident-year at capacity.",
+    "death_crowding_slope": "Placeholder 0.004 deaths per resident-year maximum additive crowding effect, half at capacity.",
+    "leaving_share": "Illustrative share of expected residents in excess of total jobs leaving per year.",
+    "required_import_tonnes_per_person_year": "Illustrative 1 tonne/person-year food and goods, requirements only; no deliveries or binding rule.",
+    "flow_decimal_places": "Fixed numerical representation (not a tolerance): round annual demographic flows to 18 decimal places, then assert exact stock conservation. No clipping or clamps.",
+    "occupied_settlement_min_expected_residents": "Approved 1 expected resident for occupancy count, not a stock cutoff; fractional expected residents preserved."
+  },
+  "annual_order": "Commissioned capacity; operating jobs; first qualifying founder inflow; calculate both births and deaths from pre-demographic stock including founders; departures from post-demographic stock in excess of base plus service jobs; record year-end stock and required annual imports based on it. No second founding, no immigration feedback.",
+  "not_modeled": [
+    "income_gap_migration",
+    "ships",
+    "cohorts",
+    "imports_delivered",
+    "local_institutions"
+  ],
+  "no_economic_feedback": true
+}
