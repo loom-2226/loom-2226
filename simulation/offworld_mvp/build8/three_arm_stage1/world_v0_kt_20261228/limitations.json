@@ -1,0 +1,145 @@
+[
+  {
+    "id": "V0_NONCANON",
+    "wording": "Experimental scenario, not canon or an empirical forecast; all authored economic and settlement parameters are placeholders.",
+    "source": "REPORT.md; local_demand_settings.json:classification",
+    "targets": [
+      "ALL"
+    ]
+  },
+  {
+    "id": "RESOURCE_PRIORS",
+    "wording": "Resource families are categorical fictional priors in a modeled prospecting domain; found presence is used as economic eligibility, not a measured deposit or grade.",
+    "source": "simulation/offworld_mvp/build7/inputs/BUILD7_MATERIAL_FAMILY_PRIORS_V1.json:standing,numeric_choices; study.py:57–78; scenario.json:family_assignment",
+    "targets": [
+      "SURFACE_INFRASTRUCTURE",
+      "ORBITAL_INFRASTRUCTURE",
+      "FLOWS"
+    ]
+  },
+  {
+    "id": "FLAT_EARTH_MARKET",
+    "wording": "Mineral sales use flat authored prices, price multiplier 1 and Earth as the only buyer; Earth economic growth and interbody trade do not drive demand.",
+    "source": "scenario.json:material_families,annual_earth_inflow_model_currency; runs/O1/input_identity.json:family_price_table,settings.price_multiplier",
+    "targets": [
+      "SURFACE_INFRASTRUCTURE",
+      "FLOWS"
+    ]
+  },
+  {
+    "id": "FIXED_SITE_SIZE",
+    "wording": "Mine capacity is a fixed authored family template; investment adds projects rather than expanding a mine; capital includes mission and operating float.",
+    "source": "scenario.json:material_families.productive_capacity; place_settings.json:surface.capital_basis",
+    "targets": [
+      "SURFACE_INFRASTRUCTURE",
+      "POPULATIONS"
+    ]
+  },
+  {
+    "id": "FINITE_SCHEDULE",
+    "wording": "O1 uses a 100-year scheduled life, 125 annual extraction units per body-family, and zero discovery; no price-driven reserves or annual closure decision.",
+    "source": "runs/O1/input_identity.json:site_life,settings.discovery_units_per_operating_year; local_demand_settings.json:reserve_basis",
+    "targets": [
+      "SURFACE_INFRASTRUCTURE",
+      "FLOWS",
+      "POPULATIONS"
+    ]
+  },
+  {
+    "id": "NO_RETIREMENT",
+    "wording": "Commissioned surface assets, orbital nodes and owner presence persist even when sales stop; there is no modeled retirement or owner-departure rule.",
+    "source": "place_settings.json:surface.asset_end,orbital.end,institutions.end; local_demand_settings.json:local_demand.rules.expansion",
+    "targets": [
+      "SURFACE_INFRASTRUCTURE",
+      "ORBITAL_INFRASTRUCTURE",
+      "INSTITUTIONS",
+      "LOCAL_CAPACITY"
+    ]
+  },
+  {
+    "id": "ORBITAL_PROXY",
+    "wording": "An orbital node is a derived threshold crossing in annual sales, not a separately built station or separate decision; no facility location or docking geometry.",
+    "source": "place_settings.json:orbital; targets.py:120–158",
+    "targets": [
+      "ORBITAL_INFRASTRUCTURE"
+    ]
+  },
+  {
+    "id": "NO_PRECISE_LOCATION",
+    "wording": "Facilities are associated with a body, not precise surface or orbital positions; not navigable docking or landing targets.",
+    "source": "inventory.py:FIELDS; targets.py:VIEW_FIELDS; local_capacity_projects.json:body",
+    "targets": [
+      "SURFACE_INFRASTRUCTURE",
+      "ORBITAL_INFRASTRUCTURE",
+      "LOCAL_CAPACITY"
+    ]
+  },
+  {
+    "id": "OWNER_PRESENCE",
+    "wording": "Institutions are owner agency/company presence only; independent local institutions are NOT_MODELED.",
+    "source": "place_settings.json:institutions.local_institutions",
+    "targets": [
+      "INSTITUTIONS"
+    ]
+  },
+  {
+    "id": "DEMOGRAPHY_PROXY",
+    "wording": "Population is a fractional expected stock; founding, housing, births, deaths, and departures are authored formulas. Housing is a capital proxy, not built housing inventory. Settlement/outpost is a display classification only.",
+    "source": "settings.json:values,inherited; local_demand.py:230–241; world_settings.json:settlement_min_expected_residents",
+    "targets": [
+      "POPULATIONS"
+    ]
+  },
+  {
+    "id": "LOCAL_DEMAND_PROXY",
+    "wording": "Local needs and jobs are aggregate placeholder rates, one-year lag, paid from household/supplier and settlement accounts; no new outside demand; capacity is modular and not spatially located.",
+    "source": "local_demand_settings.json:local_demand,step6.runs; local_demand.py:162–241",
+    "targets": [
+      "LOCAL_CAPACITY",
+      "POPULATIONS"
+    ]
+  },
+  {
+    "id": "NO_MIGRATION_IMPORTS",
+    "wording": "Income-gap migration, cohorts, ships and delivered imports are NOT_MODELED; import requirements do not bind on population.",
+    "source": "settings.json:not_modeled,values.required_import_tonnes_per_person_year",
+    "targets": [
+      "POPULATIONS",
+      "FLOWS"
+    ]
+  },
+  {
+    "id": "SALE_NOT_SHIPMENT",
+    "wording": "Each flow is a recorded sale count and family quantity, not a physical shipment or ship. Actual destinations and shipment journeys are NOT_MODELED; any flight time is an outbound mission quote only.",
+    "source": "place_settings.json:flows; targets.py:SALE_FIELDS",
+    "targets": [
+      "FLOWS"
+    ]
+  },
+  {
+    "id": "STARTS_AND_FUNDING",
+    "wording": "Starts are affordability- and deposit-limited and capped at one per sponsor per year; O1 has 100% mine reinvestment share, no payback test, and two years operating-cost retention. First projects use sponsor/financier funding and local projects use settlement investment.",
+    "source": "local_demand_settings.json:step6,owner_reinvestment,plumbing; runs/O1/input_identity.json:settings",
+    "targets": [
+      "SURFACE_INFRASTRUCTURE",
+      "LOCAL_CAPACITY"
+    ]
+  },
+  {
+    "id": "KERNEL_RESIDUAL",
+    "wording": "Inherited whole-kernel decimal diagnostic is nonzero; its existing convention is untouched. New body-account reconciliation is exactly zero; this is not a claim of zero global residual.",
+    "source": "inherited_kernel_residual_summary.json; REPORT.md",
+    "targets": [
+      "ALL"
+    ]
+  },
+  {
+    "id": "AGGREGATE_LINEAGE",
+    "wording": "Annual population and need rows are formulas without separate decisions; linked contributing projects and prior population are derived references, not invented decisions or individual job allocation.",
+    "source": "local_demand.py:175–241; local_export.py:14–51",
+    "targets": [
+      "POPULATIONS",
+      "LOCAL_CAPACITY"
+    ]
+  }
+]
