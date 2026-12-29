@@ -1,0 +1,69 @@
+{
+  "classification": "PLACEHOLDER",
+  "occupancy_threshold": "0.80",
+  "housing_growth": "0.05",
+  "depot_discount": "0.30",
+  "migration_response_on": "0.10",
+  "migration_response_off": "0.05",
+  "housing_capacity_per_capital": "100",
+  "switches_default": {
+    "H": false,
+    "D": false,
+    "M": false
+  },
+  "grid": {
+    "A0": {
+      "H": false,
+      "D": false,
+      "M": false
+    },
+    "A1": {
+      "H": true,
+      "D": false,
+      "M": false
+    },
+    "A2": {
+      "H": false,
+      "D": true,
+      "M": false
+    },
+    "A3": {
+      "H": false,
+      "D": false,
+      "M": true
+    },
+    "A4": {
+      "H": true,
+      "D": true,
+      "M": true
+    },
+    "A5": {
+      "H": false,
+      "D": true,
+      "M": true
+    },
+    "A6": {
+      "H": true,
+      "D": false,
+      "M": true
+    },
+    "A7": {
+      "H": true,
+      "D": true,
+      "M": false
+    }
+  },
+  "housing_basis": "Opening residents divided by housing after current commissioning, before annual local spending and demographic step. Full growth funded from investment; expected-person quantum, cost ceiling to existing currency quantum. Unfunded request does not expand.",
+  "attribution_basis": "Existing workers notionally allocated proportionally to current jobs, hence vacancies by job type proportional to job counts. Split actual arrivals into 18-decimal flows by largest remainder; no effect on model.",
+  "report_bodies": [
+    "MARS",
+    "CERES"
+  ],
+  "report_years": [
+    2050,
+    2100,
+    2150,
+    2200,
+    2226
+  ]
+}
