@@ -1,0 +1,25 @@
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/programs_kt_20261229/run_multi_project.py", line 51, in run
+    result=run_cast_payments(share=CERES_T('share'),end_year=end,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/route1_cast_payments.py", line 169, in run_cast_payments
+    rows, kernel = run_gate2(share=share, scenario=scenario, end_year=end_year,
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/programs_kt_20261229/checkpoint_gate.py", line 351, in run_gate2
+    campaign_trial.on_year(year,k,current)
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/programs_kt_20261229/frontier.py", line 112, in on_year
+    super().on_year(year,k,rows)
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/programs_kt_20261229/growth.py", line 73, in on_year
+    super().on_year(year,k,rows)
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/programs_kt_20261229/owner_reinvestment.py", line 61, in on_year
+    super().on_year(year,k,rows)
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/programs_kt_20261229/local_demand.py", line 401, in on_year
+    self.local.advance(k,self,year)
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/programs_kt_20261229/local_demand.py", line 353, in advance
+    pop,births,deaths,departures=st.demographic_step(last,founders+arrivals if self.migration_response else founders,self.housing[b],J/self.workforce_fraction if self.wd else J,v,quantum)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/programs_kt_20261229/settlements.py", line 203, in demographic_step
+    ensure(K > 0, "population without habitat capacity")
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/programs_kt_20261229/settlements.py", line 41, in ensure
+    raise ValueError(message)
+ValueError: population without habitat capacity
+WORKER exit 1
