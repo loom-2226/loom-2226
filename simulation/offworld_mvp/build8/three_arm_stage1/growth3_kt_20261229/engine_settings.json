@@ -1,0 +1,60 @@
+{
+  "classification": "PLACEHOLDER",
+  "source_designation": "EARTH_LONG_RUN_ECONOMIC_BASELINE_v4_2026_09_24",
+  "source_year": 2026,
+  "economies": 80,
+  "source_files": {
+    "countries_2026_2031.ndjson": "8524ada09880514088d8293df84b0cd5c4eac30dcf8d694b72192c75096e9f7c",
+    "country_sectors_2026_2031.ndjson": "89ef56eab829c67b8b660039ebb00da2f3e10bc88dbc1f14b4509f97e2709070"
+  },
+  "selected_sectors": [
+    "CERTIFICATION_METROLOGY",
+    "COMPUTE",
+    "MEDICINE"
+  ],
+  "employment_by_sector": {
+    "CERTIFICATION_METROLOGY": "70560095.55871716162134",
+    "COMPUTE": "73462544.1148784089376",
+    "MEDICINE": "134980921.1303222161137"
+  },
+  "population": "6764256338.999999994",
+  "jobs_per_resident": "0.041246745661499359",
+  "body_type_jobs_per_resident": {
+    "ASTEROID": "0.041246745661499359",
+    "BINARY_ASTEROID_PRIMARY": "0.041246745661499359",
+    "CENTAUR": "0.041246745661499359",
+    "COMET": "0.041246745661499359",
+    "DWARF_PLANET": "0.041246745661499359",
+    "INTERSTELLAR_OBJECT": "0.041246745661499359",
+    "NATURAL_SATELLITE": "0.041246745661499359",
+    "NEAR_EARTH_ASTEROID": "0.041246745661499359",
+    "PLANET": "0.041246745661499359",
+    "TRANS_NEPTUNIAN_OBJECT": "0.041246745661499359",
+    "TROJAN_ASTEROID": "0.041246745661499359"
+  },
+  "body_type_basis": "Uniform Earth aggregate across the authored body-type table; no empirical basis for different rates. Broad SERVICES excluded to avoid double counting local services.",
+  "wage_per_job": "0.004",
+  "wage_basis": "PLACEHOLDER model currency per job-year, near M1 mean realized site payroll 0.00445760659; existing currency quantum and levy apply.",
+  "population_basis": "Opening resident stock before founders and current-year arrivals/births/deaths.",
+  "payer_basis": "Site sponsor route1 budget, proportional to count of existing commissioned productive site assets including idle sites. Pay the affordable currency-denominated portion, no reallocation or borrowing. Current-year mining commitments precede wages.",
+  "switches_default": {
+    "WD": false,
+    "J": false,
+    "X": false
+  },
+  "scale_by_run": {
+    "A0": "1.0",
+    "A1": "1.0",
+    "A2": "1.0",
+    "A3": "1.0",
+    "A4": "1.0",
+    "A5": "1.0",
+    "A6": "1.0",
+    "A7": "1.0"
+  },
+  "scale_classification": "PLACEHOLDER",
+  "comparison_bodies": [
+    "MARS",
+    "CERES"
+  ]
+}
