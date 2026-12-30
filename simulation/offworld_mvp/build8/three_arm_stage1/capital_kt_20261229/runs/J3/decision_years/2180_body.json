@@ -1,0 +1,4785 @@
+[
+  {
+    "body": "AMUN",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:000_AMUN_Australian Space Agency:FURTHER:3"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "AMUN",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.764523259000",
+        "existing": true,
+        "funds": "27.645232590003664084000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.667103458176395226",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:AMUN",
+        "quote_usd": "703240327.5633694",
+        "rank_score": "5.0897363250523344657896324787740207377321957046448041465609204971685880583765185E-10",
+        "sponsor": "Australian Space Agency",
+        "study_receipt": "tx-000524",
+        "study_reference": "route1:pr3b:observation:AMUN:A1:1:Australian Space Agency:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:AMUN:A1:1:Australian Space Agency:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:AMUN:A1:1:Australian Space Agency:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Australian Space Agency",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "APOPHIS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:001_APOPHIS_CNES:FURTHER:1"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "APOPHIS",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.706791103680",
+        "existing": false,
+        "funds": "17.067911036800735310000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "13.091389697249170931",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:APOPHIS",
+        "quote_usd": "702332360.2107551",
+        "rank_score": "1.8489300942681188778526576393719256597336561460564530135190636981011046673898179E-11",
+        "sponsor": "CNES",
+        "study_receipt": "tx-000905",
+        "study_reference": "route1:pr3b:observation:APOPHIS:A1:2:CNES:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:APOPHIS:A1:1:Axiom:2036",
+      "route1:pr3b:observation:APOPHIS:A1:2:CNES:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:APOPHIS:A1:1:Axiom:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Axiom",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:APOPHIS:A1:2:CNES:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CNES",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "ARIEL",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:002_ARIEL_Blue Origin:FURTHER:3"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "ARIEL",
+        "budget_before": "3.044955515407",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489882",
+        "envelope": "7.411869557779",
+        "existing": true,
+        "funds": "74.118695577793125432142857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.460593696851003349",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999949782168",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:ARIEL",
+        "quote_usd": "708942986.1506748",
+        "rank_score": "1.8306257754121779155200986655568632900565404468239614179611584777741118208273183E-7",
+        "sponsor": "Blue Origin",
+        "study_receipt": "tx-000530",
+        "study_reference": "route1:pr3b:observation:ARIEL:A1:1:Blue Origin:2036",
+        "wage_transaction": "tx-489883",
+        "wages": "2.898571992302",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:ARIEL:A1:1:Blue Origin:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:ARIEL:A1:1:Blue Origin:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Blue Origin",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "ARROKOTH",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:003_ARROKOTH_DLR:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "ARROKOTH",
+        "budget_before": "68.517901052271",
+        "budget_closing": "63.531038381928",
+        "decision_reference": "evt-489900",
+        "envelope": "71.030891369929",
+        "existing": true,
+        "funds": "710.3089136992900027826666666667",
+        "housing_added": "0",
+        "housing_cost": "4.716966043835918515",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999925173773",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:ARROKOTH",
+        "quote_usd": "1031266718.8469853",
+        "rank_score": "6.1671924707810719463263537448776687158084617404709059818627527684740041606728029E-8",
+        "sponsor": "DLR",
+        "study_receipt": "tx-000914",
+        "study_reference": "route1:pr3b:observation:ARROKOTH:A1:2:DLR:2037",
+        "wage_transaction": "tx-489901",
+        "wages": "2.100065800599",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:ARROKOTH:A1:1:CNES:2036",
+      "route1:pr3b:observation:ARROKOTH:A1:2:DLR:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:ARROKOTH:A1:1:CNES:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNES",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:ARROKOTH:A1:2:DLR:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "DLR",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "ASTEROID_6178",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:004_ASTEROID_6178_Australian Space Agency:FURTHER:4"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "ASTEROID_6178",
+        "budget_before": "1.012958436737",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489867",
+        "envelope": "2.764523259000",
+        "existing": true,
+        "funds": "27.645232590003664084000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "10.847356433600462840",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "150.642341898101378600",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:ASTEROID_6178",
+        "quote_usd": "702524149.8035799",
+        "rank_score": "1.5090814178422226271666334331848978132409725177048210135225603644631331783726496E-10",
+        "sponsor": "Australian Space Agency",
+        "study_receipt": "tx-004193",
+        "study_reference": "route1:pr3b:observation:ASTEROID_6178:A1:5:Australian Space Agency:2040",
+        "wage_transaction": "tx-489868",
+        "wages": "1.012958436737",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:ASTEROID_6178:A1:1:CNSA:2036",
+      "route1:pr3b:observation:ASTEROID_6178:A1:2:ISRO:2037",
+      "route1:pr3b:observation:ASTEROID_6178:A1:3:CSA:2038",
+      "route1:pr3b:observation:ASTEROID_6178:A1:5:Australian Space Agency:2040"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:ASTEROID_6178:A1:1:CNSA:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNSA",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:ASTEROID_6178:A1:2:ISRO:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "ISRO",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:ASTEROID_6178:A1:3:CSA:2038",
+        "result": "INSUFFICIENT",
+        "sponsor": "CSA",
+        "year": 2039
+      },
+      {
+        "observation_id": "route1:pr3b:observation:ASTEROID_6178:A1:4:Australian Space Agency:2039",
+        "result": "INSUFFICIENT",
+        "sponsor": "Australian Space Agency",
+        "year": 2040
+      },
+      {
+        "observation_id": "route1:pr3b:observation:ASTEROID_6178:A1:5:Australian Space Agency:2040",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Australian Space Agency",
+        "year": 2041
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "ATLAS3I",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:005_ATLAS3I_LandSpace:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "ATLAS3I",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0.669032457077",
+        "existing": true,
+        "funds": "6.69032457077640105742857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "162.553001659767706854",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:ATLAS3I",
+        "quote_usd": "789532621.8369446",
+        "rank_score": "7.7917485290695649071938921650014613345458997899995795140828817260460594559488991E-13",
+        "sponsor": "LandSpace",
+        "study_receipt": "tx-000938",
+        "study_reference": "route1:pr3b:observation:ATLAS3I:A1:2:LandSpace:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:ATLAS3I:A1:1:CSA:2036",
+      "route1:pr3b:observation:ATLAS3I:A1:2:LandSpace:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:ATLAS3I:A1:1:CSA:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "CSA",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:ATLAS3I:A1:2:LandSpace:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "LandSpace",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "BENNU",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:006_BENNU_DLR:FURTHER:6"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "BENNU",
+        "budget_before": "71.030891369929",
+        "budget_closing": "63.531038381928",
+        "decision_reference": "evt-489897",
+        "envelope": "71.030891369929",
+        "existing": true,
+        "funds": "710.3089136992900027826666666667",
+        "housing_added": "0",
+        "housing_cost": "91.149599688135390275",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999951591536",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:BENNU",
+        "quote_usd": "702370532.3235401",
+        "rank_score": "3.7834582984977889002838433818806416600748322610722135570037996089200134308212592E-12",
+        "sponsor": "DLR",
+        "study_receipt": "tx-000542",
+        "study_reference": "route1:pr3b:observation:BENNU:A1:1:DLR:2036",
+        "wage_transaction": "tx-489898",
+        "wages": "2.512990317658",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:BENNU:A1:1:DLR:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:BENNU:A1:1:DLR:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "DLR",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "BORISOV",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:007_BORISOV_Isar Aerospace:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "BORISOV",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0.520819449475",
+        "existing": false,
+        "funds": "5.20819449475235072068253968200000000000",
+        "housing_added": "0",
+        "housing_cost": "4.716962457337883959",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:BORISOV",
+        "quote_usd": "12889244378.25284",
+        "rank_score": "1.6447887331426804880122867278414361328298906622877486922774043392488909141430674E-12",
+        "sponsor": "Isar Aerospace",
+        "study_receipt": "tx-001447",
+        "study_reference": "route1:pr3b:observation:BORISOV:A1:3:Isar Aerospace:2038",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:BORISOV:A1:1:ESA:2036",
+      "route1:pr3b:observation:BORISOV:A1:2:CNES:2037",
+      "route1:pr3b:observation:BORISOV:A1:3:Isar Aerospace:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:BORISOV:A1:1:ESA:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "ESA",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:BORISOV:A1:2:CNES:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNES",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:BORISOV:A1:3:Isar Aerospace:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Isar Aerospace",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "BORRELLY",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:008_BORRELLY_Interlune:FURTHER:9"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "BORRELLY",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.501161475187",
+        "existing": false,
+        "funds": "25.011614751876206233571428571400000000000",
+        "housing_added": "0",
+        "housing_cost": "4.764399915001053774",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:BORRELLY",
+        "quote_usd": "705094504.1783382",
+        "rank_score": "7.1442345432504815747991515013756947415347387341000558293529717273250691913741195E-10",
+        "sponsor": "Interlune",
+        "study_receipt": "tx-000548",
+        "study_reference": "route1:pr3b:observation:BORRELLY:A1:1:Interlune:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:BORRELLY:A1:1:Interlune:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:BORRELLY:A1:1:Interlune:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Interlune",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "BRAILLE",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:009_BRAILLE_Isar Aerospace:FURTHER:8"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "BRAILLE",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0.520819449475",
+        "existing": true,
+        "funds": "5.20819449475235072068253968200000000000",
+        "housing_added": "0",
+        "housing_cost": "4.313432281570680849",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:BRAILLE",
+        "quote_usd": "704066605.860045",
+        "rank_score": "9.8783526115690482325612276418912584035263848750591809239376205030170149680085378E-9",
+        "sponsor": "Isar Aerospace",
+        "study_receipt": "tx-000551",
+        "study_reference": "route1:pr3b:observation:BRAILLE:A1:1:Isar Aerospace:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:BRAILLE:A1:1:Isar Aerospace:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:BRAILLE:A1:1:Isar Aerospace:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Isar Aerospace",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "CALLISTO",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:010_CALLISTO_CNSA:FURTHER:4"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "CALLISTO",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": true,
+        "funds": "9.2708057142857E-13",
+        "housing_added": "0",
+        "housing_cost": "3.862042673670988446",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:CALLISTO",
+        "quote_usd": "703010626.5214545",
+        "rank_score": "8.8775298816297706938262553055447412081379130323214215012094708550624135044204024E-7",
+        "sponsor": "CNSA",
+        "study_receipt": "tx-000968",
+        "study_reference": "route1:pr3b:observation:CALLISTO:A1:2:CNSA:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:CALLISTO:A1:1:ispace:2036",
+      "route1:pr3b:observation:CALLISTO:A1:2:CNSA:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:CALLISTO:A1:1:ispace:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "ispace",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:CALLISTO:A1:2:CNSA:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CNSA",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "CERES",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:011_CERES_ISRO:FURTHER:6"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "CERES",
+        "budget_before": "201.888682791865",
+        "budget_closing": "195.090165244804",
+        "decision_reference": "evt-489936",
+        "envelope": "201.888682791865",
+        "existing": true,
+        "funds": "2018.8868279186558096500000000",
+        "housing_added": "0",
+        "housing_cost": "4.698132029059101421",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999886083382",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:CERES",
+        "quote_usd": "703406960.9200035",
+        "rank_score": "1.4213095725997044164974188931807914283775350315813791725346038817616762427098035E-7",
+        "sponsor": "ISRO",
+        "study_receipt": "tx-000557",
+        "study_reference": "route1:pr3b:observation:CERES:A1:1:ISRO:2036",
+        "wage_transaction": "tx-489937",
+        "wages": "1.895333662905",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:CERES:A1:1:ISRO:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:CERES:A1:1:ISRO:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ISRO",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "CHARON",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:012_CHARON_JAXA:FURTHER:3"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "CHARON",
+        "budget_before": "13.393845735256",
+        "budget_closing": "8.731899633220",
+        "decision_reference": "evt-489954",
+        "envelope": "19.247154169332",
+        "existing": true,
+        "funds": "192.47154169332911486711111111100000000000",
+        "housing_added": "0",
+        "housing_cost": "4.458656867943940278",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999913125540",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:CHARON",
+        "quote_usd": "984421444.2025827",
+        "rank_score": "1.3806624314134865590224703216999743329601897190139020983292852219122920888081378E-7",
+        "sponsor": "JAXA",
+        "study_receipt": "tx-000560",
+        "study_reference": "route1:pr3b:observation:CHARON:A1:1:JAXA:2036",
+        "wage_transaction": "tx-489955",
+        "wages": "3.125889951539",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:CHARON:A1:1:JAXA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:CHARON:A1:1:JAXA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "JAXA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "CHIRON",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:013_CHIRON_KASA:FURTHER:4"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "CHIRON",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": true,
+        "funds": "4.14960666666667000000000000E-13",
+        "housing_added": "0",
+        "housing_cost": "4.717082134418341660",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:CHIRON",
+        "quote_usd": "709981816.161985",
+        "rank_score": "2.4783202658476634559066369811337004347532534678268456534954871085336824171007969E-8",
+        "sponsor": "KASA",
+        "study_receipt": "tx-000563",
+        "study_reference": "route1:pr3b:observation:CHIRON:A1:1:KASA:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:CHIRON:A1:1:KASA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:CHIRON:A1:1:KASA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "KASA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "COMET_67P",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:014_COMET_67P_JAXA:FURTHER:9"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "COMET_67P",
+        "budget_before": "19.247154169332",
+        "budget_closing": "8.731899633220",
+        "decision_reference": "evt-489945",
+        "envelope": "19.247154169332",
+        "existing": true,
+        "funds": "192.47154169332911486711111111100000000000",
+        "housing_added": "0",
+        "housing_cost": "8.535576623018759034",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999958879524",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:COMET_67P",
+        "quote_usd": "702703620.559434",
+        "rank_score": "2.8342872615753922164704929648072671426773808485442524235087222255106103900577991E-10",
+        "sponsor": "JAXA",
+        "study_receipt": "tx-001456",
+        "study_reference": "route1:pr3b:observation:COMET_67P:A1:3:JAXA:2038",
+        "wage_transaction": "tx-489946",
+        "wages": "2.074878755175",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:COMET_67P:A1:1:LandSpace:2036",
+      "route1:pr3b:observation:COMET_67P:A1:2:DLR:2037",
+      "route1:pr3b:observation:COMET_67P:A1:3:JAXA:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:COMET_67P:A1:1:LandSpace:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "LandSpace",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:COMET_67P:A1:2:DLR:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "DLR",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:COMET_67P:A1:3:JAXA:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "JAXA",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "COMET_HALLEY",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:015_COMET_HALLEY_NASA:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "COMET_HALLEY",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.574563150681",
+        "existing": true,
+        "funds": "15.745631506819804064857142857000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.767071102278912130",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:COMET_HALLEY",
+        "quote_usd": "979162383.6137352",
+        "rank_score": "1.1783012516615803500798192670692479241130903475700570486835708583142274076107519E-9",
+        "sponsor": "NASA",
+        "study_receipt": "tx-000569",
+        "study_reference": "route1:pr3b:observation:COMET_HALLEY:A1:1:NASA:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:COMET_HALLEY:A1:1:NASA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:COMET_HALLEY:A1:1:NASA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "NASA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "DACTYL",
+    "candidate_count": 0,
+    "candidate_projects": [],
+    "first_blocker": "NO_QUOTE",
+    "program_decisions": [
+      {
+        "body": "DACTYL",
+        "budget_before": "93.854780476161",
+        "budget_closing": "93.854780476161",
+        "decision_reference": "",
+        "envelope": "101.216039045569",
+        "existing": false,
+        "funds": "1012.160390455690708422000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.388054607508532423",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "NO_QUOTE",
+        "project_id": "settlement-program:DACTYL",
+        "quote_usd": "",
+        "rank_score": "",
+        "sponsor": "Roscosmos",
+        "study_receipt": "tx-000572",
+        "study_reference": "route1:pr3b:observation:DACTYL:A1:1:Roscosmos:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": false,
+    "study_references": [
+      "route1:pr3b:observation:DACTYL:A1:1:Roscosmos:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:DACTYL:A1:1:Roscosmos:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Roscosmos",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "DAVIDA",
+    "candidate_count": 0,
+    "candidate_projects": [],
+    "first_blocker": "OTHER",
+    "program_decisions": [
+      {
+        "body": "DAVIDA",
+        "budget_before": "1.246131242029",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489975",
+        "envelope": "1.246131242029",
+        "existing": true,
+        "funds": "12.461312420295799242714285714000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.296680414054564203",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "210.316556878396162465",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:DAVIDA",
+        "quote_usd": "702974895.9468541",
+        "rank_score": "4.4749332419999972741387749243554026454328964324344081260441129233376585915986476E-8",
+        "sponsor": "SpaceX",
+        "study_receipt": "tx-000575",
+        "study_reference": "route1:pr3b:observation:DAVIDA:A1:1:SpaceX:2036",
+        "wage_transaction": "tx-489976",
+        "wages": "1.246131242029",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:DAVIDA:A1:1:SpaceX:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:DAVIDA:A1:1:SpaceX:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "SpaceX",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "DEIMOS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:018_DEIMOS_Starlab:FURTHER:9"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "DEIMOS",
+        "budget_before": "1.846370667471",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489978",
+        "envelope": "1.846370667471",
+        "existing": true,
+        "funds": "18.463706674716737296349206351000000000000",
+        "housing_added": "0",
+        "housing_cost": "5.167079274535440253",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999918991341",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:DEIMOS",
+        "quote_usd": "702162452.2057512",
+        "rank_score": "1.7088697528301411615606442552513802416665381018305322738795470773797156118201559E-9",
+        "sponsor": "Starlab",
+        "study_receipt": "tx-000578",
+        "study_reference": "route1:pr3b:observation:DEIMOS:A1:1:Starlab:2036",
+        "wage_transaction": "tx-489979",
+        "wages": "1.625752144892",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:DEIMOS:A1:1:Starlab:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:DEIMOS:A1:1:Starlab:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Starlab",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "DIDYMOS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:019_DIDYMOS_ispace:FURTHER:4"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "DIDYMOS",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.944884940696",
+        "existing": false,
+        "funds": "29.44884940696431473144444444440000000000",
+        "housing_added": "0",
+        "housing_cost": "5.261913480003018006",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:DIDYMOS",
+        "quote_usd": "702267872.6565474",
+        "rank_score": "1.3530800809463691597857534152979031692473341522133149422159692382484266877039492E-10",
+        "sponsor": "ispace",
+        "study_receipt": "tx-000986",
+        "study_reference": "route1:pr3b:observation:DIDYMOS:A1:2:ispace:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:DIDYMOS:A1:1:UAE Space Agency:2036",
+      "route1:pr3b:observation:DIDYMOS:A1:2:ispace:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:DIDYMOS:A1:1:UAE Space Agency:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "UAE Space Agency",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:DIDYMOS:A1:2:ispace:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ispace",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "DINKINESH",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:020_DINKINESH_ISRO:FURTHER:1"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "DINKINESH",
+        "budget_before": "199.993349128960",
+        "budget_closing": "195.090165244804",
+        "decision_reference": "evt-489939",
+        "envelope": "201.888682791865",
+        "existing": true,
+        "funds": "2018.8868279186558096500000000",
+        "housing_added": "0",
+        "housing_cost": "69.696070230083671086",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999891478350",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:DINKINESH",
+        "quote_usd": "702656716.0578463",
+        "rank_score": "7.3408677777172096477780955564096703652389001793273133012161200481471967041603886E-12",
+        "sponsor": "ISRO",
+        "study_receipt": "tx-000989",
+        "study_reference": "route1:pr3b:observation:DINKINESH:A1:2:ISRO:2037",
+        "wage_transaction": "tx-489940",
+        "wages": "2.254941758844",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:DINKINESH:A1:1:Australian Space Agency:2036",
+      "route1:pr3b:observation:DINKINESH:A1:2:ISRO:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:DINKINESH:A1:1:Australian Space Agency:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Australian Space Agency",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:DINKINESH:A1:2:ISRO:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ISRO",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "DIONE",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:021_DIONE_Axiom:FURTHER:5"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "DIONE",
+        "budget_before": "0.299831827295",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489873",
+        "envelope": "2.210165468500",
+        "existing": true,
+        "funds": "22.101654685006118390126984126000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.464423797173461645",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "50.305557173031093305",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:DIONE",
+        "quote_usd": "703534119.750312",
+        "rank_score": "1.7874003116551316140273552106104146997128570924927081301291762276413434377701082E-7",
+        "sponsor": "Axiom",
+        "study_receipt": "tx-000587",
+        "study_reference": "route1:pr3b:observation:DIONE:A1:1:Axiom:2036",
+        "wage_transaction": "tx-489874",
+        "wages": "0.299831827295",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:DIONE:A1:1:Axiom:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:DIONE:A1:1:Axiom:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Axiom",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "DONALDJOHANSON",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:022_DONALDJOHANSON_LandSpace:FURTHER:22"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "DONALDJOHANSON",
+        "budget_before": "0.669032457077",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489960",
+        "envelope": "0.669032457077",
+        "existing": true,
+        "funds": "6.69032457077640105742857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "9.143823672570432522",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "115.490823382119915526",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:DONALDJOHANSON",
+        "quote_usd": "702825101.4764092",
+        "rank_score": "3.0304167635019726597466931301154607485509572924353904401590883668492637108316237E-10",
+        "sponsor": "LandSpace",
+        "study_receipt": "tx-000998",
+        "study_reference": "route1:pr3b:observation:DONALDJOHANSON:A1:2:LandSpace:2037",
+        "wage_transaction": "tx-489961",
+        "wages": "0.669032457077",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:DONALDJOHANSON:A1:1:Blue Origin:2036",
+      "route1:pr3b:observation:DONALDJOHANSON:A1:2:LandSpace:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:DONALDJOHANSON:A1:1:Blue Origin:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Blue Origin",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:DONALDJOHANSON:A1:2:LandSpace:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "LandSpace",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "ENCELADUS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:023_ENCELADUS_NASA:FURTHER:3"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "ENCELADUS",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.574563150681",
+        "existing": true,
+        "funds": "15.745631506819804064857142857000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.476718752867697948",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:ENCELADUS",
+        "quote_usd": "703682611.1640053",
+        "rank_score": "8.0026940821329748553669214440275588772548798600259097198876233198910569121432109E-8",
+        "sponsor": "NASA",
+        "study_receipt": "tx-001001",
+        "study_reference": "route1:pr3b:observation:ENCELADUS:A1:2:NASA:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:ENCELADUS:A1:1:CNES:2036",
+      "route1:pr3b:observation:ENCELADUS:A1:2:NASA:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:ENCELADUS:A1:1:CNES:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNES",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:ENCELADUS:A1:2:NASA:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "NASA",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "ERIS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:024_ERIS_Roscosmos"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "ERIS",
+        "budget_before": "96.632599959691",
+        "budget_closing": "93.854780476161",
+        "decision_reference": "evt-489972",
+        "envelope": "101.216039045569",
+        "existing": true,
+        "funds": "1012.160390455690708422000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.696967850388496300",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999894420785",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:ERIS",
+        "quote_usd": "1138560921913594.2",
+        "rank_score": "7.4797335973937393358124613868831403377925102252017066598662399007909389218902358E-14",
+        "sponsor": "Roscosmos",
+        "study_receipt": "tx-001004",
+        "study_reference": "route1:pr3b:observation:ERIS:A1:2:Roscosmos:2037",
+        "wage_transaction": "tx-489973",
+        "wages": "2.777819483530",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:ERIS:A1:1:CNSA:2036",
+      "route1:pr3b:observation:ERIS:A1:2:Roscosmos:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:ERIS:A1:1:CNSA:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNSA",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:ERIS:A1:2:Roscosmos:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Roscosmos",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "EROS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:025_EROS_CSA:FURTHER:3"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "EROS",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.671898656534",
+        "existing": true,
+        "funds": "16.718986565344507423000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.447921439746724548",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:EROS",
+        "quote_usd": "702476283.5499654",
+        "rank_score": "2.6947800092402491863660966739409323011462392836676505733647673390475826418843591E-9",
+        "sponsor": "CSA",
+        "study_receipt": "tx-000599",
+        "study_reference": "route1:pr3b:observation:EROS:A1:1:CSA:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:EROS:A1:1:CSA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:EROS:A1:1:CSA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CSA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "EUROPA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:026_EUROPA_SpaceX:FURTHER:7"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "EUROPA",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.246131242029",
+        "existing": true,
+        "funds": "12.461312420295799242714285714000000000000",
+        "housing_added": "0",
+        "housing_cost": "6.353998118110555117",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:EUROPA",
+        "quote_usd": "703327686.579552",
+        "rank_score": "3.4925486203765859438722928679972560866327668272395624254838978875636240463504360E-7",
+        "sponsor": "SpaceX",
+        "study_receipt": "tx-001007",
+        "study_reference": "route1:pr3b:observation:EUROPA:A1:2:SpaceX:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:EUROPA:A1:1:DLR:2036",
+      "route1:pr3b:observation:EUROPA:A1:2:SpaceX:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:EUROPA:A1:1:DLR:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "DLR",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:EUROPA:A1:2:SpaceX:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "SpaceX",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "EURYBATES",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:027_EURYBATES_ESA:FURTHER:6"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "EURYBATES",
+        "budget_before": "1987.538715570588",
+        "budget_closing": "1981.155171911940",
+        "decision_reference": "evt-489912",
+        "envelope": "1991.450252335920",
+        "existing": true,
+        "funds": "19914.502523359207438096666666667",
+        "housing_added": "0",
+        "housing_cost": "4.333198922443939740",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999914864332",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:EURYBATES",
+        "quote_usd": "703935553.3904812",
+        "rank_score": "9.8351214620185665452806741941635699200366723097183548975587267246441824201050759E-9",
+        "sponsor": "ESA",
+        "study_receipt": "tx-000605",
+        "study_reference": "route1:pr3b:observation:EURYBATES:A1:1:ESA:2036",
+        "wage_transaction": "tx-489913",
+        "wages": "2.005739835725",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:EURYBATES:A1:1:ESA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:EURYBATES:A1:1:ESA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ESA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "GANYMEDE",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:028_GANYMEDE_Axiom:FURTHER:28"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "GANYMEDE",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.210165468500",
+        "existing": false,
+        "funds": "22.101654685006118390126984126000000000000",
+        "housing_added": "0",
+        "housing_cost": "5.342738344164971787",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:GANYMEDE",
+        "quote_usd": "703149413.7889248",
+        "rank_score": "7.0116581445702373355752453397883675267094427885907864806479375546278838906760185E-7",
+        "sponsor": "Axiom",
+        "study_receipt": "tx-002456",
+        "study_reference": "route1:pr3b:observation:GANYMEDE:A1:4:Axiom:2039",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:GANYMEDE:A1:1:Interlune:2036",
+      "route1:pr3b:observation:GANYMEDE:A1:2:Starlab:2037",
+      "route1:pr3b:observation:GANYMEDE:A1:3:KASA:2038",
+      "route1:pr3b:observation:GANYMEDE:A1:4:Axiom:2039"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:GANYMEDE:A1:1:Interlune:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Interlune",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:GANYMEDE:A1:2:Starlab:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "Starlab",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:GANYMEDE:A1:3:KASA:2038",
+        "result": "INSUFFICIENT",
+        "sponsor": "KASA",
+        "year": 2039
+      },
+      {
+        "observation_id": "route1:pr3b:observation:GANYMEDE:A1:4:Axiom:2039",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Axiom",
+        "year": 2040
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "GASPRA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:029_GASPRA_Isar Aerospace:FURTHER:9"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "GASPRA",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0.520819449475",
+        "existing": true,
+        "funds": "5.20819449475235072068253968200000000000",
+        "housing_added": "0",
+        "housing_cost": "4.392443675957986736",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:GASPRA",
+        "quote_usd": "702710542.182285",
+        "rank_score": "1.9762740351384834883805071016965044262360414137077858849731071012398617361932702E-9",
+        "sponsor": "Isar Aerospace",
+        "study_receipt": "tx-000611",
+        "study_reference": "route1:pr3b:observation:GASPRA:A1:1:Isar Aerospace:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:GASPRA:A1:1:Isar Aerospace:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:GASPRA:A1:1:Isar Aerospace:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Isar Aerospace",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "GONGGONG",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:030_GONGGONG_ispace"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "GONGGONG",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.944884940696",
+        "existing": false,
+        "funds": "29.44884940696431473144444444440000000000",
+        "housing_added": "0",
+        "housing_cost": "4.696962457337883959",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:GONGGONG",
+        "quote_usd": "4933061883448.016",
+        "rank_score": "1.7263400216225147354905833840090724318833599603640493439350167354990625882272654E-11",
+        "sponsor": "ispace",
+        "study_receipt": "tx-000614",
+        "study_reference": "route1:pr3b:observation:GONGGONG:A1:1:ispace:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:GONGGONG:A1:1:ispace:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:GONGGONG:A1:1:ispace:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ispace",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "HARTLEY2",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:031_HARTLEY2_Starlab:FURTHER:4"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "HARTLEY2",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.846370667471",
+        "existing": false,
+        "funds": "18.463706674716737296349206351000000000000",
+        "housing_added": "0",
+        "housing_cost": "6.809868482442350965",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:HARTLEY2",
+        "quote_usd": "702782993.7338297",
+        "rank_score": "1.6715909790116078437773954149534613719557411526909175216041056374036608844533252E-10",
+        "sponsor": "Starlab",
+        "study_receipt": "tx-001474",
+        "study_reference": "route1:pr3b:observation:HARTLEY2:A1:3:Starlab:2038",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:HARTLEY2:A1:1:ISRO:2036",
+      "route1:pr3b:observation:HARTLEY2:A1:2:UAE Space Agency:2037",
+      "route1:pr3b:observation:HARTLEY2:A1:3:Starlab:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:HARTLEY2:A1:1:ISRO:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "ISRO",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:HARTLEY2:A1:2:UAE Space Agency:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "UAE Space Agency",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:HARTLEY2:A1:3:Starlab:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Starlab",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "HAUMEA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:032_HAUMEA_JAXA:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "HAUMEA",
+        "budget_before": "14.739731053892",
+        "budget_closing": "8.731899633220",
+        "decision_reference": "evt-489951",
+        "envelope": "19.247154169332",
+        "existing": true,
+        "funds": "192.47154169332911486711111111100000000000",
+        "housing_added": "0",
+        "housing_cost": "4.696971744947293569",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999887144916",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:HAUMEA",
+        "quote_usd": "4199892702.5961475",
+        "rank_score": "2.0277006871589991352849825713933864023474385400192329758009598274651716403768909E-8",
+        "sponsor": "JAXA",
+        "study_receipt": "tx-000620",
+        "study_reference": "route1:pr3b:observation:HAUMEA:A1:1:JAXA:2036",
+        "wage_transaction": "tx-489952",
+        "wages": "1.345885318636",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:HAUMEA:A1:1:JAXA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:HAUMEA:A1:1:JAXA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "JAXA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "HYDRA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:033_HYDRA_KASA"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "HYDRA",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": false,
+        "funds": "4.14960666666667000000000000E-13",
+        "housing_added": "0",
+        "housing_cost": "4.388054607508532423",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:HYDRA",
+        "quote_usd": "991270866.989656",
+        "rank_score": "4.2531173155481143941319828281062390650736465726638286189386250694297041339242382E-9",
+        "sponsor": "KASA",
+        "study_receipt": "tx-000623",
+        "study_reference": "route1:pr3b:observation:HYDRA:A1:1:KASA:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:HYDRA:A1:1:KASA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:HYDRA:A1:1:KASA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "KASA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "HYGIEA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:034_HYGIEA_Blue Origin:FURTHER:7"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "HYGIEA",
+        "budget_before": "5.551981251536",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489879",
+        "envelope": "7.411869557779",
+        "existing": true,
+        "funds": "74.118695577793125432142857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.306772505138273937",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999887970834",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:HYGIEA",
+        "quote_usd": "703139633.6218507",
+        "rank_score": "7.1658254263742435196833051139656009240187168379477138796324622022346441693470792E-8",
+        "sponsor": "Blue Origin",
+        "study_receipt": "tx-002459",
+        "study_reference": "route1:pr3b:observation:HYGIEA:A1:4:Blue Origin:2039",
+        "wage_transaction": "tx-489880",
+        "wages": "2.507025736129",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:HYGIEA:A1:1:LandSpace:2036",
+      "route1:pr3b:observation:HYGIEA:A1:3:Australian Space Agency:2038",
+      "route1:pr3b:observation:HYGIEA:A1:4:Blue Origin:2039"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:HYGIEA:A1:1:LandSpace:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "LandSpace",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:HYGIEA:A1:2:Australian Space Agency:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "Australian Space Agency",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:HYGIEA:A1:3:Australian Space Agency:2038",
+        "result": "INSUFFICIENT",
+        "sponsor": "Australian Space Agency",
+        "year": 2039
+      },
+      {
+        "observation_id": "route1:pr3b:observation:HYGIEA:A1:4:Blue Origin:2039",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Blue Origin",
+        "year": 2040
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "HYPERION",
+    "candidate_count": 0,
+    "candidate_projects": [],
+    "first_blocker": "NO_QUOTE",
+    "program_decisions": [
+      {
+        "body": "HYPERION",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "7.411869557779",
+        "existing": false,
+        "funds": "74.118695577793125432142857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.388054607508532423",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "NO_QUOTE",
+        "project_id": "settlement-program:HYPERION",
+        "quote_usd": "",
+        "rank_score": "",
+        "sponsor": "Blue Origin",
+        "study_receipt": "tx-001022",
+        "study_reference": "route1:pr3b:observation:HYPERION:A1:2:Blue Origin:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": false,
+    "study_references": [
+      "route1:pr3b:observation:HYPERION:A1:1:NASA:2036",
+      "route1:pr3b:observation:HYPERION:A1:2:Blue Origin:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:HYPERION:A1:1:NASA:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "NASA",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:HYPERION:A1:2:Blue Origin:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Blue Origin",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "IAPETUS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:036_IAPETUS_Roscosmos:FURTHER:8"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "IAPETUS",
+        "budget_before": "101.216039045569",
+        "budget_closing": "93.854780476161",
+        "decision_reference": "evt-489966",
+        "envelope": "101.216039045569",
+        "existing": true,
+        "funds": "1012.160390455690708422000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.465325783528568230",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999917286094",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:IAPETUS",
+        "quote_usd": "703443515.5198892",
+        "rank_score": "2.3383494808642852445202156736461576848671611300809206173780389095956597744427346E-7",
+        "sponsor": "Roscosmos",
+        "study_receipt": "tx-000632",
+        "study_reference": "route1:pr3b:observation:IAPETUS:A1:1:Roscosmos:2036",
+        "wage_transaction": "tx-489967",
+        "wages": "1.986485809672",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:IAPETUS:A1:1:Roscosmos:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:IAPETUS:A1:1:Roscosmos:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Roscosmos",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "IDA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:037_IDA_CNES:FURTHER:11"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "IDA",
+        "budget_before": "0.075001861337",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489891",
+        "envelope": "1.706791103680",
+        "existing": true,
+        "funds": "17.067911036800735310000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.325283329597654840",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "13.106850379397531545",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:IDA",
+        "quote_usd": "702828712.005053",
+        "rank_score": "5.2632733550293056936817746554423608974546827619820627833263861875851169801455106E-9",
+        "sponsor": "CNES",
+        "study_receipt": "tx-001025",
+        "study_reference": "route1:pr3b:observation:IDA:A1:2:CNES:2037",
+        "wage_transaction": "tx-489892",
+        "wages": "0.075001861337",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:IDA:A1:1:SpaceX:2036",
+      "route1:pr3b:observation:IDA:A1:2:CNES:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:IDA:A1:1:SpaceX:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "SpaceX",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:IDA:A1:2:CNES:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CNES",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "INTERAMNIA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:038_INTERAMNIA_CNSA:FURTHER:21"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "INTERAMNIA",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": true,
+        "funds": "9.2708057142857E-13",
+        "housing_added": "0",
+        "housing_cost": "4.307799867804336523",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:INTERAMNIA",
+        "quote_usd": "703225121.303872",
+        "rank_score": "5.0557493868613678203598777331376021589526501713256112732584663056321318268189377E-8",
+        "sponsor": "CNSA",
+        "study_receipt": "tx-001028",
+        "study_reference": "route1:pr3b:observation:INTERAMNIA:A1:2:CNSA:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:INTERAMNIA:A1:1:Starlab:2036",
+      "route1:pr3b:observation:INTERAMNIA:A1:2:CNSA:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:INTERAMNIA:A1:1:Starlab:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Starlab",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:INTERAMNIA:A1:2:CNSA:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CNSA",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "IO",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:039_IO_UAE Space Agency:FURTHER:12"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "IO",
+        "budget_before": "417.908697590818",
+        "budget_closing": "410.083900203747",
+        "decision_reference": "evt-489984",
+        "envelope": "417.908697590818",
+        "existing": true,
+        "funds": "4179.08697590818216288500000000",
+        "housing_added": "0",
+        "housing_cost": "7.304913011832269706",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999891857970",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:IO",
+        "quote_usd": "703588376.3190747",
+        "rank_score": "3.5442089089032681618364130155393042436586367457269350421264782141252130424138307E-7",
+        "sponsor": "UAE Space Agency",
+        "study_receipt": "tx-000641",
+        "study_reference": "route1:pr3b:observation:IO:A1:1:UAE Space Agency:2036",
+        "wage_transaction": "tx-489985",
+        "wages": "2.394073808941",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:IO:A1:1:UAE Space Agency:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:IO:A1:1:UAE Space Agency:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "UAE Space Agency",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "ITOKAWA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:040_ITOKAWA_Australian Space Agency:FURTHER:5"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "ITOKAWA",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.764523259000",
+        "existing": false,
+        "funds": "27.645232590003664084000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "12.117673517077151659",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:ITOKAWA",
+        "quote_usd": "702438200.591186",
+        "rank_score": "1.9384588013638923714979975384551800087673066832692649861744417012047855037756652E-11",
+        "sponsor": "Australian Space Agency",
+        "study_receipt": "tx-000644",
+        "study_reference": "route1:pr3b:observation:ITOKAWA:A1:1:Australian Space Agency:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:ITOKAWA:A1:1:Australian Space Agency:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:ITOKAWA:A1:1:Australian Space Agency:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Australian Space Agency",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "IXION",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:041_IXION_Axiom:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "IXION",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.210165468500",
+        "existing": false,
+        "funds": "22.101654685006118390126984126000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.716963598552150592",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:IXION",
+        "quote_usd": "1524458618.8623955",
+        "rank_score": "4.1719883781654321163803804095464940770240957312939233318792847575958947607730131E-8",
+        "sponsor": "Axiom",
+        "study_receipt": "tx-000647",
+        "study_reference": "route1:pr3b:observation:IXION:A1:1:Axiom:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:IXION:A1:1:Axiom:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:IXION:A1:1:Axiom:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Axiom",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "JUNO",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:042_JUNO_Blue Origin:FURTHER:4"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "JUNO",
+        "budget_before": "7.411869557779",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489876",
+        "envelope": "7.411869557779",
+        "existing": true,
+        "funds": "74.118695577793125432142857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.306063033711208268",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999844313231",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:JUNO",
+        "quote_usd": "703173558.6426562",
+        "rank_score": "4.0720501452699622488305023348621808025150919144484938135206911737538161579658856E-8",
+        "sponsor": "Blue Origin",
+        "study_receipt": "tx-000650",
+        "study_reference": "route1:pr3b:observation:JUNO:A1:1:Blue Origin:2036",
+        "wage_transaction": "tx-489877",
+        "wages": "1.859888306243",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:JUNO:A1:1:Blue Origin:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:JUNO:A1:1:Blue Origin:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Blue Origin",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "KERBEROS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:043_KERBEROS_Axiom:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "KERBEROS",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.210165468500",
+        "existing": false,
+        "funds": "22.101654685006118390126984126000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.487655412787031753",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:KERBEROS",
+        "quote_usd": "990770108.6443005",
+        "rank_score": "1.3494563860701235058344899831510136554631269522203859736545399915882701289920269E-9",
+        "sponsor": "Axiom",
+        "study_receipt": "tx-006032",
+        "study_reference": "route1:pr3b:observation:KERBEROS:A1:6:Axiom:2041",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:KERBEROS:A1:5:CNES:2040",
+      "route1:pr3b:observation:KERBEROS:A1:2:CSA:2037",
+      "route1:pr3b:observation:KERBEROS:A1:6:Axiom:2041"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:KERBEROS:A1:1:CNES:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNES",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:KERBEROS:A1:2:CSA:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "CSA",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:KERBEROS:A1:3:Axiom:2038",
+        "result": "INSUFFICIENT",
+        "sponsor": "Axiom",
+        "year": 2039
+      },
+      {
+        "observation_id": "route1:pr3b:observation:KERBEROS:A1:4:CNES:2039",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNES",
+        "year": 2040
+      },
+      {
+        "observation_id": "route1:pr3b:observation:KERBEROS:A1:5:CNES:2040",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNES",
+        "year": 2041
+      },
+      {
+        "observation_id": "route1:pr3b:observation:KERBEROS:A1:6:Axiom:2041",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Axiom",
+        "year": 2042
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "KLEOPATRA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:044_KLEOPATRA_CSA:FURTHER:19"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "KLEOPATRA",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.671898656534",
+        "existing": false,
+        "funds": "16.718986565344507423000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "10.047328806263844135",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:KLEOPATRA",
+        "quote_usd": "703756284.9905552",
+        "rank_score": "7.0712648344456445187522257292609713138809862387812302121288189093075263143767989E-11",
+        "sponsor": "CSA",
+        "study_receipt": "tx-001495",
+        "study_reference": "route1:pr3b:observation:KLEOPATRA:A1:3:CSA:2038",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:KLEOPATRA:A1:1:CNSA:2036",
+      "route1:pr3b:observation:KLEOPATRA:A1:2:DLR:2037",
+      "route1:pr3b:observation:KLEOPATRA:A1:3:CSA:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:KLEOPATRA:A1:1:CNSA:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNSA",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:KLEOPATRA:A1:2:DLR:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "DLR",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:KLEOPATRA:A1:3:CSA:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CSA",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "LEUCUS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:045_LEUCUS_CSA:FURTHER:6"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "LEUCUS",
+        "budget_before": "1.671898656534",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489894",
+        "envelope": "1.671898656534",
+        "existing": true,
+        "funds": "16.718986565344507423000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.383745837265990641",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "249.387447076443224443",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:LEUCUS",
+        "quote_usd": "703364258.2167286",
+        "rank_score": "5.5385825346680914965640458222601032926601399002043216494374823139796425170340443E-9",
+        "sponsor": "CSA",
+        "study_receipt": "tx-000659",
+        "study_reference": "route1:pr3b:observation:LEUCUS:A1:1:CSA:2036",
+        "wage_transaction": "tx-489895",
+        "wages": "1.671898656534",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:LEUCUS:A1:1:CSA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:LEUCUS:A1:1:CSA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CSA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "LUTETIA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:046_LUTETIA_ESA:FURTHER:6"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "LUTETIA",
+        "budget_before": "1985.532975734863",
+        "budget_closing": "1981.155171911940",
+        "decision_reference": "evt-489915",
+        "envelope": "1991.450252335920",
+        "existing": true,
+        "funds": "19914.502523359207438096666666667",
+        "housing_added": "0",
+        "housing_cost": "4.322184681120462742",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999838754920",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:LUTETIA",
+        "quote_usd": "702985276.409639",
+        "rank_score": "1.6126738031838628039409647049448203703545297229643551212912053771098541737287228E-8",
+        "sponsor": "ESA",
+        "study_receipt": "tx-001037",
+        "study_reference": "route1:pr3b:observation:LUTETIA:A1:2:ESA:2037",
+        "wage_transaction": "tx-489916",
+        "wages": "1.754472145460",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:LUTETIA:A1:1:DLR:2036",
+      "route1:pr3b:observation:LUTETIA:A1:2:ESA:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:LUTETIA:A1:1:DLR:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "DLR",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:LUTETIA:A1:2:ESA:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ESA",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "MAKEMAKE",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:047_MAKEMAKE_DLR:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "MAKEMAKE",
+        "budget_before": "66.417835251672",
+        "budget_closing": "63.531038381928",
+        "decision_reference": "evt-489903",
+        "envelope": "71.030891369929",
+        "existing": true,
+        "funds": "710.3089136992900027826666666667",
+        "housing_added": "0",
+        "housing_cost": "4.696963664856180799",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999948714784",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:MAKEMAKE",
+        "quote_usd": "13072476636.895304",
+        "rank_score": "6.5145574214528616429370603681542750717133134468856158488568240216414278332465667E-9",
+        "sponsor": "DLR",
+        "study_receipt": "tx-001498",
+        "study_reference": "route1:pr3b:observation:MAKEMAKE:A1:3:DLR:2038",
+        "wage_transaction": "tx-489904",
+        "wages": "2.886796869744",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:MAKEMAKE:A1:1:ESA:2036",
+      "route1:pr3b:observation:MAKEMAKE:A1:2:ispace:2037",
+      "route1:pr3b:observation:MAKEMAKE:A1:3:DLR:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:MAKEMAKE:A1:1:ESA:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "ESA",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MAKEMAKE:A1:2:ispace:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "ispace",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MAKEMAKE:A1:3:DLR:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "DLR",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "MARS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:048_MARS_Interlune:FURTHER:7"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "MARS",
+        "budget_before": "2.501161475187",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489921",
+        "envelope": "2.501161475187",
+        "existing": true,
+        "funds": "25.011614751876206233571428571400000000000",
+        "housing_added": "0",
+        "housing_cost": "3.869011997248230579",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999825386758",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:MARS",
+        "quote_usd": "702249905.1744384",
+        "rank_score": "0.0000012475095318037161414372184215607718625920878304940627849676986632784634395827057",
+        "sponsor": "Interlune",
+        "study_receipt": "tx-000668",
+        "study_reference": "route1:pr3b:observation:MARS:A1:1:Interlune:2036",
+        "wage_transaction": "tx-489922",
+        "wages": "1.647297746622",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:MARS:A1:1:Interlune:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:MARS:A1:1:Interlune:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Interlune",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "MATHILDE",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:049_MATHILDE_Isar Aerospace:FURTHER:5"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "MATHILDE",
+        "budget_before": "0.520819449475",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489927",
+        "envelope": "0.520819449475",
+        "existing": true,
+        "funds": "5.20819449475235072068253968200000000000",
+        "housing_added": "0",
+        "housing_cost": "4.347060422760963359",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "80.026798658241282910",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:MATHILDE",
+        "quote_usd": "703617748.1914457",
+        "rank_score": "8.6312056509917499728975781222394586746732222971831270307845308959909572211817842E-9",
+        "sponsor": "Isar Aerospace",
+        "study_receipt": "tx-000671",
+        "study_reference": "route1:pr3b:observation:MATHILDE:A1:1:Isar Aerospace:2036",
+        "wage_transaction": "tx-489928",
+        "wages": "0.520819449475",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:MATHILDE:A1:1:Isar Aerospace:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:MATHILDE:A1:1:Isar Aerospace:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Isar Aerospace",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "MERCURY",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:050_MERCURY_ESA:FURTHER:7"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "MERCURY",
+        "budget_before": "1989.967844116714",
+        "budget_closing": "1981.155171911940",
+        "decision_reference": "evt-489909",
+        "envelope": "1991.450252335920",
+        "existing": true,
+        "funds": "19914.502523359207438096666666667",
+        "housing_added": "0",
+        "housing_cost": "3.871711392251538752",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999980931433",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:MERCURY",
+        "quote_usd": "704156074.4103216",
+        "rank_score": "8.9487941842987349473002367759528253220850933452219621796385278728686632572262426E-7",
+        "sponsor": "ESA",
+        "study_receipt": "tx-001501",
+        "study_reference": "route1:pr3b:observation:MERCURY:A1:3:ESA:2038",
+        "wage_transaction": "tx-489910",
+        "wages": "2.429128546126",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:MERCURY:A1:1:ispace:2036",
+      "route1:pr3b:observation:MERCURY:A1:2:ISRO:2037",
+      "route1:pr3b:observation:MERCURY:A1:3:ESA:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:MERCURY:A1:1:ispace:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "ispace",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MERCURY:A1:2:ISRO:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "ISRO",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MERCURY:A1:3:ESA:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ESA",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "MIMAS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:051_MIMAS_Interlune:FURTHER:8"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "MIMAS",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.501161475187",
+        "existing": false,
+        "funds": "25.011614751876206233571428571400000000000",
+        "housing_added": "0",
+        "housing_cost": "4.481587073640405445",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:MIMAS",
+        "quote_usd": "703795221.1845057",
+        "rank_score": "6.2838454874125185326900352923301192855113962796617054592430067849586730042963608E-8",
+        "sponsor": "Interlune",
+        "study_receipt": "tx-001504",
+        "study_reference": "route1:pr3b:observation:MIMAS:A1:3:Interlune:2038",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:MIMAS:A1:1:ISRO:2036",
+      "route1:pr3b:observation:MIMAS:A1:2:LandSpace:2037",
+      "route1:pr3b:observation:MIMAS:A1:3:Interlune:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:MIMAS:A1:1:ISRO:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "ISRO",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MIMAS:A1:2:LandSpace:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "LandSpace",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MIMAS:A1:3:Interlune:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Interlune",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "MIRANDA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:052_MIRANDA_JAXA:FURTHER:4"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "MIRANDA",
+        "budget_before": "17.172275414157",
+        "budget_closing": "8.731899633220",
+        "decision_reference": "evt-489948",
+        "envelope": "19.247154169332",
+        "existing": true,
+        "funds": "192.47154169332911486711111111100000000000",
+        "housing_added": "0",
+        "housing_cost": "4.480167747652922273",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999930233543",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:MIRANDA",
+        "quote_usd": "708628950.5272119",
+        "rank_score": "7.4272943263857974186468607123728691789435540154530302738151343006151275346181507E-8",
+        "sponsor": "JAXA",
+        "study_receipt": "tx-000680",
+        "study_reference": "route1:pr3b:observation:MIRANDA:A1:1:JAXA:2036",
+        "wage_transaction": "tx-489949",
+        "wages": "2.432544360265",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:MIRANDA:A1:1:JAXA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:MIRANDA:A1:1:JAXA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "JAXA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "MOON",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:053_MOON_KASA:FURTHER:7"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "MOON",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": true,
+        "funds": "4.14960666666667000000000000E-13",
+        "housing_added": "0",
+        "housing_cost": "4.322437875545698549",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:MOON",
+        "quote_usd": "701952940.2834957",
+        "rank_score": "5.7261544716397489296674090492105738943866713152704969713642910531246653150200813E-7",
+        "sponsor": "KASA",
+        "study_receipt": "tx-000683",
+        "study_reference": "route1:pr3b:observation:MOON:A1:1:KASA:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:MOON:A1:1:KASA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:MOON:A1:1:KASA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "KASA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "MS4",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:054_MS4_CNSA"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "MS4",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": true,
+        "funds": "9.2708057142857E-13",
+        "housing_added": "0",
+        "housing_cost": "4.716979668795414029",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:MS4",
+        "quote_usd": "2861883804.2952933",
+        "rank_score": "2.2223131363421857579007155454886892304079947494410194170182363730482268283908667E-8",
+        "sponsor": "CNSA",
+        "study_receipt": "tx-004205",
+        "study_reference": "route1:pr3b:observation:MS4:A1:5:CNSA:2040",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:MS4:A1:1:LandSpace:2036",
+      "route1:pr3b:observation:MS4:A1:2:NASA:2037",
+      "route1:pr3b:observation:MS4:A1:3:Isar Aerospace:2038",
+      "route1:pr3b:observation:MS4:A1:5:CNSA:2040"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:MS4:A1:1:LandSpace:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "LandSpace",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MS4:A1:2:NASA:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "NASA",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MS4:A1:3:Isar Aerospace:2038",
+        "result": "INSUFFICIENT",
+        "sponsor": "Isar Aerospace",
+        "year": 2039
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MS4:A1:4:CNSA:2039",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNSA",
+        "year": 2040
+      },
+      {
+        "observation_id": "route1:pr3b:observation:MS4:A1:5:CNSA:2040",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CNSA",
+        "year": 2041
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "NEREID",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:055_NEREID_ispace:FURTHER:7"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "NEREID",
+        "budget_before": "0.879494223244",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489933",
+        "envelope": "2.944884940696",
+        "existing": true,
+        "funds": "29.44884940696431473144444444440000000000",
+        "housing_added": "0",
+        "housing_cost": "4.480798531415966568",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "158.063015358587363859",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:NEREID",
+        "quote_usd": "762204878.4078071",
+        "rank_score": "4.9776204722376179196831352507557114421656230169787310537583650100793470874434558E-8",
+        "sponsor": "ispace",
+        "study_receipt": "tx-001510",
+        "study_reference": "route1:pr3b:observation:NEREID:A1:3:ispace:2038",
+        "wage_transaction": "tx-489934",
+        "wages": "0.879494223244",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:NEREID:A1:1:NASA:2036",
+      "route1:pr3b:observation:NEREID:A1:2:Roscosmos:2037",
+      "route1:pr3b:observation:NEREID:A1:3:ispace:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:NEREID:A1:1:NASA:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "NASA",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:NEREID:A1:2:Roscosmos:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "Roscosmos",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:NEREID:A1:3:ispace:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ispace",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "NIX",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:056_NIX_ISRO:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "NIX",
+        "budget_before": "197.738407370116",
+        "budget_closing": "195.090165244804",
+        "decision_reference": "evt-489942",
+        "envelope": "201.888682791865",
+        "existing": true,
+        "funds": "2018.8868279186558096500000000",
+        "housing_added": "0",
+        "housing_cost": "4.396047053312653706",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999934307366",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:NIX",
+        "quote_usd": "989963911.491673",
+        "rank_score": "4.1360979006810481628642093809100045004139838310761191067556459345156371062163531E-9",
+        "sponsor": "ISRO",
+        "study_receipt": "tx-002486",
+        "study_reference": "route1:pr3b:observation:NIX:A1:4:ISRO:2039",
+        "wage_transaction": "tx-489943",
+        "wages": "2.648242125312",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:NIX:A1:1:Roscosmos:2036",
+      "route1:pr3b:observation:NIX:A1:2:SpaceX:2037",
+      "route1:pr3b:observation:NIX:A1:4:ISRO:2039"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:NIX:A1:1:Roscosmos:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Roscosmos",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:NIX:A1:2:SpaceX:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "SpaceX",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:NIX:A1:3:ISRO:2038",
+        "result": "INSUFFICIENT",
+        "sponsor": "ISRO",
+        "year": 2039
+      },
+      {
+        "observation_id": "route1:pr3b:observation:NIX:A1:4:ISRO:2039",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ISRO",
+        "year": 2040
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "OBERON",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:057_OBERON_LandSpace:FURTHER:4"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "OBERON",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0.669032457077",
+        "existing": true,
+        "funds": "6.69032457077640105742857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.454218748478573473",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:OBERON",
+        "quote_usd": "711152619.981783",
+        "rank_score": "2.4036903310599999247315024300054323207553605549374383503646764976146025781312271E-7",
+        "sponsor": "LandSpace",
+        "study_receipt": "tx-002495",
+        "study_reference": "route1:pr3b:observation:OBERON:A1:4:LandSpace:2039",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:OBERON:A1:1:SpaceX:2036",
+      "route1:pr3b:observation:OBERON:A1:2:Starlab:2037",
+      "route1:pr3b:observation:OBERON:A1:3:JAXA:2038",
+      "route1:pr3b:observation:OBERON:A1:4:LandSpace:2039"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:OBERON:A1:1:SpaceX:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "SpaceX",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:OBERON:A1:2:Starlab:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "Starlab",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:OBERON:A1:3:JAXA:2038",
+        "result": "INSUFFICIENT",
+        "sponsor": "JAXA",
+        "year": 2039
+      },
+      {
+        "observation_id": "route1:pr3b:observation:OBERON:A1:4:LandSpace:2039",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "LandSpace",
+        "year": 2040
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "ORCUS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:058_ORCUS_UAE Space Agency:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "ORCUS",
+        "budget_before": "412.998326501662",
+        "budget_closing": "410.083900203747",
+        "decision_reference": "evt-489990",
+        "envelope": "417.908697590818",
+        "existing": true,
+        "funds": "4179.08697590818216288500000000",
+        "housing_added": "0",
+        "housing_cost": "4.696965712735465110",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999905360447",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:ORCUS",
+        "quote_usd": "2812088998.571224",
+        "rank_score": "3.0284021097665745394418315310263687583420652299470300146769064619631835606354666E-8",
+        "sponsor": "UAE Space Agency",
+        "study_receipt": "tx-001073",
+        "study_reference": "route1:pr3b:observation:ORCUS:A1:2:UAE Space Agency:2037",
+        "wage_transaction": "tx-489991",
+        "wages": "2.914426297915",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:ORCUS:A1:1:Starlab:2036",
+      "route1:pr3b:observation:ORCUS:A1:2:UAE Space Agency:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:ORCUS:A1:1:Starlab:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Starlab",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:ORCUS:A1:2:UAE Space Agency:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "UAE Space Agency",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "ORUS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:059_ORUS_UAE Space Agency:FURTHER:8"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "ORUS",
+        "budget_before": "415.514623781877",
+        "budget_closing": "410.083900203747",
+        "decision_reference": "evt-489987",
+        "envelope": "417.908697590818",
+        "existing": true,
+        "funds": "4179.08697590818216288500000000",
+        "housing_added": "0",
+        "housing_cost": "4.337371020218102166",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999892007990",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:ORUS",
+        "quote_usd": "703319939.4726472",
+        "rank_score": "8.3279804262268060202237088501522667380965771483360735272051435956401930367732960E-9",
+        "sponsor": "UAE Space Agency",
+        "study_receipt": "tx-000701",
+        "study_reference": "route1:pr3b:observation:ORUS:A1:1:UAE Space Agency:2036",
+        "wage_transaction": "tx-489988",
+        "wages": "2.516297280215",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:ORUS:A1:1:UAE Space Agency:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:ORUS:A1:1:UAE Space Agency:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "UAE Space Agency",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "OUMUAMUA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:060_OUMUAMUA_Australian Space Agency"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "OUMUAMUA",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.764523259000",
+        "existing": false,
+        "funds": "27.645232590003664084000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.716962457337883959",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:OUMUAMUA",
+        "quote_usd": "44680971943.621796",
+        "rank_score": "4.7447678530411232169232811111689720649484207093498552869936010231631418825981529E-13",
+        "sponsor": "Australian Space Agency",
+        "study_receipt": "tx-001076",
+        "study_reference": "route1:pr3b:observation:OUMUAMUA:A1:2:Australian Space Agency:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:OUMUAMUA:A1:2:Australian Space Agency:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:OUMUAMUA:A1:1:Australian Space Agency:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Australian Space Agency",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:OUMUAMUA:A1:2:Australian Space Agency:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Australian Space Agency",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "PALLAS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:061_PALLAS_Axiom:FURTHER:5"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "PALLAS",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.210165468500",
+        "existing": true,
+        "funds": "22.101654685006118390126984126000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.295170693123359631",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:PALLAS",
+        "quote_usd": "704754656.5458957",
+        "rank_score": "8.4571022913218711977350596671205384413030773304062257168860614885216276958818804E-8",
+        "sponsor": "Axiom",
+        "study_receipt": "tx-000707",
+        "study_reference": "route1:pr3b:observation:PALLAS:A1:1:Axiom:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:PALLAS:A1:1:Axiom:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:PALLAS:A1:1:Axiom:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Axiom",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "PATROCLUS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:062_PATROCLUS_Axiom:FURTHER:3"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "PATROCLUS",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.210165468500",
+        "existing": false,
+        "funds": "22.101654685006118390126984126000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.913897295305858938",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:PATROCLUS",
+        "quote_usd": "705485182.8457619",
+        "rank_score": "1.4423014244550611227945172890943369093621818076615749593539196995973115258701901E-10",
+        "sponsor": "Axiom",
+        "study_receipt": "tx-001079",
+        "study_reference": "route1:pr3b:observation:PATROCLUS:A1:2:Axiom:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:PATROCLUS:A1:1:Blue Origin:2036",
+      "route1:pr3b:observation:PATROCLUS:A1:2:Axiom:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:PATROCLUS:A1:1:Blue Origin:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Blue Origin",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:PATROCLUS:A1:2:Axiom:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Axiom",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "PHOBOS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:063_PHOBOS_CNES:FURTHER:4"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "PHOBOS",
+        "budget_before": "1.706791103680",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489888",
+        "envelope": "1.706791103680",
+        "existing": true,
+        "funds": "17.067911036800735310000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.643556075874060707",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999834629379",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:PHOBOS",
+        "quote_usd": "702160032.2368841",
+        "rank_score": "3.4565044176388828287293632336757252859730833863507484065513605489093322069453671E-9",
+        "sponsor": "CNES",
+        "study_receipt": "tx-000713",
+        "study_reference": "route1:pr3b:observation:PHOBOS:A1:1:CNES:2036",
+        "wage_transaction": "tx-489889",
+        "wages": "1.631789242343",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:PHOBOS:A1:1:CNES:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:PHOBOS:A1:1:CNES:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CNES",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "PHOEBE",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:064_PHOEBE_CNSA:FURTHER:12"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "PHOEBE",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": true,
+        "funds": "9.2708057142857E-13",
+        "housing_added": "0",
+        "housing_cost": "4.483697956014491554",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:PHOEBE",
+        "quote_usd": "703568679.4633151",
+        "rank_score": "3.3760336071351457934672310493117602425687983148700300198763613429779487854540354E-8",
+        "sponsor": "CNSA",
+        "study_receipt": "tx-000716",
+        "study_reference": "route1:pr3b:observation:PHOEBE:A1:1:CNSA:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:PHOEBE:A1:1:CNSA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:PHOEBE:A1:1:CNSA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CNSA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "PLUTO",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:065_PLUTO_Blue Origin:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "PLUTO",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "7.411869557779",
+        "existing": true,
+        "funds": "74.118695577793125432142857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.664163816721729880",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:PLUTO",
+        "quote_usd": "1000108900.5067017",
+        "rank_score": "2.5474461324857665520129715126028094098471006491734245546130955532086343572209076E-7",
+        "sponsor": "Blue Origin",
+        "study_receipt": "tx-001082",
+        "study_reference": "route1:pr3b:observation:PLUTO:A1:2:Blue Origin:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:PLUTO:A1:1:CSA:2036",
+      "route1:pr3b:observation:PLUTO:A1:2:Blue Origin:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:PLUTO:A1:1:CSA:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "CSA",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:PLUTO:A1:2:Blue Origin:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Blue Origin",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "POLYMELE",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:066_POLYMELE_CNES:FURTHER:8"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "POLYMELE",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.706791103680",
+        "existing": false,
+        "funds": "17.067911036800735310000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.321640043489773996",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:POLYMELE",
+        "quote_usd": "704190526.1170411",
+        "rank_score": "3.4625720472602440607566702103373891425381458311313935516670056950601526447064542E-9",
+        "sponsor": "CNES",
+        "study_receipt": "tx-001085",
+        "study_reference": "route1:pr3b:observation:POLYMELE:A1:2:CNES:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:POLYMELE:A1:1:DLR:2036",
+      "route1:pr3b:observation:POLYMELE:A1:2:CNES:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:POLYMELE:A1:1:DLR:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "DLR",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:POLYMELE:A1:2:CNES:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CNES",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "PROTEUS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:067_PROTEUS_ESA:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "PROTEUS",
+        "budget_before": "1983.778503589403",
+        "budget_closing": "1981.155171911940",
+        "decision_reference": "evt-489918",
+        "envelope": "1991.450252335920",
+        "existing": true,
+        "funds": "19914.502523359207438096666666667",
+        "housing_added": "0",
+        "housing_cost": "4.480366921699164029",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999986128326",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:PROTEUS",
+        "quote_usd": "738565282.6169597",
+        "rank_score": "6.3462448416675398798101276010140116947403569253000751978510453485843800608886116E-8",
+        "sponsor": "ESA",
+        "study_receipt": "tx-000725",
+        "study_reference": "route1:pr3b:observation:PROTEUS:A1:1:ESA:2036",
+        "wage_transaction": "tx-489919",
+        "wages": "2.623331677463",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:PROTEUS:A1:1:ESA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:PROTEUS:A1:1:ESA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ESA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "PSYCHE",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:068_PSYCHE_Interlune:FURTHER:6"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "PSYCHE",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.501161475187",
+        "existing": false,
+        "funds": "25.011614751876206233571428571400000000000",
+        "housing_added": "0",
+        "housing_cost": "4.305248185541266087",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:PSYCHE",
+        "quote_usd": "702910643.8080713",
+        "rank_score": "3.7340500212135881758793080089073021825351827387688173684165099313757711310078142E-8",
+        "sponsor": "Interlune",
+        "study_receipt": "tx-000728",
+        "study_reference": "route1:pr3b:observation:PSYCHE:A1:1:Interlune:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:PSYCHE:A1:1:Interlune:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:PSYCHE:A1:1:Interlune:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Interlune",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "QUAOAR",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:069_QUAOAR_Isar Aerospace:FURTHER:1"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "QUAOAR",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0.520819449475",
+        "existing": false,
+        "funds": "5.20819449475235072068253968200000000000",
+        "housing_added": "0",
+        "housing_cost": "4.696963329304905909",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:QUAOAR",
+        "quote_usd": "998899706.780895",
+        "rank_score": "8.5255211506703922942098146324537203980134492693780795860132755205734173577467267E-8",
+        "sponsor": "Isar Aerospace",
+        "study_receipt": "tx-000731",
+        "study_reference": "route1:pr3b:observation:QUAOAR:A1:1:Isar Aerospace:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:QUAOAR:A1:1:Isar Aerospace:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:QUAOAR:A1:1:Isar Aerospace:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Isar Aerospace",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "RHEA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:070_RHEA_ispace:FURTHER:6"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "RHEA",
+        "budget_before": "2.944884940696",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489930",
+        "envelope": "2.944884940696",
+        "existing": true,
+        "funds": "29.44884940696431473144444444440000000000",
+        "housing_added": "0",
+        "housing_cost": "4.461188058072629328",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999967405682",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:RHEA",
+        "quote_usd": "703465372.3514364",
+        "rank_score": "2.4338084725319912081216178164511694035181310414791651478206505991779407243724045E-7",
+        "sponsor": "ispace",
+        "study_receipt": "tx-000734",
+        "study_reference": "route1:pr3b:observation:RHEA:A1:1:ispace:2036",
+        "wage_transaction": "tx-489931",
+        "wages": "2.065390717452",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:RHEA:A1:1:ispace:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:RHEA:A1:1:ispace:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ispace",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "RYUGU",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:071_RYUGU_KASA:FURTHER:8"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "RYUGU",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": false,
+        "funds": "4.14960666666667000000000000E-13",
+        "housing_added": "0",
+        "housing_cost": "10.403447467788867874",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:RYUGU",
+        "quote_usd": "702223310.135908",
+        "rank_score": "6.1323296642057066190342952719955556502078894164801783310953533589074503540631263E-11",
+        "sponsor": "KASA",
+        "study_receipt": "tx-001519",
+        "study_reference": "route1:pr3b:observation:RYUGU:A1:3:KASA:2038",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:RYUGU:A1:1:ISRO:2036",
+      "route1:pr3b:observation:RYUGU:A1:2:CNSA:2037",
+      "route1:pr3b:observation:RYUGU:A1:3:KASA:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:RYUGU:A1:1:ISRO:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "ISRO",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:RYUGU:A1:2:CNSA:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNSA",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:RYUGU:A1:3:KASA:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "KASA",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "SALACIA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:072_SALACIA_JAXA:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "SALACIA",
+        "budget_before": "10.267955783717",
+        "budget_closing": "8.731899633220",
+        "decision_reference": "evt-489957",
+        "envelope": "19.247154169332",
+        "existing": true,
+        "funds": "192.47154169332911486711111111100000000000",
+        "housing_added": "0",
+        "housing_cost": "4.696966076162183023",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999900765346",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:SALACIA",
+        "quote_usd": "3866731123.0701113",
+        "rank_score": "2.2024121476614714521130139010849062988770560901172363263756236108849881838299557E-8",
+        "sponsor": "JAXA",
+        "study_receipt": "tx-000740",
+        "study_reference": "route1:pr3b:observation:SALACIA:A1:1:JAXA:2036",
+        "wage_transaction": "tx-489958",
+        "wages": "1.536056150497",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:SALACIA:A1:1:JAXA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:SALACIA:A1:1:JAXA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "JAXA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "SEDNA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:073_SEDNA_KASA"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "SEDNA",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": false,
+        "funds": "4.14960666666667000000000000E-13",
+        "housing_added": "0",
+        "housing_cost": "4.696962457337883959",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:SEDNA",
+        "quote_usd": "380488278006.92426",
+        "rank_score": "2.2382140661852062223274118837515746267427110424235574412290648279182628195796830E-10",
+        "sponsor": "KASA",
+        "study_receipt": "tx-000743",
+        "study_reference": "route1:pr3b:observation:SEDNA:A1:1:KASA:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:SEDNA:A1:1:KASA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:SEDNA:A1:1:KASA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "KASA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "SELAM",
+    "candidate_count": 0,
+    "candidate_projects": [],
+    "first_blocker": "NO_QUOTE",
+    "program_decisions": [
+      {
+        "body": "SELAM",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0.669032457077",
+        "existing": false,
+        "funds": "6.69032457077640105742857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.388054607508532423",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "NO_QUOTE",
+        "project_id": "settlement-program:SELAM",
+        "quote_usd": "",
+        "rank_score": "",
+        "sponsor": "LandSpace",
+        "study_receipt": "tx-000746",
+        "study_reference": "route1:pr3b:observation:SELAM:A1:1:LandSpace:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": false,
+    "study_references": [
+      "route1:pr3b:observation:SELAM:A1:1:LandSpace:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:SELAM:A1:1:LandSpace:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "LandSpace",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "STEINS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:075_STEINS_NASA:FURTHER:18"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "STEINS",
+        "budget_before": "1.574563150681",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489963",
+        "envelope": "1.574563150681",
+        "existing": true,
+        "funds": "15.745631506819804064857142857000000000000",
+        "housing_added": "0",
+        "housing_cost": "7.698450498840225995",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "253.782952338209622821",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:STEINS",
+        "quote_usd": "703242340.0958384",
+        "rank_score": "4.7655318224975176180981268031730027743268763358653923371218501320636393133802370E-10",
+        "sponsor": "NASA",
+        "study_receipt": "tx-000749",
+        "study_reference": "route1:pr3b:observation:STEINS:A1:1:NASA:2036",
+        "wage_transaction": "tx-489964",
+        "wages": "1.574563150681",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:STEINS:A1:1:NASA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:STEINS:A1:1:NASA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "NASA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "STYX",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:076_STYX_NASA:FURTHER:7"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "STYX",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.574563150681",
+        "existing": true,
+        "funds": "15.745631506819804064857142857000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.446138693633088185",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:STYX",
+        "quote_usd": "989294581.2944368",
+        "rank_score": "1.1822102141994363385094719306318964353650850499767355129040955590512819043065989E-9",
+        "sponsor": "NASA",
+        "study_receipt": "tx-001525",
+        "study_reference": "route1:pr3b:observation:STYX:A1:3:NASA:2038",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:STYX:A1:1:Roscosmos:2036",
+      "route1:pr3b:observation:STYX:A1:2:CSA:2037",
+      "route1:pr3b:observation:STYX:A1:3:NASA:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:STYX:A1:1:Roscosmos:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "Roscosmos",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:STYX:A1:2:CSA:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "CSA",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:STYX:A1:3:NASA:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "NASA",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "SWIFTTUTTLE",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:077_SWIFTTUTTLE_SpaceX:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "SWIFTTUTTLE",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.246131242029",
+        "existing": true,
+        "funds": "12.461312420295799242714285714000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.720386805805374260",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:SWIFTTUTTLE",
+        "quote_usd": "1764647866.287204",
+        "rank_score": "1.5606578788018057719022296403736040510767504994079194009634695416726225323533963E-9",
+        "sponsor": "SpaceX",
+        "study_receipt": "tx-000755",
+        "study_reference": "route1:pr3b:observation:SWIFTTUTTLE:A1:1:SpaceX:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:SWIFTTUTTLE:A1:1:SpaceX:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:SWIFTTUTTLE:A1:1:SpaceX:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "SpaceX",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "TEMPEL1",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:078_TEMPEL1_Starlab:FURTHER:8"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "TEMPEL1",
+        "budget_before": "0.220618522579",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489981",
+        "envelope": "1.846370667471",
+        "existing": true,
+        "funds": "18.463706674716737296349206351000000000000",
+        "housing_added": "0",
+        "housing_cost": "5.146240287334718240",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "40.713333899425951823",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:TEMPEL1",
+        "quote_usd": "703646661.0721319",
+        "rank_score": "8.2846957366200044027320267415275995129523189387016276821460474595019861729918635E-10",
+        "sponsor": "Starlab",
+        "study_receipt": "tx-000758",
+        "study_reference": "route1:pr3b:observation:TEMPEL1:A1:1:Starlab:2036",
+        "wage_transaction": "tx-489982",
+        "wages": "0.220618522579",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:TEMPEL1:A1:1:Starlab:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:TEMPEL1:A1:1:Starlab:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Starlab",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "TETHYS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:079_TETHYS_Roscosmos:FURTHER:7"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "TETHYS",
+        "budget_before": "99.229553235897",
+        "budget_closing": "93.854780476161",
+        "decision_reference": "evt-489969",
+        "envelope": "101.216039045569",
+        "existing": true,
+        "funds": "1012.160390455690708422000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.473207160239934326",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999902327853",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:TETHYS",
+        "quote_usd": "703605189.4839087",
+        "rank_score": "1.6874396752092268444070748417094094035917094337821015315412869756116241159738034E-7",
+        "sponsor": "Roscosmos",
+        "study_receipt": "tx-001528",
+        "study_reference": "route1:pr3b:observation:TETHYS:A1:3:Roscosmos:2038",
+        "wage_transaction": "tx-489970",
+        "wages": "2.596953276206",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:TETHYS:A1:1:UAE Space Agency:2036",
+      "route1:pr3b:observation:TETHYS:A1:2:DLR:2037",
+      "route1:pr3b:observation:TETHYS:A1:3:Roscosmos:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:TETHYS:A1:1:UAE Space Agency:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "UAE Space Agency",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:TETHYS:A1:2:DLR:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "DLR",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:TETHYS:A1:3:Roscosmos:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Roscosmos",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "THEMIS",
+    "candidate_count": 0,
+    "candidate_projects": [],
+    "first_blocker": "OTHER",
+    "program_decisions": [
+      {
+        "body": "THEMIS",
+        "budget_before": "2.764523259000",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489864",
+        "envelope": "2.764523259000",
+        "existing": true,
+        "funds": "27.645232590003664084000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.309690833268355316",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999913745698",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:THEMIS",
+        "quote_usd": "702811834.1937522",
+        "rank_score": "3.2685114663165546290455123699988855014519971031442090363645948689874527793249909E-8",
+        "sponsor": "Australian Space Agency",
+        "study_receipt": "tx-000764",
+        "study_reference": "route1:pr3b:observation:THEMIS:A1:1:Australian Space Agency:2036",
+        "wage_transaction": "tx-489865",
+        "wages": "1.751564822263",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:THEMIS:A1:1:Australian Space Agency:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:THEMIS:A1:1:Australian Space Agency:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Australian Space Agency",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "TITAN",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:081_TITAN_Axiom:FURTHER:21"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "TITAN",
+        "budget_before": "2.210165468500",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489870",
+        "envelope": "2.210165468500",
+        "existing": true,
+        "funds": "22.101654685006118390126984126000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.349952243311639805",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999998523818",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:TITAN",
+        "quote_usd": "703396867.6942389",
+        "rank_score": "8.4147596153218757918427298901244587561866723740743068859021824637236343431473813E-7",
+        "sponsor": "Axiom",
+        "study_receipt": "tx-000767",
+        "study_reference": "route1:pr3b:observation:TITAN:A1:1:Axiom:2036",
+        "wage_transaction": "tx-489871",
+        "wages": "1.910333641205",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:TITAN:A1:1:Axiom:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:TITAN:A1:1:Axiom:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Axiom",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "TITANIA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:082_TITANIA_Blue Origin:FURTHER:1"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "TITANIA",
+        "budget_before": "0.146383523105",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489885",
+        "envelope": "7.411869557779",
+        "existing": true,
+        "funds": "74.118695577793125432142857143000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.450668088780626494",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "17.585479607311216406",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:TITANIA",
+        "quote_usd": "711235103.2331204",
+        "rank_score": "2.4922038644464150441218797045822439882301582357461301605759344604631274089852856E-7",
+        "sponsor": "Blue Origin",
+        "study_receipt": "tx-000770",
+        "study_reference": "route1:pr3b:observation:TITANIA:A1:1:Blue Origin:2036",
+        "wage_transaction": "tx-489886",
+        "wages": "0.146383523105",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:TITANIA:A1:1:Blue Origin:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:TITANIA:A1:1:Blue Origin:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Blue Origin",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "TOUTATIS",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:083_TOUTATIS_SpaceX:FURTHER:6"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "TOUTATIS",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.246131242029",
+        "existing": true,
+        "funds": "12.461312420295799242714285714000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.940542430516873929",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:TOUTATIS",
+        "quote_usd": "702459366.1654283",
+        "rank_score": "7.7797908771758973585698282768714105248263701724530850859902825798900272464009616E-10",
+        "sponsor": "SpaceX",
+        "study_receipt": "tx-001531",
+        "study_reference": "route1:pr3b:observation:TOUTATIS:A1:3:SpaceX:2038",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:TOUTATIS:A1:1:CNES:2036",
+      "route1:pr3b:observation:TOUTATIS:A1:2:ESA:2037",
+      "route1:pr3b:observation:TOUTATIS:A1:3:SpaceX:2038"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:TOUTATIS:A1:1:CNES:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "CNES",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:TOUTATIS:A1:2:ESA:2037",
+        "result": "INSUFFICIENT",
+        "sponsor": "ESA",
+        "year": 2038
+      },
+      {
+        "observation_id": "route1:pr3b:observation:TOUTATIS:A1:3:SpaceX:2038",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "SpaceX",
+        "year": 2039
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "TRITON",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:084_TRITON_CNSA:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "TRITON",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0E-12",
+        "existing": true,
+        "funds": "9.2708057142857E-13",
+        "housing_added": "0",
+        "housing_cost": "4.408579765277934970",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:TRITON",
+        "quote_usd": "746974771.6338531",
+        "rank_score": "4.1098080170731444477564002578141879803258138563073010414419224221458270137033922E-7",
+        "sponsor": "CNSA",
+        "study_receipt": "tx-000776",
+        "study_reference": "route1:pr3b:observation:TRITON:A1:1:CNSA:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:TRITON:A1:1:CNSA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:TRITON:A1:1:CNSA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CNSA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "UMBRIEL",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:085_UMBRIEL_CSA:FURTHER:13"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "UMBRIEL",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "1.671898656534",
+        "existing": true,
+        "funds": "16.718986565344507423000000000000000000000",
+        "housing_added": "0",
+        "housing_cost": "4.463746872281260059",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:UMBRIEL",
+        "quote_usd": "711410251.1988379",
+        "rank_score": "1.8412527818415786953889306361867661641193246899803455372165291957579795858207430E-7",
+        "sponsor": "CSA",
+        "study_receipt": "tx-000779",
+        "study_reference": "route1:pr3b:observation:UMBRIEL:A1:1:CSA:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:UMBRIEL:A1:1:CSA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:UMBRIEL:A1:1:CSA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "CSA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "VARUNA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:086_VARUNA_Interlune:FURTHER:1"
+    ],
+    "first_blocker": "UNAFFORDABLE",
+    "program_decisions": [
+      {
+        "body": "VARUNA",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "2.501161475187",
+        "existing": false,
+        "funds": "25.011614751876206233571428571400000000000",
+        "housing_added": "0",
+        "housing_cost": "4.696962457337883959",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:VARUNA",
+        "quote_usd": "1144324417.769065",
+        "rank_score": "8.3723284932013233408795541924745138234734785293571818499279633788774591661610302E-8",
+        "sponsor": "Interlune",
+        "study_receipt": "tx-001100",
+        "study_reference": "route1:pr3b:observation:VARUNA:A1:2:Interlune:2037",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:VARUNA:A1:1:DLR:2036",
+      "route1:pr3b:observation:VARUNA:A1:2:Interlune:2037"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:VARUNA:A1:1:DLR:2036",
+        "result": "INSUFFICIENT",
+        "sponsor": "DLR",
+        "year": 2037
+      },
+      {
+        "observation_id": "route1:pr3b:observation:VARUNA:A1:2:Interlune:2037",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Interlune",
+        "year": 2038
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "VENUS",
+    "candidate_count": 0,
+    "candidate_projects": [],
+    "first_blocker": "NO_FAMILY",
+    "program_decisions": [
+      {
+        "body": "VENUS",
+        "budget_before": "1991.450252335920",
+        "budget_closing": "1981.155171911940",
+        "decision_reference": "evt-489906",
+        "envelope": "1991.450252335920",
+        "existing": true,
+        "funds": "19914.502523359207438096666666667",
+        "housing_added": "0",
+        "housing_cost": "2.096001269940557988",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "299.999999999868477523",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:VENUS",
+        "quote_usd": "702345749.7728819",
+        "rank_score": "0.0000041109487910406695213245583138888677955234162623649523144124172734918588823157637",
+        "sponsor": "ESA",
+        "study_receipt": "tx-000785",
+        "study_reference": "route1:pr3b:observation:VENUS:A1:1:ESA:2036",
+        "wage_transaction": "tx-489907",
+        "wages": "1.482408219206",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:VENUS:A1:1:ESA:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:VENUS:A1:1:ESA:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "ESA",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "VESTA",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:088_VESTA_Interlune:FURTHER:6"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "VESTA",
+        "budget_before": "0.853863728565",
+        "budget_closing": "0E-12",
+        "decision_reference": "evt-489924",
+        "envelope": "2.501161475187",
+        "existing": true,
+        "funds": "25.011614751876206233571428571400000000000",
+        "housing_added": "0",
+        "housing_cost": "4.291953490788982346",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "135.412516116608751714",
+        "outcome": "FUNDED",
+        "project_id": "settlement-program:VESTA",
+        "quote_usd": "702660678.2940065",
+        "rank_score": "8.7108275307394945707779502933179266488749093170269661907298082878922245850413680E-8",
+        "sponsor": "Interlune",
+        "study_receipt": "tx-000788",
+        "study_reference": "route1:pr3b:observation:VESTA:A1:1:Interlune:2036",
+        "wage_transaction": "tx-489925",
+        "wages": "0.853863728565",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:VESTA:A1:1:Interlune:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:VESTA:A1:1:Interlune:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Interlune",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  },
+  {
+    "body": "WILD2",
+    "candidate_count": 1,
+    "candidate_projects": [
+      "PORTFOLIO:089_WILD2_Isar Aerospace:FURTHER:22"
+    ],
+    "first_blocker": "NOT_SELECTED",
+    "program_decisions": [
+      {
+        "body": "WILD2",
+        "budget_before": "0E-12",
+        "budget_closing": "0E-12",
+        "decision_reference": "",
+        "envelope": "0.520819449475",
+        "existing": false,
+        "funds": "5.20819449475235072068253968200000000000",
+        "housing_added": "0",
+        "housing_cost": "5.434568063622327492",
+        "housing_reserved": "0",
+        "housing_spending": "0",
+        "housing_transaction": "",
+        "jobs": "0",
+        "outcome": "UNFUNDED",
+        "project_id": "settlement-program:WILD2",
+        "quote_usd": "702771602.3164772",
+        "rank_score": "5.2366163720397974085574188310568304997096611721354765998166094301467571809269612E-10",
+        "sponsor": "Isar Aerospace",
+        "study_receipt": "tx-000791",
+        "study_reference": "route1:pr3b:observation:WILD2:A1:1:Isar Aerospace:2036",
+        "wage_transaction": "",
+        "wages": "0",
+        "year": 2180
+      }
+    ],
+    "quote_present": true,
+    "study_references": [
+      "route1:pr3b:observation:WILD2:A1:1:Isar Aerospace:2036"
+    ],
+    "study_results": [
+      {
+        "observation_id": "route1:pr3b:observation:WILD2:A1:1:Isar Aerospace:2036",
+        "result": "SUPPORTS_ADVANCE",
+        "sponsor": "Isar Aerospace",
+        "year": 2037
+      }
+    ],
+    "year": 2180
+  }
+]
