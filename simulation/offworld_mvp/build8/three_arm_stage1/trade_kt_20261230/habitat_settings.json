@@ -1,0 +1,229 @@
+{
+  "classification": "PLACEHOLDER",
+  "switches_default": {
+    "HK": false,
+    "NM": false,
+    "NM2": false,
+    "CR": false,
+    "VF": false
+  },
+  "kg": "1.0",
+  "kr": "1.0",
+  "kt": "1.0",
+  "kp": "1.0",
+  "j0": "30",
+  "p": "0.05",
+  "habitat_pressure_bar": "1",
+  "habitat_target_temperature_K": "293",
+  "standard_gravity_m_s2": "9.80665",
+  "factor_decimal_places": 18,
+  "grid": {
+    "F0": {
+      "HK": true,
+      "NM": true,
+      "NM2": true,
+      "CR": false,
+      "VF": false,
+      "housing_base": "1000",
+      "j0": "30",
+      "p": "0.05",
+      "rho": "100",
+      "er": "1.0"
+    },
+    "F1": {
+      "HK": true,
+      "NM": true,
+      "NM2": true,
+      "CR": true,
+      "VF": false,
+      "housing_base": "1000",
+      "j0": "30",
+      "p": "0.05",
+      "rho": "100",
+      "er": "1.0"
+    },
+    "F2": {
+      "HK": true,
+      "NM": true,
+      "NM2": true,
+      "CR": false,
+      "VF": true,
+      "housing_base": "1000",
+      "j0": "30",
+      "p": "0.05",
+      "rho": "100",
+      "er": "1.0"
+    },
+    "F3": {
+      "HK": true,
+      "NM": true,
+      "NM2": true,
+      "CR": true,
+      "VF": true,
+      "housing_base": "1000",
+      "j0": "30",
+      "p": "0.05",
+      "rho": "100",
+      "er": "1.0"
+    },
+    "F4": {
+      "HK": true,
+      "NM": true,
+      "NM2": true,
+      "CR": true,
+      "VF": true,
+      "housing_base": "1000",
+      "j0": "300",
+      "p": "0.10",
+      "rho": "100",
+      "er": "1.0"
+    },
+    "F5": {
+      "HK": true,
+      "NM": true,
+      "NM2": true,
+      "CR": true,
+      "VF": true,
+      "housing_base": "1000",
+      "j0": "30",
+      "p": "0.05",
+      "rho": "1000",
+      "er": "1.0"
+    }
+  },
+  "class_defaults": {
+    "ASTEROID": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "200",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "BINARY_ASTEROID_PRIMARY": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "200",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "CENTAUR": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "COMET": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "DWARF_PLANET": {
+      "g": "0.03",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "INTERSTELLAR_OBJECT": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "NATURAL_SATELLITE": {
+      "g": "0.1",
+      "R": "1",
+      "Text": "150",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "NEAR_EARTH_ASTEROID": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "200",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "PLANET": {
+      "g": "0.38",
+      "R": "1",
+      "Text": "220",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "TRANS_NEPTUNIAN_OBJECT": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "TROJAN_ASTEROID": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "200",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    }
+  },
+  "overrides": {
+    "VENUS": {
+      "habitat": "cloud aerostat",
+      "g": "0.904",
+      "Text": "293",
+      "pext": "1",
+      "source": "Canon I 2879\u20132882 cloud gravity; temperature and pressure PLACEHOLDER cloud layer, not surface"
+    },
+    "CALLISTO": {
+      "R": "0.5",
+      "source": "Canon Atlas 343\u2013345 lower radiation"
+    },
+    "GANYMEDE": {
+      "R": "2",
+      "source": "Canon Atlas 359\u2013361 radiation-managed"
+    },
+    "EUROPA": {
+      "R": "3",
+      "source": "Canon Atlas 375\u2013377 high radiation"
+    },
+    "IO": {
+      "R": "4",
+      "source": "Canon Atlas 391\u2013393 extreme radiation"
+    }
+  },
+  "program_basis": "Annual envelope p times available sponsor budget after existing institutional payroll, before new mines. Pay up to j0 job-years at inherited wage; first funded envelope remainder builds housing. Later years pay wages only; usual settlement housing expansion applies. One program per body; earliest positive public no-family study, deterministic sponsor tie break. Program wages recorded as base-job wages, no imputed mining service jobs.",
+  "factor_basis": "GM/radius from public live database or candidate scientific assertions with numeric GM and mean radius/effective diameter. Explicit habitat override wins. R defaults unless public atlas relative classification. Numeric temperature/pressure only when comparable habitat exterior; no brightness temperature substitution. Class defaults explicitly counted; 18-decimal factor representation and inherited person/currency quanta; no conservation tolerance.",
+  "NM2_basis": "PLACEHOLDER: one shared annual sponsor cash envelope after institutional payroll; existing program payroll first, then own public SUPPORTS_ADVANCE studies with usable quote, ranked by quote * C_b / j0. For a new program fund up to j0 paid jobs and the physical HK housing for their inherited founding-residents-per-base-job ratio together; partial if budget short. Allocate any remaining first-year envelope pro rata to new paid jobs (last receives exact currency remainder). No additional cap or mission debit. Existing NM unchanged when OFF. Sponsor processing uses authored roster order; one program per body.",
+  "rho": "100",
+  "er": "1.0",
+  "pi": "3.14159265358979323846264338327950288419716939937510",
+  "radius_defaults_km": {
+    "ASTEROID": "30",
+    "BINARY_ASTEROID_PRIMARY": "0.5",
+    "CENTAUR": "50",
+    "COMET": "2",
+    "DWARF_PLANET": "400",
+    "INTERSTELLAR_OBJECT": "0.1",
+    "NATURAL_SATELLITE": "25",
+    "NEAR_EARTH_ASTEROID": "0.5",
+    "PLANET": "3000",
+    "TRANS_NEPTUNIAN_OBJECT": "300",
+    "TROJAN_ASTEROID": "30"
+  },
+  "size_basis": "PLACEHOLDER: radius from same public GM/radius sources, including a valid unambiguous radius-only record if no paired GM/radius source. Otherwise authored class radius. Area 4*pi*r^2. Opening annual residents used for every housing capital purchase and rank: smooth applied cost C_b*(1+P/(rho*A)). VF ranks largest radius^er/(quote*applied C_b) first; existing program payroll order unchanged; rank only new candidates. Cost and area arithmetic at inherited factor representation precision; no cap."
+}
