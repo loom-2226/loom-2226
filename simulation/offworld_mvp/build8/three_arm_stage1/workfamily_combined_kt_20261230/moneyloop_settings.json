@@ -1,0 +1,51 @@
+{
+  "classification": "PLACEHOLDER",
+  "A": false,
+  "B": false,
+  "C": false,
+  "profit_return": "0.9",
+  "idle_release": "0.05",
+  "retention_population_reference": "1000",
+  "construction_wage_share": "0.25",
+  "construction_jobs_per_currency": "1500",
+  "grid": {
+    "H0": {},
+    "L1": {
+      "A": true,
+      "profit_return": "0.8"
+    },
+    "L2": {
+      "A": true,
+      "profit_return": "0.9"
+    },
+    "L3": {
+      "A": true,
+      "profit_return": "1.0"
+    },
+    "L4": {
+      "B": true
+    },
+    "L5": {
+      "C": true
+    },
+    "L6": {
+      "A": true,
+      "B": true
+    },
+    "L7": {
+      "A": true,
+      "C": true
+    },
+    "L8": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "L9": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "profit_return": "1.0"
+    }
+  }
+}
