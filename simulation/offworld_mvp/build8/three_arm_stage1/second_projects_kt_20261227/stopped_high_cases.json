@@ -1,0 +1,31 @@
+{
+  "pid": 641891,
+  "E_status": "OUT_OF_MEMORY_KILL_BEFORE_MANUAL_STOP",
+  "D_status": "NOT_STARTED",
+  "settings": [
+    {
+      "name": "E_R1_K1_G1",
+      "source": "E",
+      "second_projects_enabled": true,
+      "local_reinvestment_share": "1",
+      "second_project_cost_share": "1",
+      "discovery_units_per_operating_year": "1"
+    },
+    {
+      "name": "D_R1_K1_G1",
+      "source": "D",
+      "second_projects_enabled": true,
+      "local_reinvestment_share": "1",
+      "second_project_cost_share": "1",
+      "discovery_units_per_operating_year": "1"
+    }
+  ],
+  "E_last_log": "START E_R1_K1_G1 {\"name\": \"E_R1_K1_G1\", \"source\": \"E\", \"second_projects_enabled\": true, \"local_reinvestment_share\": \"1\", \"second_project_cost_share\": \"1\", \"discovery_units_per_operating_year\": \"1\"}",
+  "E_start_log_mtime_utc": "2026-12-27T06:38:35.187026+00:00",
+  "E_exit_utc": "2026-12-27T09:08:46.291768+00:00",
+  "E_elapsed_seconds_estimate": 9011.104741811752,
+  "D_elapsed_seconds": 0,
+  "E_kernel_message": "Out of memory: Killed process 641891 (python) total-vm:1738432kB, anon-rss:1150220kB, file-rss:2824kB, shmem-rss:0kB, UID:1000 pgtables:2856kB oom_score_adj:200",
+  "E_evidence": "Input identity only. No completed economic output, year counts, or checkpoint survived; last confirmed process observation 02:48:55 total resumed sweep, 98.5% CPU, RSS 1150316 KiB. No manually sent signal because the PID was gone.",
+  "D_evidence": "No run started, no economic output."
+}

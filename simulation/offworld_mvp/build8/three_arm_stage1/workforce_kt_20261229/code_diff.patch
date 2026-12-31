@@ -1,0 +1,269 @@
+--- migration_kt_20261229/local_demand.py
++++ workforce_kt_20261229/local_demand.py
+@@ -54,7 +54,7 @@
+         self.arrival_rows=[]
+         migration=spec.get("migration_response","0")
+         self.migration_response=D(migration)
+-        self.workforce_fraction=D(MIGRATION["workforce_fraction"])
++        self.workforce_fraction=D(spec.get("workforce_fraction",MIGRATION["workforce_fraction"]))
+         assert 0<=self.migration_response<=1 and 0<self.workforce_fraction<=1
+ 
+     def cash(self,k,aid):return k.state.accounts[aid].balance
+--- migration_kt_20261229/migration_report.py
++++ workforce_kt_20261229/migration_report.py
+@@ -4,7 +4,7 @@
+ from fractions import Fraction as F
+ from decimal import Decimal as D,localcontext
+ from pathlib import Path
+-import csv,json,hashlib,gzip
++import csv,json,hashlib,gzip,sys,subprocess,io
+ settings=load(H,'migration_settings.json')
+ assert hashlib.sha256((H/'migration_settings.json').read_bytes()).hexdigest()==cfg['migration']['sha256']
+ def write(name,rows,fields=None):
+@@ -12,6 +12,51 @@
+         w=csv.DictWriter(f,fieldnames=fields or list(rows[0]));w.writeheader();w.writerows(rows)
+ def exact(x):return show(F(x))
+ def jobs(r):return sum((F(r[k]) for k in ('site_jobs','inherited_service_jobs','local_jobs')),F())
++def exact_gate(name):
++    d=H/'runs'/name
++    if name=='W0':
++        evidence=load(d,'exact_control.json')
++        assert all(evidence.values()), evidence
++    else:
++        assert name=='W1'
++        # Compare committed public outputs, not mutable working-tree baselines.
++        root=H.parents[4]
++        prefix=H.parent/'migration_kt_20261229'/'runs'/'M1'
++        commit='9dcb6ae690e1ea42e4b2b6eb40df9020c32649ed'
++        def old(f):
++            rel=str((prefix/f).relative_to(root))
++            for suffix in ('','.gz'):
++                proc=subprocess.run(['git','-C',str(root),'show',commit+':'+rel+suffix],capture_output=True)
++                if proc.returncode==0:return gzip.decompress(proc.stdout) if suffix else proc.stdout
++            raise FileNotFoundError(f)
++        def new(f):
++            p=d/f
++            return p.read_bytes() if p.exists() else gzip.decompress(Path(str(p)+'.gz').read_bytes())
++        evidence={}
++        files=('ordered_kernel_digest.json inventory.json inventory.csv cash_blocks.json site_lifecycle.json owner_funding.json owner_decisions.json expansion_decisions.json selection_decisions.json deposit_events.json deposits_yearly.csv owner_body_conservation.csv owner_yearly.csv local_body_year.csv local_need_year.csv local_capacity_projects.json earmark_receipts.json pooled_spending.json sponsor_limit_blocks.json cumulative_by_year.csv checks.json changes.json additions.json choices.json annual.json maintenance.json price_rows.json market_yearly.csv market_offers.json migration_body_year.csv market_cash_audit.csv earth_account_yearly.csv frontier_sponsor_year.csv frontier_nodes.json frontier_depots.json frontier_discounts.json start_references.json deposit_identity.csv state_transitions.csv').split()
++        for f in files:evidence[f]=old(f)==new(f)
++        for f in ('yearly.csv','local_yearly.csv','progress_yearly.csv','growth_yearly.csv','market_reconciled.csv'):
++            def norm(data):
++                return [[(k,v) for k,v in r.items() if k not in ('run','current_rss_kib','peak_rss_kib','seconds_this_year','elapsed_seconds')] for r in csv.DictReader(io.StringIO(data.decode()))]
++            evidence[f]=norm(old(f))==norm(new(f))
++        f=next(d.glob('*_report.json*')).name.removesuffix('.gz')
++        a=json.loads(old(f));b=json.loads(new(f))
++        for v in (a,b):v.pop('runtime_seconds',None)
++        evidence['full_report']=a==b
++        for f in ('local_summary.json','growth_checks.json','market_checks.json','ceres_equivalence.json'):
++            a=json.loads(old(f));b=json.loads(new(f))
++            # Runtime telemetry and the label of the run are not economic outputs.
++            def clean(v):
++                if isinstance(v,dict):
++                    return {k:clean(x) for k,x in v.items() if k not in ('peak_rss_kib','current_rss_kib','run','name','runtimes')}
++                if isinstance(v,list):return [clean(x) for x in v]
++                return v
++            evidence[f]=clean(a)==clean(b)
++    (d/'workforce_exact_gate.json').write_text(json.dumps(evidence,indent=2)+'\n')
++    assert all(evidence.values()),[k for k,v in evidence.items() if not v]
++    print('EXACT_GATE',name,len(evidence),'PASS',flush=True)
++if len(sys.argv)>1:
++    exact_gate(sys.argv[1]);sys.exit(0)
+ annual=[];detail=[];types=[];limits=[];drops=[];summary=[];checks={};all_arrivals=[];strict_failures=[]
+ assert load(H/'runs','hidden_field_test.json')['deliberate_hidden_field']=='REJECTED'
+ for spec in cfg['step6']['runs']:
+@@ -40,7 +85,7 @@
+         checks[name]={'hidden_field_rejected':True,'exact_control':True,'global_money_zero':g['nonzero_kernel_callbacks']==0,'nonzero_kernel_callbacks':g['nonzero_kernel_callbacks'],'kernel_net':g['kernel_net'],'ceres':True,'missing_decisions':0,'body_money_zero':True}
+         continue
+     assert g['nonzero_kernel_callbacks']==0 and mc['shared_account_residuals']==0
+-    m=F(spec['migration_response']);w=F(settings['workforce_fraction'])
++    m=F(spec['migration_response']);w=F(spec.get('workforce_fraction',settings['workforce_fraction']))
+     migration=load(d,'migration_body_year.csv')
+     assert len(migration)==len(body)
+     bykey={(int(r['year']),r['body']):r for r in migration};assert len(bykey)==len(body)
+@@ -80,9 +125,9 @@
+             drops.append(dict(run=name,year=y,body=b,body_type=settings['body_type'][b],prior_cumulative_arrivals=exact(ever[b]),arrivals=exact(A),jobs_before=exact(jobs(old)),jobs_after=exact(J),site_jobs_change=exact(F(r['site_jobs'])-F(old['site_jobs'])),service_jobs_change=exact(F(r['inherited_service_jobs'])-F(old['inherited_service_jobs'])),local_jobs_change=exact(F(r['local_jobs'])-F(old['local_jobs'])),declining_components=';'.join(components),mine_idle_transitions=';'.join(reasons),cash_blocked=bl,unsold_offer_blocks=non_sales[y,b],local_delivery_evidence=json.dumps(local_evidence,separators=(',',':')),household_spending_before=old['household_spending'],household_spending_after=r['household_spending'],explanation='Site/service jobs follow commissioning and actual sales; local jobs follow funded delivered output. Recorded transitions and cash blocks describe observed mine blockers; no causal claim that migration caused the decline.'))
+         stock[b]=end;previous[b]=r;ever[b]+=A;total+=A;typ=settings['body_type'][b];type_counts[typ]+=A
+         all_arrivals.append(dict(run=name,year=y,body=b,body_type=typ,start=exact(F(a['start'])),founders=r['founders'],arrivals=exact(A),births=r['births'],deaths=r['deaths'],departures=r['departures'],end=r['residents'],jobs=exact(J),housing=r['housing_capacity'],housing_limited=limited,population_residual='0'))
+-        q=yr[y];q['residents']+=end;q['occupied']+=end>=1;q['positive']+=end>0;q['arrivals']+=A;q['jobs']+=J;q['housing']+=K;q['founders']+=F(r['founders']);q['births']+=F(r['births']);q['deaths']+=F(r['deaths']);q['departures']+=F(r['departures'])
++        q=yr[y];q['residents']+=end;q['occupied']+=end>=1;q['positive']+=end>0;q['arrivals']+=A;q['jobs']+=J;q['housing']+=K;q['founders']+=F(r['founders']);q['births']+=F(r['births']);q['deaths']+=F(r['deaths']);q['departures']+=F(r['departures']);q['both_arrivals_departures']+=bool(A>0 and F(r['departures'])>0)
+         if b==settings['report_body']:detail.append(dict(run=name,year=y,body=b,residents=r['residents'],jobs=exact(J),site_jobs=r['site_jobs'],service_jobs=r['inherited_service_jobs'],local_jobs=r['local_jobs'],housing=r['housing_capacity'],arrivals=exact(A),founders=r['founders']))
+-    for y,q in sorted(yr.items()):annual.append(dict(run=name,year=y,residents=exact(q['residents']),bodies_with_residents=q['occupied'],bodies_positive=q['positive'],arrivals=exact(q['arrivals']),jobs=exact(q['jobs']),housing=exact(q['housing']),founders=exact(q['founders']),births=exact(q['births']),deaths=exact(q['deaths']),departures=exact(q['departures'])))
++    for y,q in sorted(yr.items()):annual.append(dict(run=name,year=y,residents=exact(q['residents']),bodies_with_residents=q['occupied'],bodies_positive=q['positive'],arrivals=exact(q['arrivals']),jobs=exact(q['jobs']),housing=exact(q['housing']),founders=exact(q['founders']),births=exact(q['births']),deaths=exact(q['deaths']),departures=exact(q['departures']),both_arrivals_departures=q['both_arrivals_departures']))
+     for t,A in sorted(type_counts.items()):types.append(dict(run=name,body_type=t,arrivals=exact(A)))
+     types.append(dict(run=name,body_type='TOTAL',arrivals=exact(total)))
+     table=ident['family_price_table']
+@@ -90,13 +135,18 @@
+     peak=max(ratios)
+     with localcontext() as ctx:
+         ctx.prec=18;peak_display=str(D(peak.numerator)/D(peak.denominator))
+-    summary.append(dict(run=name,m=spec['migration_response'],**{'residents_'+str(y):exact(yr[y]['residents']) for y in settings['report_years']},bodies_2226=yr[years.stop-1]['occupied'],arrivals=exact(total),departures=exact(sum((q['departures'] for q in yr.values()),F())),housing_limit_body_years=sum(r['run']==name for r in limits),housing_limited_bodies=len({r['body'] for r in limits if r['run']==name}),job_drop_body_years=sum(r['run']==name for r in drops),job_drop_bodies=len({r['body'] for r in drops if r['run']==name}),max_price_ratio=peak_display,max_price_ratio_exact=str(peak),cash_blocked_site_years=g['blocked_site_years']))
+-    checks[name]={'hidden_field_rejected':True,'exact_control':all(load(d,'exact_control.json').values()) if spec['market_reference'] else None,'global_money_zero':True,'body_money_zero':True,'population_body_years':len(body),'population_nonzero':0,'ceres':True,'missing_decisions':0,'market_residuals':0}
++    departures=sum((q['departures'] for q in yr.values()),F())
++    summary.append(dict(run=name,w=spec['workforce_fraction'],m=spec['migration_response'],**{'residents_'+str(y):exact(yr[y]['residents']) for y in settings['report_years']},bodies_2226=yr[years.stop-1]['occupied'],arrivals=exact(total),departures=exact(departures),departure_arrival_ratio_exact=str(departures/total) if total else 'N/A',departure_arrival_ratio=str(float(departures/total)) if total else 'N/A',both_arrivals_departures=sum(q['both_arrivals_departures'] for q in yr.values()),housing_limit_body_years=sum(r['run']==name for r in limits),housing_limited_bodies=len({r['body'] for r in limits if r['run']==name}),job_drop_body_years=sum(r['run']==name for r in drops),job_drop_bodies=len({r['body'] for r in drops if r['run']==name}),max_price_ratio=peak_display,max_price_ratio_exact=str(peak),cash_blocked_site_years=g['blocked_site_years']))
++    checks[name]={'hidden_field_rejected':True,'exact_control':all(load(d,'workforce_exact_gate.json').values()) if name in ('W0','W1') else None,'global_money_zero':True,'body_money_zero':True,'population_body_years':len(body),'population_nonzero':0,'ceres':True,'missing_decisions':0,'market_residuals':0}
+ write('migration_yearly.csv',annual);write('mars_yearly.csv',detail);write('arrivals_by_type.csv',types);write('housing_limit.csv',limits,list(limits[0]) if limits else ['run','year','body','body_type','arrivals','housing_room','vacancies','no_room']);write('job_declines.csv',drops,list(drops[0]) if drops else ['run','year','body']);write('migration_summary.csv',summary);write('strict_money_failures.csv',strict_failures,['run','year','residual','disposition']);write('arrivals_body_year.csv',all_arrivals)
+ (H/'migration_checks.json').write_text(json.dumps(checks,indent=2)+'\n')
+-lines=['# Migration M only — EXPERIMENTAL NONCANON','', 'All 90 bodies, 20 sponsors, 2026–2226. D and S off. All new authored values PLACEHOLDER. Arrivals free: no ships/seats/cash and no Earth population debit. P includes current founders. Arrival flows rounded to existing 18-place expected-person representation; all stock identities checked with exact rational arithmetic. Housing-limited means room binds the pre-multiplier formula, including zero room. Bodies with residents uses inherited >=1 expected resident threshold; positive fractional count provided separately.','', '|Run|m|2050|2100|2150|2200|2226|Bodies 2226|Arrivals|Max price ratio|Cash-blocked site-years|','|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|']
++lines=['# Workforce w only — EXPERIMENTAL NONCANON','', 'All 90 bodies, 20 sponsors, 2026–2226. D and S off. Authored w and m and free arrivals are PLACEHOLDER. The departure rule is unchanged. P includes current founders; arrivals use inherited expected-person precision. Occupied means at least one expected resident. Housing-limited means available room binds before applying m, including zero room.','', '|Run|w|m|2050|2100|2150|2200|2226|Bodies 2226|Arrivals|Departures|D/A|Both arrival and departure body-years|Housing-limited body-years|Job-decline after prior arrivals body-years|Max price ratio|Cash-blocked site-years|','|'+ '|'.join(['---']+['---:']*16)+'|']
++keys=['run','w','m',*['residents_'+str(y) for y in settings['report_years']],'bodies_2226','arrivals','departures','departure_arrival_ratio','both_arrivals_departures','housing_limit_body_years','job_drop_body_years','max_price_ratio','cash_blocked_site_years']
+ for x in summary:
+-    lines.append('|'+ '|'.join(str(x[k]) if k in ('run','m','bodies_2226','cash_blocked_site_years') else format(D(x[k]),'.3f') for k in ['run','m',*['residents_'+str(y) for y in settings['report_years']],'bodies_2226','arrivals','max_price_ratio','cash_blocked_site_years'])+'|')
+-lines+=['','## Controls','', 'M0 exact comparisons against committed N3: '+str(len(load(H/'runs/M0','exact_control.json')))+', all match. New authored input identity and migration observation sidecar are intentionally new; original economic hashes and outputs are unchanged.','All six Ceres equivalence tests: 8,798 transactions, 290 events, ordered zero tolerance. All body money and migration population identities exact. Hidden-field tripwire rejected in every successful runner.','S0 exact Step 4 reproduction preserves inherited global residuals; these are FAIL for strict global money, not rounded or waived. See migration_checks.json and strict_money_failures.csv for every exact failing year.','', '## Data','', '- migration_yearly.csv: all runs yearly population and occupancy.','- mars_yearly.csv: requested body yearly jobs, population, housing and arrivals.','- arrivals_by_type.csv and arrivals_body_year.csv: all body/type flows.','- housing_limit.csv: every room-binding body-year, including zero room.','- job_declines.csv: every job drop following prior migration, with component changes, actual mine transition/cash-block records and local spending. This is descriptive, not a causal attribution to migration.','- migration_summary.csv: snapshots and price/cash metrics.']
++    lines.append('|'+ '|'.join(str(x[k]) if k in ('run','w','m','bodies_2226','both_arrivals_departures','housing_limit_body_years','job_drop_body_years','cash_blocked_site_years') or x[k]=='N/A' else format(D(x[k]),'.3f') for k in keys)+'|')
++w1=next(x for x in summary if x['run']=='W1');w3=next(x for x in summary if x['run']=='W3');w4=next(x for x in summary if x['run']=='W4')
++cost=F(w1['residents_2226'])-F(w3['residents_2226'])
++lines+=['','At m=0.05, w=1 '+('stops' if not w3['both_arrivals_departures'] else 'does not stop')+' simultaneous arrival/departure churn ('+str(w3['both_arrivals_departures'])+' body-years), with a 2226 population cost of '+format(D(exact(cost)),'.3f')+' residents relative to W1.']
++lines+=['','## Controls','', 'W0 exact N3 comparison: '+str(len(load(H/'runs/W0','workforce_exact_gate.json')))+' checks, all match. W1 exact committed M1 comparison: '+str(len(load(H/'runs/W1','workforce_exact_gate.json')))+' checks, all match. Input and code identities are intentionally new; run labels and memory/time telemetry are not economic data. No economic tolerance.','All seven Ceres equivalence tests: 8,798 transactions, 290 events, ordered zero tolerance. All body money and workforce population identities exact. Hidden-field tripwire rejected in each runner.','S0 exact Step 4 reproduction preserves inherited global residuals; these are FAIL for strict global money, not rounded or waived. See migration_checks.json and strict_money_failures.csv.','', '## Data','', '- migration_yearly.csv: annual population, arrivals, departures, simultaneous-arrival/departure counts, occupancy.','- mars_yearly.csv: annual Mars residents, jobs, housing, arrivals.','- migration_summary.csv: snapshot, churn ratios, limits and price/cash metrics.','- arrivals_body_year.csv, housing_limit.csv, job_declines.csv: detailed all-body evidence.','- code_hashes.csv and code_diff.patch: full comparison to migration source.']
+ (H/'REPORT.md').write_text('\n'.join(lines)+'\n')
+ print('REPORT',len(all_arrivals),len(limits),len(drops),checks,flush=True)
+--- migration_kt_20261229/release.py
++++ workforce_kt_20261229/release.py
+@@ -1,6 +1,6 @@
+ """Hash only public files for Git. Restart snapshots remain private on this VM."""
+ from pathlib import Path
+-import hashlib,csv,gzip,json
++import hashlib,csv,gzip,json,difflib
+ H=Path(__file__).resolve().parent
+ cfg=json.loads((H/'local_demand_settings.json').read_bytes())
+ cases=cfg['step6']['runs']
+@@ -21,6 +21,7 @@
+     assert ident['migration']['sha256']==digest(H/'migration_settings.json')
+     assert ident["frontier"]["region_ladder_sha256"]==digest(H/"region_ladder.json")
+     if case["market_reference"]:assert all(json.loads((d/'exact_control.json').read_bytes()).values())
++    if case['name'] in ('W0','W1'):assert all(json.loads((d/'workforce_exact_gate.json').read_bytes()).values())
+     market=json.loads((d/'market_checks.json').read_bytes())
+     assert market["demand_residuals"]==market["stock_residuals"]==market["price_differences"]==0
+     if case["shared_demand"]:assert market["shared_account_residuals"]==0
+@@ -35,6 +36,23 @@
+         with f.open('rb') as src,gzip.GzipFile(str(f)+'.gz','wb',mtime=0) as z:z.write(src.read())
+         with gzip.open(str(f)+'.gz','rb') as z:assert hashlib.file_digest(z,'sha256').hexdigest()==digest(f)
+         f.unlink()
++# Every copied code file is accounted for and the only permitted changes are explicit.
++source=H.parent/'migration_kt_20261229'
++allowed={'local_demand.py','run_fast.py','migration_report.py','supervisor.sh','release.py'}
++code=[];diff=[]
++for p in sorted([*H.glob('*.py'),*H.glob('*.sh')]):
++    old=source/p.name
++    same=digest(old)==digest(p)
++    assert same==(p.name not in allowed),p.name
++    code.append(dict(file=p.name,migration_sha256=digest(old),workforce_sha256=digest(p),byte_identical=same))
++    diff.extend(difflib.unified_diff(old.read_text().splitlines(keepends=True),p.read_text().splitlines(keepends=True),fromfile='migration_kt_20261229/'+p.name,tofile='workforce_kt_20261229/'+p.name))
++assert {p.name for p in source.glob('*.py')}=={p.name for p in H.glob('*.py')}
++assert {p.name for p in source.glob('*.sh')}=={p.name for p in H.glob('*.sh')}
++with (H/'code_hashes.csv').open('w',newline='') as f:
++    w=csv.DictWriter(f,fieldnames=list(code[0]));w.writeheader();w.writerows(code)
++(H/'code_diff.patch').write_text(''.join(diff))
++with (H/'REPORT.md').open('a') as f:
++    f.write('\n## Code comparison\n\n'+str(sum(x['byte_identical'] for x in code))+' of '+str(len(code))+' copied code files are byte-identical; only '+', '.join(sorted(allowed))+' changed. Full SHA-256 per file: code_hashes.csv. Every changed line: code_diff.patch.\n\nByte-identical: '+', '.join(x['file'] for x in code if x['byte_identical'])+'.\n')
+ for p in sorted(H.rglob('*')):
+     rel=p.relative_to(H)
+     if not p.is_file() or rel.name in ('manifest.csv','supervisor.log','publication.log') or any(x.startswith(('interrupted','__pycache__','replay_artifacts')) for x in rel.parts):continue
+--- migration_kt_20261229/run_fast.py
++++ workforce_kt_20261229/run_fast.py
+@@ -95,6 +95,12 @@
+     local.CONFIG=CFG["local_demand"];local.DEMOGRAPHY=read(H/"settings.json");local.CLOCK=CFG["clock"]
+     local.MIGRATION=read(H/"migration_settings.json")
+     assert r.sha((H/"migration_settings.json").read_bytes())==CFG["migration"]["sha256"]
++    for spec in SET["runs"]:
++        name=spec["name"]
++        if name in local.MIGRATION["workforce_fraction_by_run"]:
++            assert spec["workforce_fraction"]==local.MIGRATION["workforce_fraction_by_run"][name]
++            assert spec["migration_response"]==local.MIGRATION["annual_response"][name]
++    print("MIGRATION_SETTINGS_SHA256",CFG["migration"]["sha256"],flush=True)
+     print("MIGRATION_SETTINGS",json.dumps(local.MIGRATION),flush=True)
+     print("MARKET_SETTINGS",json.dumps(CFG["market"]),flush=True)
+     print("GROWTH_SETTINGS",json.dumps(CFG["growth"]),flush=True)
+--- migration_kt_20261229/supervisor.sh
++++ workforce_kt_20261229/supervisor.sh
+@@ -3,46 +3,42 @@
+ cd "$(dirname "$0")"
+ export PGSERVICEFILE=/home/ubuntu/.config/loom/offworld.pg_service.conf
+ PY=/home/ubuntu/worktrees/loom/offworld-runtime-b7/.venv/bin/python
+-pid="$1"
+-while ps -p "$pid" -o stat= | grep -qv '^Z'; do
+-  sleep 10
++cases=(W0 W1 W2 W3 W4 S0_A0 S0_C)
++for name in "${cases[@]}"; do
++  if grep -qx "DONE $name" suite.log 2>/dev/null; then
++    if [[ "$name" == W0 || "$name" == W1 ]]; then "$PY" -B migration_report.py "$name"; fi
++    continue
++  fi
++  if ! bash suite.sh "$name" >> suite.log 2>&1; then
++    for attempt in 1 2 3; do
++      # Resume only a killed simulation, never hide a failed control.
++      if ! grep -Eqi 'killed|signal 9|exit 137' suite.log "$name.log" 2>/dev/null; then
++        echo "NOT RESUMING: non-kill failure in $name"; exit 1
++      fi
++      prefix="interrupted_${name}_${attempt}"
++      mkdir "$prefix"
++      checkpoint="$(find "runs/$name" -maxdepth 1 -type f -name 'checkpoint_*.pkl' | sort -V | tail -1)"
++      if [ -d "runs/$name" ]; then mv "runs/$name" "$prefix/"; fi
++      if [ -n "$checkpoint" ]; then
++        echo "RESUME $name FROM $checkpoint"
++        export RUN_EQUIVALENCE=1
++        abs="$PWD/$prefix/$name/$(basename "$checkpoint")"
++        if ONLY_RUN="$name" RESUME_CHECKPOINT="$abs" "$PY" -B run_fast.py --resume >> "$name.log" 2>&1; then
++          cp runs/equivalence.json "runs/$name/ceres_equivalence.json"
++          "$PY" -B finish.py "$name"
++          "$PY" -B audit_growth.py "$name"
++          "$PY" -B audit_market.py "$name"
++          echo "DONE $name" >> suite.log
++          break
++        fi
++      else
++        if bash suite.sh "$name" >> suite.log 2>&1; then break; fi
++      fi
++    done
++  fi
++  grep -qx "DONE $name" suite.log
++  if [[ "$name" == W0 || "$name" == W1 ]]; then "$PY" -B migration_report.py "$name"; fi
+ done
+-cases=(M0 M1 M2 M3 S0_A0 S0_C)
+-for attempt in 1 2 3; do
+-  if grep -qx COMPLETE suite.log; then break; fi
+-  name="$(awk '/^START /{n=$2} END{print n}' suite.log)"
+-  test -n "$name"
+-  # Retry a killed process only, never conceal an assertion or audit failure.
+-  if ! grep -Eqi 'killed|signal 9|exit 137' suite.log "$name.log" 2>/dev/null; then
+-    echo "NOT RESUMING: non-kill failure in $name"; exit 1
+-  fi
+-  prefix="interrupted_${name}_${attempt}"
+-  mkdir "$prefix"
+-  checkpoint="$(find "runs/$name" -maxdepth 1 -type f -name 'checkpoint_*.pkl' | sort -V | tail -1)"
+-  if [ -d "runs/$name" ]; then mv "runs/$name" "$prefix/"; fi
+-  remaining=()
+-  seen=false
+-  for c in "${cases[@]}"; do
+-    if $seen; then remaining+=("$c"); fi
+-    if [ "$c" = "$name" ]; then seen=true; fi
+-  done
+-  if [ -n "$checkpoint" ]; then
+-    echo "RESUME $name FROM $checkpoint"
+-    export RUN_EQUIVALENCE=1
+-    abs="$PWD/$prefix/$name/$(basename "$checkpoint")"
+-    if ONLY_RUN="$name" RESUME_CHECKPOINT="$abs" "$PY" -B run_fast.py --resume >> "$name.log" 2>&1; then
+-      cp runs/equivalence.json "runs/$name/ceres_equivalence.json"
+-      "$PY" -B finish.py "$name"
+-      "$PY" -B audit_growth.py "$name"
+-      "$PY" -B audit_market.py "$name"
+-      echo "DONE $name" >> suite.log
+-      bash suite.sh "${remaining[@]}" >> suite.log 2>&1 || true
+-    fi
+-  else
+-    bash suite.sh "$name" "${remaining[@]}" >> suite.log 2>&1 || true
+-  fi
+-done
+-grep -qx COMPLETE suite.log
+ "$PY" -B migration_report.py
+ # Compress large chart tables losslessly before release; never alter prior files.
+ "$PY" -B - <<'PY'
+@@ -71,7 +67,7 @@
+ subprocess.run(['git','-C',str(root),'add','-f','--',*files],check=True)
+ staged=subprocess.check_output(['git','-C',str(root),'diff','--cached','--name-only'],text=True).splitlines()
+ assert set(staged)==set(files) and all(p.startswith(str(rel)+'/') for p in staged)
+-subprocess.run(['git','-C',str(root),'commit','--only','-m','Test job-pull migration on N3 (strict S0 residuals disclosed)','--',str(rel)],check=True)
++subprocess.run(['git','-C',str(root),'commit','--only','-m','Test per-run workforce fraction on N3 (strict S0 residuals disclosed)','--',str(rel)],check=True)
+ print('COMMIT',subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True).strip(),flush=True)
+ PY
+ # Existing Git connection only; no credential acquisition or configuration changes.

@@ -1,0 +1,80 @@
+Sun Dec 27 20:32:51 2026    /home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/profile_E.pstats
+
+         110782213 function calls (101249133 primitive calls) in 98.761 seconds
+
+   Ordered by: cumulative time
+   List reduced from 7305 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+   2228/1    0.219    0.000   99.780   99.780 {built-in method builtins.exec}
+        1    0.059    0.059   99.780   99.780 run_continuation.py:1(<module>)
+        1    0.023    0.023   97.310   97.310 run_continuation.py:83(main)
+        1    0.008    0.008   89.529   89.529 run_sweep.py:234(run_case)
+        1    0.000    0.000   86.462   86.462 run_multi_project.py:47(run)
+        1    0.006    0.006   86.462   86.462 route1_cast_payments.py:156(run_cast_payments)
+        1    0.134    0.134   86.451   86.451 checkpoint_gate.py:45(run_gate2)
+      200    0.064    0.000   69.573    0.348 expansion.py:277(on_year)
+      200    0.472    0.002   67.763    0.339 run_case.py:95(on_year)
+      200    0.019    0.000   66.755    0.334 run_sweep.py:92(on_year)
+      200    1.986    0.010   65.288    0.326 run_multi_project.py:272(on_year)
+     3329   16.364    0.005   22.928    0.007 lifecycle.py:320(_distribute)
+      269    0.041    0.000   13.102    0.049 policy_runner.py:542(run_financier_policy)
+      200    0.040    0.000   12.653    0.063 route1_all_body_campaign_pr3b.py:243(on_year)
+      249    0.006    0.000   12.290    0.049 route1_all_body_campaign_pr3b.py:130(attempt)
+      249    0.016    0.000   12.281    0.049 route1_body_campaign.py:218(attempt)
+      249    0.008    0.000   12.190    0.049 route1_body_campaign.py:194(financier_decision)
+      269    0.008    0.000   11.011    0.041 policy_runner.py:497(_run_worker)
+      288    0.006    0.000   10.969    0.038 subprocess.py:506(run)
+      289    0.003    0.000   10.784    0.037 subprocess.py:1165(communicate)
+      270    0.025    0.000   10.718    0.040 subprocess.py:2062(_communicate)
+     1078    0.013    0.000   10.619    0.010 selectors.py:402(select)
+     1078   10.603    0.010   10.603    0.010 {method 'poll' of 'select.poll' objects}
+   260292    1.996    0.000    8.981    0.000 {built-in method builtins.any}
+      201    0.005    0.000    8.300    0.041 checkpoint_gate.py:12(checkpoint_year)
+        8    5.314    0.664    8.088    1.011 {built-in method _pickle.dump}
+460088/415309    1.718    0.000    7.927    0.000 {built-in method builtins.sum}
+      200    0.309    0.002    7.773    0.039 expansion.py:138(_positive_a1_candidates)
+        1    0.003    0.003    6.438    6.438 route1_gate1.py:65(run_gate1)
+     8745    0.417    0.000    6.302    0.001 run_life.py:43(_definition)
+     3329    0.052    0.000    5.946    0.002 expansion.py:79(_operate)
+     8745    0.018    0.000    5.868    0.001 run_case.py:89(_definition)
+     8745    0.024    0.000    5.849    0.001 run_sweep.py:55(_definition)
+     8745    0.175    0.000    5.825    0.001 run_multi_project.py:150(_definition)
+2323732/26763    2.403    0.000    5.655    0.000 copy.py:118(deepcopy)
+
+
+Sun Dec 27 20:32:51 2026    /home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/profile_E.pstats
+
+         110782213 function calls (101249133 primitive calls) in 98.761 seconds
+
+   Ordered by: internal time
+   List reduced from 7305 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     3329   16.364    0.005   22.928    0.007 lifecycle.py:320(_distribute)
+     1078   10.603    0.010   10.603    0.010 {method 'poll' of 'select.poll' objects}
+        8    5.314    0.664    8.088    1.011 {built-in method _pickle.dump}
+  4449900    2.571    0.000    3.427    0.000 run_multi_project.py:300(<genexpr>)
+  5542785    2.480    0.000    2.480    0.000 methodology.py:1087(<genexpr>)
+2323732/26763    2.403    0.000    5.655    0.000 copy.py:118(deepcopy)
+  5542785    2.300    0.000    2.300    0.000 methodology.py:421(<genexpr>)
+   260292    1.996    0.000    8.981    0.000 {built-in method builtins.any}
+      200    1.986    0.010   65.288    0.326 run_multi_project.py:272(on_year)
+ 11903610    1.955    0.000    2.063    0.000 {built-in method builtins.isinstance}
+  5542785    1.847    0.000    1.847    0.000 methodology.py:956(<genexpr>)
+  4508882    1.811    0.000    1.811    0.000 run_sweep.py:33(<genexpr>)
+460088/415309    1.718    0.000    7.927    0.000 {built-in method builtins.sum}
+    77538    1.692    0.000    1.692    0.000 methodology.py:929(<genexpr>)
+747428/16    1.523    0.000    2.957    0.185 run_step2_4.py:45(jsonable)
+  1037729    1.509    0.000    1.895    0.000 methodology.py:201(__getattribute__)
+2399106/18435    1.465    0.000    2.388    0.000 boundary.py:29(_immutable)
+  2648780    1.345    0.000    1.345    0.000 {built-in method builtins.id}
+      560    1.332    0.002    1.538    0.003 methodology.py:1170(execute_development_stage)
+4865148/2318074    1.309    0.000    2.732    0.000 encoder.py:334(_iterencode_dict)
+     3443    1.238    0.000    1.251    0.000 methodology.py:936(_distribution_owner_account)
+  7730740    1.158    0.000    1.160    0.000 {built-in method builtins.getattr}
+     3329    1.076    0.000    1.076    0.000 methodology.py:1075(<genexpr>)
+      802    1.035    0.001    1.525    0.002 kernel.py:96(assert_invariants)
+   197287    1.032    0.000    1.918    0.000 dataclasses.py:1271(fields)
+
+

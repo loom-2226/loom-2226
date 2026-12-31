@@ -1,0 +1,94 @@
+{
+  "classification": "TEST_ONLY_NONCANON_DERIVED_NO_ECONOMIC_FEEDBACK",
+  "source_commit": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+  "inputs": {
+    "inventory": "places_kt_20261227/inventory.json",
+    "checks": "places_kt_20261227/checks.json",
+    "identity": "places_kt_20261227/input_identity.json",
+    "replay_report": "places_kt_20261227/replay_artifacts/share_1_price_x1_sales_4_report.json",
+    "baseline_control": "moon_price_precedence_kt_20261023/summary.json",
+    "original_control": "RENDEZVOUS_V2_PAIRED_REPLAY_REPORT_TEST_ONLY.json",
+    "merged_prices": "moon_price_precedence_kt_20261023/precedence_merged_prices.json",
+    "rendezvous_v2_prices": "RENDEZVOUS_V2_PRICES_TEST_ONLY.csv",
+    "combined_prices": "A_VEHICLE_MISSION_PAIRS.csv",
+    "portfolio_scenario": "places_kt_20261227/scenario_portfolio.json",
+    "source_scenario": "places_kt_20261227/scenario.json"
+  },
+  "expected_database_sha256": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "expected_control_sha256": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+  "surface": {
+    "kind_by_family": {
+      "METALS": "METAL_EXTRACTION_SITE",
+      "ORGANICS": "ORGANIC_MATERIAL_EXTRACTION_SITE",
+      "SILICATES": "SILICATE_EXTRACTION_SITE",
+      "VOLATILES": "VOLATILE_EXTRACTION_SITE"
+    },
+    "size_classes": [
+      {
+        "kind": "SMALL",
+        "capital_upper_exclusive": "1"
+      },
+      {
+        "kind": "MEDIUM",
+        "capital_upper_exclusive": "5"
+      },
+      {
+        "kind": "LARGE",
+        "capital_upper_exclusive": null
+      }
+    ],
+    "capital_basis": "Recorded mission plus development capital commitment; includes construction and operating float",
+    "asset_end": "Open: no asset retirement recorded"
+  },
+  "orbital": {
+    "annual_shipment_threshold": "1.5",
+    "kind_by_family": {
+      "METALS": "METAL_EXPORT_NODE",
+      "ORGANICS": "ORGANIC_MATERIAL_EXPORT_NODE",
+      "SILICATES": "SILICATE_EXPORT_NODE",
+      "VOLATILES": "VOLATILE_EXPORT_NODE"
+    },
+    "sensitivity_thresholds": {
+      "low": "1",
+      "high": "2"
+    },
+    "end": "Open: no node retirement rule"
+  },
+  "populations": {
+    "staff_per_capacity": "4",
+    "resident_jobs_threshold": "18",
+    "resident_consecutive_years": 3,
+    "staff_test_multipliers": {
+      "half": "0.5",
+      "double": "2"
+    },
+    "resident_headcount": "NOT_MODELED",
+    "operating_interval": "Commissioning through last sale inclusive; elapsed years and calendar years both reported"
+  },
+  "institutions": {
+    "kind_by_owner_type": {
+      "public_agency": "PUBLIC_AGENCY_PRESENCE",
+      "private_company": "COMPANY_PRESENCE"
+    },
+    "local_institutions": "NOT_MODELED",
+    "end": "Open: no owner departure recorded"
+  },
+  "flows": {
+    "ships": "NOT_MODELED",
+    "shipment_unit": "One recorded sale; sale does not establish physical voyage",
+    "travel_direction": "EARTH_TO_BODY_OUTBOUND_RENDEZVOUS_REFERENCE_ONLY",
+    "return_travel": "NOT_MODELED",
+    "destination_basis": "Authored replay buyer market; no actual per-sale destination location retained",
+    "reference_quote_year_basis": "Original Step 2 held mission quote year; never use a different quote or reverse it",
+    "unavailable_reference_time_markers": [
+      "",
+      "NOT_APPLICABLE"
+    ]
+  },
+  "missing_data": {
+    "orbital_status": "NOT_MODELED",
+    "rule": "When unknown sale amount could affect first threshold crossing, retain explicit unknown status, not NONE_HERE",
+    "omitted_project_sale_rule": "Only infer count/year by exact residual when exactly one project chain is omitted. No amount or transaction ID invented.",
+    "omitted_project_capacity_basis": "Step 2 authored productive_capacity for the asset's pursued family (not independently retained commission event)"
+  }
+}

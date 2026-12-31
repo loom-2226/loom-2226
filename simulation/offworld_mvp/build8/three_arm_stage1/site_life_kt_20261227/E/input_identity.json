@@ -1,0 +1,65 @@
+{
+  "authored_scenario_sha256": "57934ac5af3cc9ee552ad6865abb3bc6224b34b9d26be7539789409d03542baa",
+  "base_scenario_sha256": "0e761d2ff122c6ea48510a337b3ae79c0bd707fa371fccb2ba65e93d5243c34c",
+  "baseline_input_hash": "847d702714d7bbdfe9079fce8730f92afad8a1b4464dbfbb49ec36125234b6bb",
+  "control_hash": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+  "database_sha256_before": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "place_settings_sha256": "67bf9c97002e81901b191867ef18740d494427bca8548fb3ff6c733f3f720108",
+  "price_table_sha256": "49fbd0f1015268d24e931b9e1d7083cb8a0cd3f6c02a4942a130d0885695922f",
+  "reserve_table": {
+    "METALS": {
+      "accessible": "77.0",
+      "demand_per_year": "1.5",
+      "earth_supply_fraction": "1",
+      "in_situ": "86.0",
+      "productive_capacity": "4",
+      "quantity_per_operation": "1.5",
+      "recoverable": "75.0",
+      "unit_opex": "0.012",
+      "unit_sale_price": "0.075"
+    },
+    "ORGANICS": {
+      "accessible": "102",
+      "demand_per_year": "2",
+      "earth_supply_fraction": "1",
+      "in_situ": "112",
+      "productive_capacity": "5",
+      "quantity_per_operation": "2",
+      "recoverable": "100",
+      "unit_opex": "0.010",
+      "unit_sale_price": "0.040"
+    },
+    "SILICATES": {
+      "accessible": "103",
+      "demand_per_year": "2",
+      "earth_supply_fraction": "1",
+      "in_situ": "115",
+      "productive_capacity": "6",
+      "quantity_per_operation": "2",
+      "recoverable": "100",
+      "unit_opex": "0.008",
+      "unit_sale_price": "0.035"
+    },
+    "VOLATILES": {
+      "accessible": "102",
+      "demand_per_year": "2",
+      "earth_supply_fraction": "1",
+      "in_situ": "112",
+      "productive_capacity": "5",
+      "quantity_per_operation": "2",
+      "recoverable": "100",
+      "unit_opex": "0.010",
+      "unit_sale_price": "0.050"
+    }
+  },
+  "run_identity_sha256": "85d435d30ef677855015706937c5a6a8d69d53e2cf48ce66749f2cbc99ba669f",
+  "site_life": {
+    "name": "E",
+    "reserve_extractions": 50,
+    "site_lifetime_years": 100
+  },
+  "source_step2_commit": "d4faefe",
+  "world_id": "BUILD7-PERMANENT-RUNTIME-20261009-A",
+  "world_realization_digest": "af69471c2d44ccd1a5bc62cb22db3bf8f992db602c1ca20d66cf7967642dc2b5",
+  "world_scenario_id": "a1b3eb6e-567a-5345-8420-05406459b013"
+}

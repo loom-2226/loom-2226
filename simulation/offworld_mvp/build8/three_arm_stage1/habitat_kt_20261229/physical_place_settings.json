@@ -1,0 +1,49 @@
+{
+  "classification": "PLACEHOLDER",
+  "baseline": "B6",
+  "baseline_commit": "72e46cf",
+  "switches_default": {
+    "PULL": false,
+    "FREIGHT": false,
+    "HOUSING": false
+  },
+  "arrival_sensitivity": "1.0",
+  "freight_coefficient": "0.01",
+  "freight_decimal_places": 18,
+  "grid": {
+    "D0": {
+      "PULL": true,
+      "FREIGHT": true,
+      "HOUSING": true
+    },
+    "D1": {
+      "PULL": true,
+      "FREIGHT": true,
+      "HOUSING": true
+    },
+    "D2": {
+      "PULL": true,
+      "FREIGHT": true,
+      "HOUSING": true
+    },
+    "D3": {
+      "PULL": true,
+      "FREIGHT": true,
+      "HOUSING": true
+    },
+    "D4": {
+      "PULL": true,
+      "FREIGHT": true,
+      "HOUSING": true
+    },
+    "D5": {
+      "PULL": true,
+      "FREIGHT": true,
+      "HOUSING": true
+    }
+  },
+  "report_bodies": [
+    "MARS",
+    "CERES"
+  ]
+}

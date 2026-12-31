@@ -1,0 +1,15 @@
+M4 286 5090 0 0 [(55, '3475.672384191928144419', 85, 68), (56, '1671.354967618203891692', 75, 211)]
+Traceback (most recent call last):
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/market_kt_20261229/audit_market.py", line 99, in <module>
+    for n in sys.argv[1:]:audit(n)
+                          ^^^^^^^^
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/market_kt_20261229/audit_market.py", line 86, in audit
+    write(d/"market_reconciled.csv",annual)
+  File "/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/market_kt_20261229/audit_growth.py", line 14, in write
+    w.writerows(data)
+  File "/usr/lib/python3.12/csv.py", line 167, in writerows
+    return self.writer.writerows(map(self._dict_to_list, rowdicts))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/csv.py", line 159, in _dict_to_list
+    raise ValueError("dict contains fields not in fieldnames: "
+ValueError: dict contains fields not in fieldnames: 'ORGANICS', 'VOLATILES', 'SILICATES', 'METALS'

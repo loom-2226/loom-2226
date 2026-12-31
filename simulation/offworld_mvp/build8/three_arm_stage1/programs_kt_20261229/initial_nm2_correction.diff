@@ -1,0 +1,59 @@
+--- interrupted_E4_initial/habitat.py	2026-12-29 22:59:37.569045681 +1100
++++ habitat.py	2026-12-29 22:59:37.610978224 +1100
+@@ -118,6 +118,15 @@
+     from offworld_kernel.mvp_state import ActionKind
+     spec=e.spec['habitat']; j=D(spec['j0']); p=D(spec['p']); wage=D(e.program_wage)
+     due=e.money(j*wage)
++    # Same founding multiplier as the inherited demographic rule. A new paid job
++    # needs its founder housing funded as physical capital, not merely payroll.
++    founding=F(e.demo['values']['founding_residents_per_base_job'])
++    quantum=F(e.quantum)
++    def first_year_pay(left,b):
++        ratio=founding*F(cost(e.spec,b))/F(housing_base(e.spec,e.demo['values']['housing_capacity_per_capital']))/F(wage)
++        units=min(int(F(due)/quantum),int((F(left)/quantum)/(1+ratio)))
++        reserve=-(-units*ratio.numerator//ratio.denominator)
++        return e.money(D(units)*e.quantum),e.money(D(reserve)*e.quantum)
+     approved={r['observation_id'] for r in c.studies if r['stage']=='A1' and r['result']=='SUPPORTS_ADVANCE' and r.get('observation_id')}
+     quotes=pp.QUOTES[str(year)]
+     bysp=defaultdict(list)
+@@ -131,17 +140,17 @@
+         rows=[];new=[]
+         def row(b,v,old=False):
+             q=quotes.get(b);score=D(q['price_usd'])*cost(e.spec,b)/j if q else None
+-            return dict(year=year,body=b,sponsor=s,project_id='settlement-program:'+b,study_reference=v.get('study_reference',v.get('observation_id')),study_receipt=v['study_receipt'],funds=str(funds),envelope=str(envelope),budget_before=str(left),wages='0',jobs='0',housing_spending='0',housing_added='0',decision_reference='',wage_transaction='',housing_transaction='',outcome='UNFUNDED',quote_usd=q['price_usd'] if q else '',housing_cost=str(cost(e.spec,b)),rank_score=str(score) if score is not None else '',existing=old)
++            return dict(year=year,body=b,sponsor=s,project_id='settlement-program:'+b,study_reference=v.get('study_reference',v.get('observation_id')),study_receipt=v['study_receipt'],funds=str(funds),envelope=str(envelope),budget_before=str(left),wages='0',jobs='0',housing_spending='0',housing_added='0',housing_reserved='0',decision_reference='',wage_transaction='',housing_transaction='',outcome='UNFUNDED',quote_usd=q['price_usd'] if q else '',housing_cost=str(cost(e.spec,b)),rank_score=str(score) if score is not None else '',existing=old)
+         def pay(r):
+             nonlocal left
+-            b=r['body'];paid=e.money(min(due,left))
++            b=r['body'];paid,reserved=(e.money(min(due,left)),D(0)) if r['existing'] else first_year_pay(left,b)
+             if not paid:return
+             ev=k.event(year,s,ActionKind.AUTHORIZE_ACTIVITY,'SETTLEMENT_PROGRAM_PAYROLL',(r['project_id'],b,str(due),str(paid)),(r['study_reference'],r['study_receipt']))
+             first=len(k.state.transactions)
+             assert e.pay_wage(k,year,b,aid,paid,'site',(ev.id,))==paid
+             tx=k.state.transactions[first];assert F(tx.amount)==F(paid) and tx.source_account==aid
+-            left-=paid;e.program_jobs[b]=paid/wage
+-            r.update(wages=str(paid),jobs=str(paid/wage),decision_reference=ev.id,wage_transaction=tx.id,outcome='FUNDED' if r['existing'] else 'STARTED')
++            left-=paid+reserved;e.program_jobs[b]=paid/wage
++            r.update(wages=str(paid),jobs=str(paid/wage),housing_reserved=str(reserved),decision_reference=ev.id,wage_transaction=tx.id,outcome='FUNDED' if r['existing'] else 'STARTED')
+             if not r['existing']:
+                 e.programs[b]=dict(sponsor=s,body=b,project_id=r['project_id'],first_year=year,study_reference=r['study_reference'],study_receipt=r['study_receipt'],decision_reference=ev.id,funding_transaction=tx.id)
+                 new.append(r)
+@@ -154,14 +163,15 @@
+             elif b not in quotes:r['outcome']='NO_QUOTE'
+             else:pay(r)
+             rows.append(r)
+-        if new and left:
++        if new:
+             housing=left;weight=sum(D(r['wages']) for r in new)
+             for i,r in enumerate(new):
+-                capex=left if i==len(new)-1 else e.money(housing*D(r['wages'])/weight)
++                extra=left if i==len(new)-1 else e.money(housing*D(r['wages'])/weight)
++                capex=D(r['housing_reserved'])+extra
+                 if capex:
+                     b=r['body'];tx=k.transfer(year,aid,e.external[b],capex,TxPurpose.CAPEX,parent_ids=(r['decision_reference'],))
+                     added=capacity(e.spec,b,capex,e.demo['values']['housing_capacity_per_capital'],D(1).scaleb(-e.demo['flow_decimal_places']))
+-                    e.housing[b]+=added;left-=capex
++                    e.housing[b]+=added;left-=extra
+                     r.update(housing_spending=str(capex),housing_added=str(added),housing_transaction=tx.id)
+         assert F(envelope)-F(left)==sum((F(r['wages'])+F(r['housing_spending']) for r in rows),F()) and left>=0
+         for r in rows:

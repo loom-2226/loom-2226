@@ -1,0 +1,90 @@
+{
+  "base_scenario_sha256": "0e761d2ff122c6ea48510a337b3ae79c0bd707fa371fccb2ba65e93d5243c34c",
+  "checkpoint_source_sha256": "12a6f8eab954eb378c1d40113e02edbc620fda8653a84ce0f09c908876ef4447",
+  "control_recomputed": false,
+  "database_sha256_before": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "family_price_table": {
+    "METALS": {
+      "accessible": "189.5",
+      "demand_per_year": "1.5",
+      "earth_supply_fraction": "1",
+      "in_situ": "198.5",
+      "productive_capacity": "4",
+      "quantity_per_operation": "1.5",
+      "recoverable": "187.5",
+      "unit_opex": "0.012",
+      "unit_sale_price": "0.150"
+    },
+    "ORGANICS": {
+      "accessible": "252",
+      "demand_per_year": "2",
+      "earth_supply_fraction": "1",
+      "in_situ": "262",
+      "productive_capacity": "5",
+      "quantity_per_operation": "2",
+      "recoverable": "250",
+      "unit_opex": "0.010",
+      "unit_sale_price": "0.080"
+    },
+    "SILICATES": {
+      "accessible": "253",
+      "demand_per_year": "2",
+      "earth_supply_fraction": "1",
+      "in_situ": "265",
+      "productive_capacity": "6",
+      "quantity_per_operation": "2",
+      "recoverable": "250",
+      "unit_opex": "0.008",
+      "unit_sale_price": "0.070"
+    },
+    "VOLATILES": {
+      "accessible": "252",
+      "demand_per_year": "2",
+      "earth_supply_fraction": "1",
+      "in_situ": "262",
+      "productive_capacity": "5",
+      "quantity_per_operation": "2",
+      "recoverable": "250",
+      "unit_opex": "0.010",
+      "unit_sale_price": "0.100"
+    }
+  },
+  "fast_source_sha256": "550edce5aaa2b423295d556b21fa1cc940d49de728b1e0f7dbdb8550c4a08f3f",
+  "original_step6_settings_sha256": "14064e25d4b2b336a13bbc6e6d3f6b5406b8bcdab7a788d092f446e9eb6fa8f1",
+  "place_settings_sha256": "67bf9c97002e81901b191867ef18740d494427bca8548fb3ff6c733f3f720108",
+  "plumbing": {
+    "checkpoint_chunk_rows": 2048,
+    "checkpoint_interval_years": 25,
+    "log_interval_years": 10,
+    "retention_default_years": 0,
+    "retention_definition": "Annual full scheduled extraction quantity times family unit operating cost times retention years. Keep existing reserve; withhold additional cash up to available payout, owner first, then financier, then local reinvestment. No additional cash creation.",
+    "source_step6": "recorded full replacement scenario"
+  },
+  "price_table_sha256": "49fbd0f1015268d24e931b9e1d7083cb8a0cd3f6c02a4942a130d0885695922f",
+  "recorded_control_hash": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+  "run_identity_sha256": "1f705421ddbc06fd9f632509a29d6948da7fdbbe85a2acf932a645531459acd3",
+  "settings": {
+    "checkpoint_mode": "chunked",
+    "control_compare": false,
+    "discovery_units_per_operating_year": "0",
+    "local_reinvestment_share": "0",
+    "name": "PRICE2",
+    "price_multiplier": "2",
+    "retention_years": 0,
+    "second_project_cost_share": "1",
+    "second_projects_enabled": false,
+    "source": "C",
+    "step6_reference": "S0_C"
+  },
+  "settings_sha256": "e1d5bbd8914032be667ac95f54b5b7e147532c03b60dcd360ec2c364d58bc2a8",
+  "settlement_settings_sha256": "e5c9fd909bd229b00b87efcb3ff2d3ea3f006168de849cd35190eaedc3f7cbd1",
+  "site_life": {
+    "name": "C",
+    "reserve_extractions": 125,
+    "site_lifetime_years": 100
+  },
+  "source_step4_commit": "efba1a84d284abd5c6b5f631132c8ff01227d9c2",
+  "world_id": "BUILD7-PERMANENT-RUNTIME-20261009-A",
+  "world_realization_digest": "af69471c2d44ccd1a5bc62cb22db3bf8f992db602c1ca20d66cf7967642dc2b5",
+  "world_scenario_id": "a1b3eb6e-567a-5345-8420-05406459b013"
+}

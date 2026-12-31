@@ -1,0 +1,4 @@
+Read-only kernel journal, 27 Dec 2026, quantifactus:
+Dec 27 23:23:38 quantifactus kernel: tokio-rt-worker invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+Dec 27 23:23:39 quantifactus kernel: oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=user.slice,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/user@1000.service/app.slice/desktop-commander-remote.service,task=python,pid=734159,uid=1000
+Dec 27 23:23:39 quantifactus kernel: Out of memory: Killed process 734159 (python) total-vm:1990684kB, anon-rss:1402852kB, file-rss:2892kB, shmem-rss:0kB, UID:1000 pgtables:3352kB oom_score_adj:200

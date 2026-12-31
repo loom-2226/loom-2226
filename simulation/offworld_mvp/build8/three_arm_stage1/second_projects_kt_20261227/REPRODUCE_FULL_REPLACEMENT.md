@@ -1,0 +1,9 @@
+# Full replacement stress attempts and consolidated outputs
+Existing VM environment as previous REPRODUCE files. Same authored discovery_scenario.json, same world, prices and economic rules. After medium cases and performance comparison, in this exact order from repository root:
+```
+export PGSERVICEFILE=/home/ubuntu/.config/loom/offworld.pg_service.conf
+ONLY_RUN=E_R1_K1_G1 CONTINUATION_SCENARIO=discovery_scenario.json CONTINUATION_OUTPUT=discovery_E_full_kt_20261227 /home/ubuntu/worktrees/loom/offworld-runtime-b7/.venv/bin/python -B simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_fast.py
+ONLY_RUN=E_R1_K1_G1 CONTINUATION_SCENARIO=discovery_scenario.json CONTINUATION_OUTPUT=discovery_E_full_resume_kt_20261227 RESUME_CHECKPOINT=simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/discovery_E_full_kt_20261227/E_R1_K1_G1/checkpoint_2150.pkl /home/ubuntu/worktrees/loom/offworld-runtime-b7/.venv/bin/python -B simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_fast.py
+ONLY_RUN=D_R1_K1_G1 CONTINUATION_SCENARIO=discovery_scenario.json CONTINUATION_OUTPUT=discovery_D_full_kt_20261227 /home/ubuntu/worktrees/loom/offworld-runtime-b7/.venv/bin/python -B simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_fast.py
+```
+Use fresh output paths. Run each detached and poll the progress log every 2–3 minutes. All three attempts OOM-killed at 2175 while writing checkpoint; 2150 files complete (see manifest). No successful 2226 stress replay. For further attempts, additional RAM or a proven lower-memory checkpoint/runtime is needed, neither authorized or changed here. Checkpoint files are VM-local private state. Exact hashes and sizes in manifest_final.json and previous manifests. No credentials or raw internal state committed. All completed CSV rows and summaries copied from actual replay outputs, not resimulated.

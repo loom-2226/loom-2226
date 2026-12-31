@@ -1,0 +1,30 @@
+DB_BEFORE e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde
+RECORDED_CONTROL 4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430
+SETTINGS_SHA256 e1d5bbd8914032be667ac95f54b5b7e147532c03b60dcd360ec2c364d58bc2a8
+{"all_below_floor": 205, "campaign_used_below_floor": 0, "priced_rows_checked": 667, "result": "PASS", "unused_examples": [{"body": "AMUN", "field": "lowest_price_usd", "mission_type": "flyby", "source": "recovered_combined_59", "value_model_units": "0.2049705115740842608", "year": 2026}, {"body": "AMUN", "field": "lowest_price_usd", "mission_type": "flyby", "source": "recovered_combined_59", "value_model_units": "0.1822723396746786048", "year": 2027}, {"body": "AMUN", "field": "lowest_price_usd", "mission_type": "flyby", "source": "recovered_combined_59", "value_model_units": "0.2049705115740842608", "year": 2035}, {"body": "AMUN", "field": "lowest_price_usd", "mission_type": "flyby", "source": "recovered_combined_59", "value_model_units": "0.2049705115740842608", "year": 2036}, {"body": "AMUN", "field": "lowest_price_usd", "mission_type": "flyby", "source": "recovered_combined_59", "value_model_units": "0.2049705115740842608", "year": 2226}]}
+START E_R1_K1_G1 {"name": "E_R1_K1_G1", "source": "E", "second_projects_enabled": true, "local_reinvestment_share": "1", "second_project_cost_share": "1", "discovery_units_per_operating_year": "1", "price_multiplier": "1", "retention_years": 0, "checkpoint_mode": "chunked", "control_compare": false, "step6_reference": "E_R1_K1_G1"}
+FAMILY_PRICE_TABLE {"METALS": {"accessible": "77.0", "demand_per_year": "1.5", "earth_supply_fraction": "1", "in_situ": "86.0", "productive_capacity": "4", "quantity_per_operation": "1.5", "recoverable": "75.0", "unit_opex": "0.012", "unit_sale_price": "0.075"}, "ORGANICS": {"accessible": "102", "demand_per_year": "2", "earth_supply_fraction": "1", "in_situ": "112", "productive_capacity": "5", "quantity_per_operation": "2", "recoverable": "100", "unit_opex": "0.010", "unit_sale_price": "0.040"}, "SILICATES": {"accessible": "103", "demand_per_year": "2", "earth_supply_fraction": "1", "in_situ": "115", "productive_capacity": "6", "quantity_per_operation": "2", "recoverable": "100", "unit_opex": "0.008", "unit_sale_price": "0.035"}, "VOLATILES": {"accessible": "102", "demand_per_year": "2", "earth_supply_fraction": "1", "in_situ": "112", "productive_capacity": "5", "quantity_per_operation": "2", "recoverable": "100", "unit_opex": "0.010", "unit_sale_price": "0.050"}}
+Command terminated by signal 9
+	Command being timed: "env PGSERVICEFILE=/home/ubuntu/.config/loom/offworld.pg_service.conf ONLY_RUN=E_R1_K1_G1 CONTINUATION_OUTPUT=stress /home/ubuntu/worktrees/loom/offworld-runtime-b7/.venv/bin/python -B /home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/plumbing_kt_20261227/run_fast.py"
+	User time (seconds): 308.19
+	System time (seconds): 4.80
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:26.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1432456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1124
+	Minor (reclaiming a frame) page faults: 892823
+	Voluntary context switches: 4023
+	Involuntary context switches: 9369
+	Swaps: 0
+	File system inputs: 237568
+	File system outputs: 1441824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

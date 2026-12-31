@@ -1,0 +1,166 @@
+{
+  "classification": "PLACEHOLDER",
+  "switches_default": {
+    "HK": false,
+    "NM": false
+  },
+  "kg": "1.0",
+  "kr": "1.0",
+  "kt": "1.0",
+  "kp": "1.0",
+  "j0": "30",
+  "p": "0.05",
+  "habitat_pressure_bar": "1",
+  "habitat_target_temperature_K": "293",
+  "standard_gravity_m_s2": "9.80665",
+  "factor_decimal_places": 18,
+  "grid": {
+    "D0": {
+      "HK": false,
+      "NM": false,
+      "housing_base": "100"
+    },
+    "D1": {
+      "HK": true,
+      "NM": false,
+      "housing_base": "100"
+    },
+    "D2": {
+      "HK": false,
+      "NM": true,
+      "housing_base": "100"
+    },
+    "D3": {
+      "HK": true,
+      "NM": true,
+      "housing_base": "100"
+    },
+    "D4": {
+      "HK": true,
+      "NM": true,
+      "housing_base": "300"
+    },
+    "D5": {
+      "HK": true,
+      "NM": true,
+      "housing_base": "1000"
+    }
+  },
+  "class_defaults": {
+    "ASTEROID": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "200",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "BINARY_ASTEROID_PRIMARY": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "200",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "CENTAUR": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "COMET": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "DWARF_PLANET": {
+      "g": "0.03",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "INTERSTELLAR_OBJECT": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "NATURAL_SATELLITE": {
+      "g": "0.1",
+      "R": "1",
+      "Text": "150",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "NEAR_EARTH_ASTEROID": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "200",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "PLANET": {
+      "g": "0.38",
+      "R": "1",
+      "Text": "220",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "TRANS_NEPTUNIAN_OBJECT": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "80",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    },
+    "TROJAN_ASTEROID": {
+      "g": "0.01",
+      "R": "1",
+      "Text": "200",
+      "pext": "0",
+      "phab": "1",
+      "habitat": "sealed habitat; exterior thermal placeholder"
+    }
+  },
+  "overrides": {
+    "VENUS": {
+      "habitat": "cloud aerostat",
+      "g": "0.904",
+      "Text": "293",
+      "pext": "1",
+      "source": "Canon I 2879\u20132882 cloud gravity; temperature and pressure PLACEHOLDER cloud layer, not surface"
+    },
+    "CALLISTO": {
+      "R": "0.5",
+      "source": "Canon Atlas 343\u2013345 lower radiation"
+    },
+    "GANYMEDE": {
+      "R": "2",
+      "source": "Canon Atlas 359\u2013361 radiation-managed"
+    },
+    "EUROPA": {
+      "R": "3",
+      "source": "Canon Atlas 375\u2013377 high radiation"
+    },
+    "IO": {
+      "R": "4",
+      "source": "Canon Atlas 391\u2013393 extreme radiation"
+    }
+  },
+  "program_basis": "Annual envelope p times available sponsor budget after existing institutional payroll, before new mines. Pay up to j0 job-years at inherited wage; first funded envelope remainder builds housing. Later years pay wages only; usual settlement housing expansion applies. One program per body; earliest positive public no-family study, deterministic sponsor tie break. Program wages recorded as base-job wages, no imputed mining service jobs.",
+  "factor_basis": "GM/radius from public live database or candidate scientific assertions with numeric GM and mean radius/effective diameter. Explicit habitat override wins. R defaults unless public atlas relative classification. Numeric temperature/pressure only when comparable habitat exterior; no brightness temperature substitution. Class defaults explicitly counted; 18-decimal factor representation and inherited person/currency quanta; no conservation tolerance."
+}

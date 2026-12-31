@@ -1,0 +1,119 @@
+{
+  "classification": "TEST_ONLY_NONCANON_DERIVED_NO_ECONOMIC_FEEDBACK",
+  "control_sha256": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+  "control_verification": "Recorded digest matched three pinned reports; not recomputed (no saved stable projection; no re-simulation)",
+  "database_sha256_before": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "run_identity_sha256": "5f5a8316f8f52b2ab1f6c868739a7ac0aac97e69db3f0ac502648ddca43bf62d",
+  "settings": {
+    "classification": "TEST_ONLY_NONCANON_DERIVED_NO_ECONOMIC_FEEDBACK",
+    "expected_control_sha256": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+    "expected_database_sha256": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+    "flows": {
+      "destination_basis": "Authored replay buyer market; no actual per-sale destination location retained",
+      "reference_quote_year_basis": "Original Step 2 held mission quote year; never use a different quote or reverse it",
+      "return_travel": "NOT_MODELED",
+      "shipment_unit": "One recorded sale; sale does not establish physical voyage",
+      "ships": "NOT_MODELED",
+      "travel_direction": "EARTH_TO_BODY_OUTBOUND_RENDEZVOUS_REFERENCE_ONLY",
+      "unavailable_reference_time_markers": [
+        "",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "inputs": {
+      "baseline_control": "moon_price_precedence_kt_20261023/summary.json",
+      "checks": "places_kt_20261227/checks.json",
+      "combined_prices": "A_VEHICLE_MISSION_PAIRS.csv",
+      "identity": "places_kt_20261227/input_identity.json",
+      "inventory": "places_kt_20261227/inventory.json",
+      "merged_prices": "moon_price_precedence_kt_20261023/precedence_merged_prices.json",
+      "original_control": "RENDEZVOUS_V2_PAIRED_REPLAY_REPORT_TEST_ONLY.json",
+      "portfolio_scenario": "places_kt_20261227/scenario_portfolio.json",
+      "rendezvous_v2_prices": "RENDEZVOUS_V2_PRICES_TEST_ONLY.csv",
+      "replay_report": "places_kt_20261227/replay_artifacts/share_1_price_x1_sales_4_report.json",
+      "source_scenario": "places_kt_20261227/scenario.json"
+    },
+    "institutions": {
+      "end": "Open: no owner departure recorded",
+      "kind_by_owner_type": {
+        "private_company": "COMPANY_PRESENCE",
+        "public_agency": "PUBLIC_AGENCY_PRESENCE"
+      },
+      "local_institutions": "NOT_MODELED"
+    },
+    "missing_data": {
+      "omitted_project_capacity_basis": "Step 2 authored productive_capacity for the asset's pursued family (not independently retained commission event)",
+      "omitted_project_sale_rule": "Only infer count/year by exact residual when exactly one project chain is omitted. No amount or transaction ID invented.",
+      "orbital_status": "NOT_MODELED",
+      "rule": "When unknown sale amount could affect first threshold crossing, retain explicit unknown status, not NONE_HERE"
+    },
+    "orbital": {
+      "annual_shipment_threshold": "1.5",
+      "end": "Open: no node retirement rule",
+      "kind_by_family": {
+        "METALS": "METAL_EXPORT_NODE",
+        "ORGANICS": "ORGANIC_MATERIAL_EXPORT_NODE",
+        "SILICATES": "SILICATE_EXPORT_NODE",
+        "VOLATILES": "VOLATILE_EXPORT_NODE"
+      },
+      "sensitivity_thresholds": {
+        "high": "2",
+        "low": "1"
+      }
+    },
+    "populations": {
+      "operating_interval": "Commissioning through last sale inclusive; elapsed years and calendar years both reported",
+      "resident_consecutive_years": 3,
+      "resident_headcount": "NOT_MODELED",
+      "resident_jobs_threshold": "18",
+      "staff_per_capacity": "4",
+      "staff_test_multipliers": {
+        "double": "2",
+        "half": "0.5"
+      }
+    },
+    "source_commit": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+    "surface": {
+      "asset_end": "Open: no asset retirement recorded",
+      "capital_basis": "Recorded mission plus development capital commitment; includes construction and operating float",
+      "kind_by_family": {
+        "METALS": "METAL_EXTRACTION_SITE",
+        "ORGANICS": "ORGANIC_MATERIAL_EXTRACTION_SITE",
+        "SILICATES": "SILICATE_EXTRACTION_SITE",
+        "VOLATILES": "VOLATILE_EXTRACTION_SITE"
+      },
+      "size_classes": [
+        {
+          "capital_upper_exclusive": "1",
+          "kind": "SMALL"
+        },
+        {
+          "capital_upper_exclusive": "5",
+          "kind": "MEDIUM"
+        },
+        {
+          "capital_upper_exclusive": null,
+          "kind": "LARGE"
+        }
+      ]
+    }
+  },
+  "settings_sha256": "67bf9c97002e81901b191867ef18740d494427bca8548fb3ff6c733f3f720108",
+  "source_commit": "d4faefe3e6d37f88feeff0bd46a503aa63da3de0",
+  "source_run_identity": "847d702714d7bbdfe9079fce8730f92afad8a1b4464dbfbb49ec36125234b6bb",
+  "source_sha256": {
+    "baseline_control": "b3c2b5d62d3815eb74e969a0a9ac558215be34760e70419d19ca52c5277df476",
+    "checks": "0b8e85028bc89879a61dec1d072fea4be736e65072e4ffbc448bd4910232e32d",
+    "combined_prices": "72ebceab82626e2c6e2f595a83f67f8ee838e965ab8a0d4231ca20af045d38fd",
+    "identity": "b52c2b730781698cab12df116a0f5c719c8aef6f5761aef7d2d0989aac172429",
+    "inventory": "b9833506abe78e8fa2a3d79fdcc018f5897b3ad2ec2d0c1c3168b741cbecb7b2",
+    "merged_prices": "49fbd0f1015268d24e931b9e1d7083cb8a0cd3f6c02a4942a130d0885695922f",
+    "original_control": "ab986efbe35b049422b8936631b68b9adfd0710ff8bc912957464926a6cccf03",
+    "portfolio_scenario": "a86cb3c73cc54b5ead31fe256cdb96e34c3a036e02330cac20f706f9af113bbf",
+    "rendezvous_v2_prices": "fcbbd92236f436c5ec33717680496215b579caabb4642e5dc4d22bd3eac440cd",
+    "replay_report": "0c11ae7330d6367be2af841305677857b1558ecb4cac16c5d9ce403f39aadca0",
+    "source_scenario": "4c239140baf13c30791716aca27d05ae6898961a0fd62ef9616653c088ac9c8d"
+  },
+  "world_id": "BUILD7-PERMANENT-RUNTIME-20261009-A",
+  "world_scenario_id": "a1b3eb6e-567a-5345-8420-05406459b013"
+}

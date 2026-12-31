@@ -1,0 +1,118 @@
+e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde  data/LOOM_2226.sqlite3
+START_O0_AND_CERES
+{"compared_raw_files": 17, "different_raw_files": [], "report_differences": [], "annual_differences": [], "local_annual_differences": [], "ordered_ledger_and_events_equal": true}
+START S0_A0
+DONE S0_A0
+START S0_C
+DONE S0_C
+START O1
+DONE O1
+{
+  "S0_A0": {
+    "body_years": 18090,
+    "residual": "0",
+    "funded_projects": 0,
+    "funding_transfers": 0,
+    "missing_owner_decisions": 0,
+    "receipt_scope_mismatches": 0,
+    "annual_rows": 201,
+    "stranded_balance": "1034/125",
+    "total_owner_spend": "0"
+  },
+  "S0_C": {
+    "body_years": 18090,
+    "residual": "0",
+    "funded_projects": 0,
+    "funding_transfers": 0,
+    "missing_owner_decisions": 0,
+    "receipt_scope_mismatches": 0,
+    "annual_rows": 201,
+    "stranded_balance": "21919/100",
+    "total_owner_spend": "0"
+  },
+  "O0": {
+    "body_years": 18090,
+    "residual": "0",
+    "funded_projects": 0,
+    "funding_transfers": 0,
+    "missing_owner_decisions": 0,
+    "receipt_scope_mismatches": 0,
+    "annual_rows": 201,
+    "stranded_balance": "2983193/10000",
+    "total_owner_spend": "0"
+  },
+  "O1": {
+    "body_years": 18090,
+    "residual": "0",
+    "funded_projects": 410,
+    "funding_transfers": 1710,
+    "missing_owner_decisions": 0,
+    "receipt_scope_mismatches": 0,
+    "annual_rows": 201,
+    "stranded_balance": "392745157444163871/10000000000000000",
+    "total_owner_spend": "3555169842555836129/10000000000000000"
+  }
+}
+{
+  "O0": {
+    "nonzero_count": 17,
+    "exact_nonzero_values": {
+      "-1.0E-28": 1,
+      "-4E-29": 1,
+      "4.0E-28": 1,
+      "-3.0E-28": 1,
+      "-5.0E-28": 1,
+      "1.0E-28": 1,
+      "5.00E-27": 3,
+      "3.00E-27": 4,
+      "1.00E-27": 1,
+      "-2.00E-27": 1,
+      "-3.00E-27": 1,
+      "4.00E-27": 1
+    },
+    "max_absolute": "5.00E-27"
+  },
+  "O1": {
+    "nonzero_count": 15,
+    "exact_nonzero_values": {
+      "-1.0E-28": 2,
+      "-4E-29": 1,
+      "4.0E-28": 1,
+      "-8.0E-28": 1,
+      "-3.40E-27": 1,
+      "2.00E-27": 2,
+      "-4.00E-27": 2,
+      "1.00E-27": 2,
+      "3.00E-27": 1,
+      "-1.00E-27": 1,
+      "4.00E-27": 1
+    },
+    "max_absolute": "4.00E-27"
+  },
+  "S0_A0": {
+    "nonzero_count": 3,
+    "exact_nonzero_values": {
+      "-2.0E-28": 1,
+      "2.0E-28": 1,
+      "-4.0E-28": 1
+    },
+    "max_absolute": "4.0E-28"
+  },
+  "S0_C": {
+    "nonzero_count": 9,
+    "exact_nonzero_values": {
+      "-2.0E-28": 1,
+      "2.0E-28": 1,
+      "3.0E-28": 1,
+      "4.0E-28": 1,
+      "2.00E-27": 1,
+      "-4.00E-27": 1,
+      "4.00E-27": 1,
+      "5.0E-28": 1,
+      "3.00E-27": 1
+    },
+    "max_absolute": "4.00E-27"
+  }
+}
+e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde  data/LOOM_2226.sqlite3
+PART_A_REPLAYS_COMPLETE

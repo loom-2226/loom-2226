@@ -1,0 +1,73 @@
+{
+  "classification": "PLACEHOLDER",
+  "baseline": "A6",
+  "baseline_commit": "16a52a1bf930e491042fd8a3896b7e60923fc034",
+  "switches_default": {
+    "Q": false,
+    "P": false,
+    "T": false,
+    "E": false,
+    "D2": false
+  },
+  "mobilization": "0.01",
+  "propulsion_growth": "0.01",
+  "housing_growth": "0.15",
+  "occupancy_threshold": "0.70",
+  "migration_response": "0.25",
+  "institutional_scale_multiplier": "2.0",
+  "grid": {
+    "B0": {
+      "Q": false,
+      "P": false,
+      "T": false,
+      "E": false,
+      "D2": false
+    },
+    "B1": {
+      "Q": true,
+      "P": false,
+      "T": false,
+      "E": false,
+      "D2": false
+    },
+    "B2": {
+      "Q": false,
+      "P": true,
+      "T": false,
+      "E": false,
+      "D2": false
+    },
+    "B3": {
+      "Q": false,
+      "P": false,
+      "T": true,
+      "E": false,
+      "D2": false
+    },
+    "B4": {
+      "Q": false,
+      "P": false,
+      "T": false,
+      "E": true,
+      "D2": false
+    },
+    "B5": {
+      "Q": false,
+      "P": false,
+      "T": false,
+      "E": false,
+      "D2": true
+    },
+    "B6": {
+      "Q": true,
+      "P": true,
+      "T": true,
+      "E": true,
+      "D2": true
+    }
+  },
+  "report_bodies": [
+    "MARS",
+    "CERES"
+  ]
+}

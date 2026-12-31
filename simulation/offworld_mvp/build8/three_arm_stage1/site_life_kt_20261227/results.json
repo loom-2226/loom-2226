@@ -1,0 +1,1341 @@
+{
+  "authored_settings_sha256": "57934ac5af3cc9ee552ad6865abb3bc6224b34b9d26be7539789409d03542baa",
+  "ceres_equivalence": {
+    "event_collection_counts": {
+      "kernel._boundary_event_deltas": 0,
+      "kernel.event_log": 1432,
+      "kernel.events": 290,
+      "state.fcf_events": 2
+    },
+    "event_count": 290,
+    "first_mismatch": null,
+    "ordered_zero_tolerance": true,
+    "result": "PASS",
+    "runtimes": [
+      15.084001475013793,
+      15.622623968869448
+    ],
+    "transaction_counts": [
+      8798,
+      8798
+    ]
+  },
+  "db_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "db_before": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+  "original_control_sha256": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+  "runs": [
+    {
+      "baseline_comparison": {
+        "commissioning_differences": [],
+        "economic_report_differences": [],
+        "exhaustion_differences": [],
+        "omitted_baseline_chain_verified_from_exact_annual_residual": [
+          "CERES"
+        ],
+        "omitted_baseline_detailed_events_not_retained": [
+          "CERES"
+        ],
+        "retained_project_differences": []
+      },
+      "baseline_money_committed_difference": "0E-16",
+      "baseline_refill_difference": "0.000000",
+      "body_starts": 56,
+      "closed": [],
+      "committed": "118.6903583173757684",
+      "crew": {
+        "crew_at_end": "0",
+        "crew_person_years": "5100",
+        "job_slots_across_sites": "1020",
+        "peak_simultaneous_crew": "656",
+        "peak_years": [
+          2042
+        ],
+        "resident_site_years": 90,
+        "resident_sites": 30,
+        "staff_per_capacity": "4"
+      },
+      "database_sha256_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+      "direct_company_returns": "3.979500",
+      "earlier_starts_previously_deferred": [],
+      "exact_callback_max_residual": "-4.0E-28",
+      "exhausted": [
+        "JUNO",
+        "MARS",
+        "CERES",
+        "MOON",
+        "DAVIDA",
+        "EROS",
+        "IAPETUS",
+        "PHOEBE",
+        "ENCELADUS",
+        "EUROPA",
+        "CALLISTO",
+        "DINKINESH",
+        "MATHILDE",
+        "COMET_67P",
+        "HARTLEY2",
+        "HYGIEA",
+        "BRAILLE",
+        "TETHYS",
+        "THEMIS",
+        "LEUCUS",
+        "PATROCLUS",
+        "RHEA",
+        "AMUN",
+        "MIMAS",
+        "IO",
+        "BORRELLY",
+        "OBERON",
+        "POLYMELE",
+        "ARIEL"
+      ],
+      "formerly_unaffordable_now_started": [],
+      "hidden_clean_views": 2,
+      "hidden_injections_rejected": 3,
+      "identity": "ce0c50191595ce190723af430016ece427a8584fb8ea686ab202cf82910f08e0",
+      "last_start_year": 2138,
+      "max_equivalent_extractions_used": "4",
+      "missing_reference_time_bodies": [
+        "MOON"
+      ],
+      "name": "A0",
+      "nonzero_residual_years": [
+        {
+          "residual": "-2.0E-28",
+          "year": 2043
+        },
+        {
+          "residual": "2.0E-28",
+          "year": 2044
+        },
+        {
+          "residual": "-4.0E-28",
+          "year": 2067
+        }
+      ],
+      "open_sites": 56,
+      "operating_in_2226": 0,
+      "profitable_cash_blocked": [],
+      "record_counts": {
+        "FLOWS": 224,
+        "INSTITUTIONS": 56,
+        "ORBITAL_INFRASTRUCTURE": 30,
+        "POPULATIONS": 86,
+        "SURFACE_INFRASTRUCTURE": 56
+      },
+      "refilled": "4.189500",
+      "residual_not_recorded_years": [
+        2026
+      ],
+      "returned": "9.336000",
+      "runtime_seconds": 18.760219619609416,
+      "sales": 224,
+      "settings": {
+        "name": "A0",
+        "reserve_extractions": null,
+        "site_lifetime_years": 5
+      },
+      "starts": 56,
+      "status_counts": {
+        "FLOWS": {
+          "NONE_HERE": 17866,
+          "NOT_MODELED": 0,
+          "PRESENT": 224
+        },
+        "INSTITUTIONS": {
+          "NONE_HERE": 7889,
+          "NOT_MODELED": 0,
+          "PRESENT": 10201
+        },
+        "LOCAL_INSTITUTIONS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "ORBITAL_INFRASTRUCTURE": {
+          "NONE_HERE": 12747,
+          "NOT_MODELED": 0,
+          "PRESENT": 5343
+        },
+        "POPULATIONS": {
+          "NONE_HERE": 17810,
+          "NOT_MODELED": 0,
+          "PRESENT": 280
+        },
+        "RESIDENT_HEADCOUNT": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "RESIDENT_PRESENCE": {
+          "NONE_HERE": 18000,
+          "NOT_MODELED": 0,
+          "PRESENT": 90
+        },
+        "SHIPS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "SURFACE_INFRASTRUCTURE": {
+          "NONE_HERE": 7889,
+          "NOT_MODELED": 0,
+          "PRESENT": 10201
+        }
+      },
+      "untraced_records": []
+    },
+    {
+      "body_starts": 56,
+      "closed": [],
+      "committed": "118.6903583173757684",
+      "crew": {
+        "crew_at_end": "0",
+        "crew_person_years": "5100",
+        "job_slots_across_sites": "1020",
+        "peak_simultaneous_crew": "656",
+        "peak_years": [
+          2042
+        ],
+        "resident_site_years": 90,
+        "resident_sites": 30,
+        "staff_per_capacity": "4"
+      },
+      "database_sha256_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+      "direct_company_returns": "3.979500",
+      "earlier_starts_previously_deferred": [],
+      "exact_callback_max_residual": "-4.0E-28",
+      "exhausted": [
+        "ITOKAWA",
+        "JUNO",
+        "MARS",
+        "GASPRA",
+        "CERES",
+        "MOON",
+        "STEINS",
+        "DAVIDA",
+        "DEIMOS",
+        "TITAN",
+        "EROS",
+        "EURYBATES",
+        "IAPETUS",
+        "PHOBOS",
+        "PHOEBE",
+        "WILD2",
+        "ENCELADUS",
+        "DIONE",
+        "DIDYMOS",
+        "LUTETIA",
+        "EUROPA",
+        "TEMPEL1",
+        "CALLISTO",
+        "DONALDJOHANSON",
+        "DINKINESH",
+        "MATHILDE",
+        "COMET_67P",
+        "RYUGU",
+        "PALLAS",
+        "MERCURY",
+        "TOUTATIS",
+        "INTERAMNIA",
+        "HARTLEY2",
+        "HYGIEA",
+        "ASTEROID_6178",
+        "BENNU",
+        "GANYMEDE",
+        "VESTA",
+        "BRAILLE",
+        "TETHYS",
+        "THEMIS",
+        "LEUCUS",
+        "ORUS",
+        "APOPHIS",
+        "PATROCLUS",
+        "PSYCHE",
+        "RHEA",
+        "AMUN",
+        "KLEOPATRA",
+        "MIMAS",
+        "IDA",
+        "IO",
+        "BORRELLY",
+        "OBERON",
+        "POLYMELE",
+        "ARIEL"
+      ],
+      "formerly_unaffordable_now_started": [],
+      "hidden_clean_views": 2,
+      "hidden_injections_rejected": 3,
+      "identity": "b936fa2745cf9a69196a9731fdd51d426430df81962ffab6c70d58ba92e62937",
+      "last_start_year": 2138,
+      "max_equivalent_extractions_used": "4",
+      "missing_reference_time_bodies": [
+        "MOON"
+      ],
+      "name": "A",
+      "nonzero_residual_years": [
+        {
+          "residual": "-2.0E-28",
+          "year": 2043
+        },
+        {
+          "residual": "2.0E-28",
+          "year": 2044
+        },
+        {
+          "residual": "-4.0E-28",
+          "year": 2067
+        }
+      ],
+      "open_sites": 56,
+      "operating_in_2226": 0,
+      "profitable_cash_blocked": [],
+      "record_counts": {
+        "FLOWS": 224,
+        "INSTITUTIONS": 56,
+        "ORBITAL_INFRASTRUCTURE": 30,
+        "POPULATIONS": 86,
+        "SURFACE_INFRASTRUCTURE": 56
+      },
+      "refilled": "4.189500",
+      "reserve_differences": [
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "ITOKAWA",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "GASPRA",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "STEINS",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "DEIMOS",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "TITAN",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "EURYBATES",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "PHOBOS",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "WILD2",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "DIONE",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "DIDYMOS",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "LUTETIA",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "TEMPEL1",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "DONALDJOHANSON",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "RYUGU",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "PALLAS",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "MERCURY",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "TOUTATIS",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "INTERAMNIA",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "ASTEROID_6178",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "BENNU",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "GANYMEDE",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "VESTA",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "ORUS",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "8",
+          "before": "9",
+          "body": "APOPHIS",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "SILICATES"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "PSYCHE",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "KLEOPATRA",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        },
+        {
+          "after": "6.0",
+          "before": "7",
+          "body": "IDA",
+          "exhausted_after": true,
+          "exhausted_before": false,
+          "family": "METALS"
+        }
+      ],
+      "residual_not_recorded_years": [
+        2026
+      ],
+      "returned": "9.336000",
+      "runtime_seconds": 17.391780408099294,
+      "sales": 224,
+      "settings": {
+        "name": "A",
+        "reserve_extractions": 4,
+        "site_lifetime_years": 5
+      },
+      "starts": 56,
+      "status_counts": {
+        "FLOWS": {
+          "NONE_HERE": 17866,
+          "NOT_MODELED": 0,
+          "PRESENT": 224
+        },
+        "INSTITUTIONS": {
+          "NONE_HERE": 7889,
+          "NOT_MODELED": 0,
+          "PRESENT": 10201
+        },
+        "LOCAL_INSTITUTIONS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "ORBITAL_INFRASTRUCTURE": {
+          "NONE_HERE": 12747,
+          "NOT_MODELED": 0,
+          "PRESENT": 5343
+        },
+        "POPULATIONS": {
+          "NONE_HERE": 17810,
+          "NOT_MODELED": 0,
+          "PRESENT": 280
+        },
+        "RESIDENT_HEADCOUNT": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "RESIDENT_PRESENCE": {
+          "NONE_HERE": 18000,
+          "NOT_MODELED": 0,
+          "PRESENT": 90
+        },
+        "SHIPS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "SURFACE_INFRASTRUCTURE": {
+          "NONE_HERE": 7889,
+          "NOT_MODELED": 0,
+          "PRESENT": 10201
+        }
+      },
+      "untraced_records": []
+    },
+    {
+      "body_starts": 56,
+      "closed": [],
+      "committed": "118.6903583173757684",
+      "crew": {
+        "crew_at_end": "0",
+        "crew_person_years": "24108",
+        "job_slots_across_sites": "1020",
+        "peak_simultaneous_crew": "900",
+        "peak_years": [
+          2057,
+          2058
+        ],
+        "resident_site_years": 623,
+        "resident_sites": 30,
+        "staff_per_capacity": "4"
+      },
+      "database_sha256_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+      "direct_company_returns": "26.143500",
+      "earlier_starts_previously_deferred": [
+        "AMUN",
+        "ARIEL",
+        "BORRELLY",
+        "IDA",
+        "KLEOPATRA",
+        "MIMAS",
+        "OBERON",
+        "PATROCLUS",
+        "POLYMELE",
+        "PSYCHE",
+        "RHEA"
+      ],
+      "exact_callback_max_residual": "2.00E-27",
+      "exhausted": [],
+      "formerly_unaffordable_now_started": [],
+      "hidden_clean_views": 2,
+      "hidden_injections_rejected": 3,
+      "identity": "2af0df3763b67efbf1cb7635939838886b5fc71efea4f6fe64538bd8dfa3d997",
+      "last_start_year": 2134,
+      "max_equivalent_extractions_used": "24",
+      "missing_reference_time_bodies": [
+        "MOON"
+      ],
+      "name": "B",
+      "nonzero_residual_years": [
+        {
+          "residual": "-2.0E-28",
+          "year": 2043
+        },
+        {
+          "residual": "2.0E-28",
+          "year": 2044
+        },
+        {
+          "residual": "3.0E-28",
+          "year": 2053
+        },
+        {
+          "residual": "4.0E-28",
+          "year": 2054
+        },
+        {
+          "residual": "2.00E-27",
+          "year": 2057
+        }
+      ],
+      "open_sites": 56,
+      "operating_in_2226": 0,
+      "profitable_cash_blocked": [
+        "APOPHIS",
+        "DAVIDA",
+        "DINKINESH",
+        "THEMIS"
+      ],
+      "record_counts": {
+        "FLOWS": 1277,
+        "INSTITUTIONS": 56,
+        "ORBITAL_INFRASTRUCTURE": 30,
+        "POPULATIONS": 86,
+        "SURFACE_INFRASTRUCTURE": 56
+      },
+      "refilled": "26.613500",
+      "residual_not_recorded_years": [
+        2026
+      ],
+      "returned": "53.924000",
+      "runtime_seconds": 20.49116814509034,
+      "sales": 1277,
+      "settings": {
+        "name": "B",
+        "reserve_extractions": 125,
+        "site_lifetime_years": 25
+      },
+      "starts": 56,
+      "status_counts": {
+        "FLOWS": {
+          "NONE_HERE": 16813,
+          "NOT_MODELED": 0,
+          "PRESENT": 1277
+        },
+        "INSTITUTIONS": {
+          "NONE_HERE": 7862,
+          "NOT_MODELED": 0,
+          "PRESENT": 10228
+        },
+        "LOCAL_INSTITUTIONS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "ORBITAL_INFRASTRUCTURE": {
+          "NONE_HERE": 12725,
+          "NOT_MODELED": 0,
+          "PRESENT": 5365
+        },
+        "POPULATIONS": {
+          "NONE_HERE": 16757,
+          "NOT_MODELED": 0,
+          "PRESENT": 1333
+        },
+        "RESIDENT_HEADCOUNT": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "RESIDENT_PRESENCE": {
+          "NONE_HERE": 17467,
+          "NOT_MODELED": 0,
+          "PRESENT": 623
+        },
+        "SHIPS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "SURFACE_INFRASTRUCTURE": {
+          "NONE_HERE": 7862,
+          "NOT_MODELED": 0,
+          "PRESENT": 10228
+        }
+      },
+      "untraced_records": []
+    },
+    {
+      "body_starts": 57,
+      "closed": [],
+      "committed": "157.1689968982602884",
+      "crew": {
+        "crew_at_end": "20",
+        "crew_person_years": "94628",
+        "job_slots_across_sites": "1040",
+        "peak_simultaneous_crew": "936",
+        "peak_years": [
+          2122,
+          2123,
+          2124,
+          2125,
+          2126,
+          2127,
+          2128,
+          2129,
+          2130,
+          2131,
+          2132,
+          2133,
+          2134,
+          2135,
+          2136,
+          2137
+        ],
+        "resident_site_years": 2587,
+        "resident_sites": 31,
+        "staff_per_capacity": "4"
+      },
+      "database_sha256_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+      "direct_company_returns": "109.598500",
+      "earlier_starts_previously_deferred": [
+        "AMUN",
+        "ARIEL",
+        "BORRELLY",
+        "IDA",
+        "KLEOPATRA",
+        "MIMAS",
+        "OBERON",
+        "PATROCLUS",
+        "POLYMELE",
+        "PSYCHE",
+        "RHEA",
+        "TITANIA"
+      ],
+      "exact_callback_max_residual": "-4.00E-27",
+      "exhausted": [],
+      "formerly_unaffordable_now_started": [
+        "TITANIA"
+      ],
+      "hidden_clean_views": 2,
+      "hidden_injections_rejected": 3,
+      "identity": "184fc8ab1d81cf6df7da0943ba888a3d33592bf48c248ac96b37dd1e27d508ab",
+      "last_start_year": 2210,
+      "max_equivalent_extractions_used": "99",
+      "missing_reference_time_bodies": [
+        "MOON"
+      ],
+      "name": "C",
+      "nonzero_residual_years": [
+        {
+          "residual": "-2.0E-28",
+          "year": 2043
+        },
+        {
+          "residual": "2.0E-28",
+          "year": 2044
+        },
+        {
+          "residual": "3.0E-28",
+          "year": 2053
+        },
+        {
+          "residual": "4.0E-28",
+          "year": 2054
+        },
+        {
+          "residual": "2.00E-27",
+          "year": 2057
+        },
+        {
+          "residual": "-4.00E-27",
+          "year": 2064
+        },
+        {
+          "residual": "4.00E-27",
+          "year": 2065
+        },
+        {
+          "residual": "5.0E-28",
+          "year": 2123
+        },
+        {
+          "residual": "3.00E-27",
+          "year": 2124
+        }
+      ],
+      "open_sites": 57,
+      "operating_in_2226": 1,
+      "profitable_cash_blocked": [
+        "APOPHIS",
+        "DAVIDA",
+        "DINKINESH",
+        "THEMIS"
+      ],
+      "record_counts": {
+        "FLOWS": 5192,
+        "INSTITUTIONS": 57,
+        "ORBITAL_INFRASTRUCTURE": 31,
+        "POPULATIONS": 88,
+        "SURFACE_INFRASTRUCTURE": 57
+      },
+      "refilled": "109.488500",
+      "residual_not_recorded_years": [
+        2026
+      ],
+      "returned": "220.274000",
+      "runtime_seconds": 73.08012885972857,
+      "sales": 5192,
+      "settings": {
+        "name": "C",
+        "reserve_extractions": 125,
+        "site_lifetime_years": 100
+      },
+      "starts": 57,
+      "status_counts": {
+        "FLOWS": {
+          "NONE_HERE": 12898,
+          "NOT_MODELED": 0,
+          "PRESENT": 5192
+        },
+        "INSTITUTIONS": {
+          "NONE_HERE": 7833,
+          "NOT_MODELED": 0,
+          "PRESENT": 10257
+        },
+        "LOCAL_INSTITUTIONS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "ORBITAL_INFRASTRUCTURE": {
+          "NONE_HERE": 12697,
+          "NOT_MODELED": 0,
+          "PRESENT": 5393
+        },
+        "POPULATIONS": {
+          "NONE_HERE": 12841,
+          "NOT_MODELED": 0,
+          "PRESENT": 5249
+        },
+        "RESIDENT_HEADCOUNT": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "RESIDENT_PRESENCE": {
+          "NONE_HERE": 15503,
+          "NOT_MODELED": 0,
+          "PRESENT": 2587
+        },
+        "SHIPS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "SURFACE_INFRASTRUCTURE": {
+          "NONE_HERE": 7833,
+          "NOT_MODELED": 0,
+          "PRESENT": 10257
+        }
+      },
+      "untraced_records": []
+    },
+    {
+      "body_starts": 56,
+      "closed": [],
+      "committed": "118.6903583173757684",
+      "crew": {
+        "crew_at_end": "0",
+        "crew_person_years": "25044",
+        "job_slots_across_sites": "1020",
+        "peak_simultaneous_crew": "916",
+        "peak_years": [
+          2063
+        ],
+        "resident_site_years": 649,
+        "resident_sites": 30,
+        "staff_per_capacity": "4"
+      },
+      "database_sha256_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+      "direct_company_returns": "27.248500",
+      "earlier_starts_previously_deferred": [
+        "AMUN",
+        "ARIEL",
+        "BORRELLY",
+        "IDA",
+        "KLEOPATRA",
+        "MIMAS",
+        "OBERON",
+        "PATROCLUS",
+        "POLYMELE",
+        "PSYCHE",
+        "RHEA"
+      ],
+      "exact_callback_max_residual": "-4.00E-27",
+      "exhausted": [
+        "ITOKAWA",
+        "JUNO",
+        "MARS",
+        "GASPRA",
+        "CERES",
+        "MOON",
+        "STEINS",
+        "DEIMOS",
+        "TITAN",
+        "EROS",
+        "EURYBATES",
+        "IAPETUS",
+        "PHOBOS",
+        "PHOEBE",
+        "WILD2",
+        "ENCELADUS",
+        "DIONE",
+        "DIDYMOS",
+        "LUTETIA",
+        "EUROPA",
+        "TEMPEL1",
+        "CALLISTO",
+        "DONALDJOHANSON",
+        "MATHILDE",
+        "COMET_67P",
+        "RYUGU",
+        "PALLAS",
+        "MERCURY",
+        "TOUTATIS",
+        "INTERAMNIA",
+        "HARTLEY2",
+        "HYGIEA",
+        "ASTEROID_6178",
+        "BENNU",
+        "GANYMEDE",
+        "VESTA",
+        "BRAILLE",
+        "TETHYS",
+        "LEUCUS",
+        "ORUS",
+        "PATROCLUS",
+        "PSYCHE",
+        "RHEA",
+        "AMUN",
+        "MIMAS",
+        "KLEOPATRA",
+        "IDA",
+        "IO",
+        "BORRELLY",
+        "POLYMELE",
+        "OBERON",
+        "ARIEL"
+      ],
+      "formerly_unaffordable_now_started": [],
+      "hidden_clean_views": 2,
+      "hidden_injections_rejected": 3,
+      "identity": "a7726720b7180ab77746635ca26f59fad9aa101647a283590cec49076c973dfe",
+      "last_start_year": 2134,
+      "max_equivalent_extractions_used": "25",
+      "missing_reference_time_bodies": [
+        "MOON"
+      ],
+      "name": "D",
+      "nonzero_residual_years": [
+        {
+          "residual": "-2.0E-28",
+          "year": 2043
+        },
+        {
+          "residual": "2.0E-28",
+          "year": 2044
+        },
+        {
+          "residual": "3.0E-28",
+          "year": 2053
+        },
+        {
+          "residual": "4.0E-28",
+          "year": 2054
+        },
+        {
+          "residual": "2.00E-27",
+          "year": 2057
+        },
+        {
+          "residual": "-4.00E-27",
+          "year": 2064
+        },
+        {
+          "residual": "4.00E-27",
+          "year": 2065
+        }
+      ],
+      "open_sites": 56,
+      "operating_in_2226": 0,
+      "profitable_cash_blocked": [
+        "APOPHIS",
+        "DAVIDA",
+        "DINKINESH",
+        "THEMIS"
+      ],
+      "record_counts": {
+        "FLOWS": 1329,
+        "INSTITUTIONS": 56,
+        "ORBITAL_INFRASTRUCTURE": 30,
+        "POPULATIONS": 86,
+        "SURFACE_INFRASTRUCTURE": 56
+      },
+      "refilled": "27.718500",
+      "residual_not_recorded_years": [
+        2026
+      ],
+      "returned": "56.134000",
+      "runtime_seconds": 20.792762220837176,
+      "sales": 1329,
+      "settings": {
+        "name": "D",
+        "reserve_extractions": 25,
+        "site_lifetime_years": 100
+      },
+      "starts": 56,
+      "status_counts": {
+        "FLOWS": {
+          "NONE_HERE": 16761,
+          "NOT_MODELED": 0,
+          "PRESENT": 1329
+        },
+        "INSTITUTIONS": {
+          "NONE_HERE": 7862,
+          "NOT_MODELED": 0,
+          "PRESENT": 10228
+        },
+        "LOCAL_INSTITUTIONS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "ORBITAL_INFRASTRUCTURE": {
+          "NONE_HERE": 12725,
+          "NOT_MODELED": 0,
+          "PRESENT": 5365
+        },
+        "POPULATIONS": {
+          "NONE_HERE": 16705,
+          "NOT_MODELED": 0,
+          "PRESENT": 1385
+        },
+        "RESIDENT_HEADCOUNT": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "RESIDENT_PRESENCE": {
+          "NONE_HERE": 17441,
+          "NOT_MODELED": 0,
+          "PRESENT": 649
+        },
+        "SHIPS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "SURFACE_INFRASTRUCTURE": {
+          "NONE_HERE": 7862,
+          "NOT_MODELED": 0,
+          "PRESENT": 10228
+        }
+      },
+      "untraced_records": []
+    },
+    {
+      "body_starts": 57,
+      "closed": [],
+      "committed": "157.1689968982602884",
+      "crew": {
+        "crew_at_end": "20",
+        "crew_person_years": "48504",
+        "job_slots_across_sites": "1040",
+        "peak_simultaneous_crew": "916",
+        "peak_years": [
+          2063,
+          2064,
+          2065,
+          2066,
+          2067,
+          2068,
+          2069,
+          2070,
+          2071,
+          2072,
+          2073,
+          2074,
+          2075,
+          2076,
+          2077,
+          2078,
+          2079,
+          2080,
+          2081,
+          2082,
+          2083,
+          2084,
+          2085,
+          2086,
+          2087,
+          2088
+        ],
+        "resident_site_years": 1300,
+        "resident_sites": 31,
+        "staff_per_capacity": "4"
+      },
+      "database_sha256_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+      "direct_company_returns": "54.933500",
+      "earlier_starts_previously_deferred": [
+        "AMUN",
+        "ARIEL",
+        "BORRELLY",
+        "IDA",
+        "KLEOPATRA",
+        "MIMAS",
+        "OBERON",
+        "PATROCLUS",
+        "POLYMELE",
+        "PSYCHE",
+        "RHEA",
+        "TITANIA"
+      ],
+      "exact_callback_max_residual": "-4.00E-27",
+      "exhausted": [
+        "ITOKAWA",
+        "JUNO",
+        "MARS",
+        "GASPRA",
+        "CERES",
+        "MOON",
+        "STEINS",
+        "DEIMOS",
+        "TITAN",
+        "EROS",
+        "EURYBATES",
+        "IAPETUS",
+        "PHOBOS",
+        "PHOEBE",
+        "WILD2",
+        "ENCELADUS",
+        "DIONE",
+        "DIDYMOS",
+        "LUTETIA",
+        "EUROPA",
+        "TEMPEL1",
+        "CALLISTO",
+        "DONALDJOHANSON",
+        "MATHILDE",
+        "COMET_67P",
+        "RYUGU",
+        "PALLAS",
+        "MERCURY",
+        "TOUTATIS",
+        "INTERAMNIA",
+        "HARTLEY2",
+        "HYGIEA",
+        "ASTEROID_6178",
+        "BENNU",
+        "GANYMEDE",
+        "VESTA",
+        "BRAILLE",
+        "TETHYS",
+        "LEUCUS",
+        "ORUS",
+        "PATROCLUS",
+        "PSYCHE",
+        "RHEA",
+        "AMUN",
+        "MIMAS",
+        "KLEOPATRA",
+        "IDA",
+        "IO",
+        "BORRELLY",
+        "POLYMELE",
+        "OBERON",
+        "ARIEL"
+      ],
+      "formerly_unaffordable_now_started": [
+        "TITANIA"
+      ],
+      "hidden_clean_views": 2,
+      "hidden_injections_rejected": 3,
+      "identity": "85d435d30ef677855015706937c5a6a8d69d53e2cf48ce66749f2cbc99ba669f",
+      "last_start_year": 2223,
+      "max_equivalent_extractions_used": "50",
+      "missing_reference_time_bodies": [
+        "MOON"
+      ],
+      "name": "E",
+      "nonzero_residual_years": [
+        {
+          "residual": "-2.0E-28",
+          "year": 2043
+        },
+        {
+          "residual": "2.0E-28",
+          "year": 2044
+        },
+        {
+          "residual": "3.0E-28",
+          "year": 2053
+        },
+        {
+          "residual": "4.0E-28",
+          "year": 2054
+        },
+        {
+          "residual": "2.00E-27",
+          "year": 2057
+        },
+        {
+          "residual": "-4.00E-27",
+          "year": 2064
+        },
+        {
+          "residual": "4.00E-27",
+          "year": 2065
+        }
+      ],
+      "open_sites": 57,
+      "operating_in_2226": 1,
+      "profitable_cash_blocked": [
+        "APOPHIS",
+        "DAVIDA",
+        "DINKINESH",
+        "THEMIS"
+      ],
+      "record_counts": {
+        "FLOWS": 2631,
+        "INSTITUTIONS": 57,
+        "ORBITAL_INFRASTRUCTURE": 31,
+        "POPULATIONS": 88,
+        "SURFACE_INFRASTRUCTURE": 57
+      },
+      "refilled": "55.343500",
+      "residual_not_recorded_years": [
+        2026
+      ],
+      "returned": "111.464000",
+      "runtime_seconds": 32.77247741725296,
+      "sales": 2631,
+      "settings": {
+        "name": "E",
+        "reserve_extractions": 50,
+        "site_lifetime_years": 100
+      },
+      "starts": 57,
+      "status_counts": {
+        "FLOWS": {
+          "NONE_HERE": 15459,
+          "NOT_MODELED": 0,
+          "PRESENT": 2631
+        },
+        "INSTITUTIONS": {
+          "NONE_HERE": 7853,
+          "NOT_MODELED": 0,
+          "PRESENT": 10237
+        },
+        "LOCAL_INSTITUTIONS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "ORBITAL_INFRASTRUCTURE": {
+          "NONE_HERE": 12717,
+          "NOT_MODELED": 0,
+          "PRESENT": 5373
+        },
+        "POPULATIONS": {
+          "NONE_HERE": 15402,
+          "NOT_MODELED": 0,
+          "PRESENT": 2688
+        },
+        "RESIDENT_HEADCOUNT": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "RESIDENT_PRESENCE": {
+          "NONE_HERE": 16790,
+          "NOT_MODELED": 0,
+          "PRESENT": 1300
+        },
+        "SHIPS": {
+          "NONE_HERE": 0,
+          "NOT_MODELED": 18090,
+          "PRESENT": 0
+        },
+        "SURFACE_INFRASTRUCTURE": {
+          "NONE_HERE": 7853,
+          "NOT_MODELED": 0,
+          "PRESENT": 10237
+        }
+      },
+      "untraced_records": []
+    }
+  ],
+  "selector_firewall": {
+    "clean_input": "PASS",
+    "deliberate_hidden_field": "REJECTED",
+    "leak_removed": true,
+    "reason": "selection input schema violation: extra=['hidden_world_field'] missing=[]"
+  },
+  "world_id": "BUILD7-PERMANENT-RUNTIME-20261009-A"
+}

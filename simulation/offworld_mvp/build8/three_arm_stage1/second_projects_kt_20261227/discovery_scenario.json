@@ -1,0 +1,2373 @@
+{
+  "annual_earth_inflow_model_currency": "1000",
+  "cap_provenance": "Prior accepted sweep: four operating events, VOLATILES recoverable 8 at 2 per event; sale cap 4.",
+  "classification": "TEST_ONLY_NONCANON_AUTHORED_SPONSOR_REFILL",
+  "clock": {
+    "end_year": 2226,
+    "start_year": 2026
+  },
+  "coverage": {
+    "bodies": 90,
+    "sponsors": 20
+  },
+  "family_assignment": "On completed paid A1 review, categorical findings; choose greatest (unit_sale_price - unit_opex) * quantity_per_operation, tie authored table order; no hidden values in sponsor view",
+  "governor": null,
+  "material_families": {
+    "METALS": {
+      "accessible": "9",
+      "demand_per_year": "1.5",
+      "earth_supply_fraction": "1",
+      "in_situ": "18",
+      "productive_capacity": "4",
+      "quantity_per_operation": "1.5",
+      "recoverable": "7",
+      "unit_opex": "0.012",
+      "unit_sale_price": "0.075"
+    },
+    "ORGANICS": {
+      "accessible": "10",
+      "demand_per_year": "2",
+      "earth_supply_fraction": "1",
+      "in_situ": "20",
+      "productive_capacity": "5",
+      "quantity_per_operation": "2",
+      "recoverable": "8",
+      "unit_opex": "0.010",
+      "unit_sale_price": "0.040"
+    },
+    "SILICATES": {
+      "accessible": "12",
+      "demand_per_year": "2",
+      "earth_supply_fraction": "1",
+      "in_situ": "24",
+      "productive_capacity": "6",
+      "quantity_per_operation": "2",
+      "recoverable": "9",
+      "unit_opex": "0.008",
+      "unit_sale_price": "0.035"
+    },
+    "VOLATILES": {
+      "accessible": "10",
+      "demand_per_year": "2",
+      "earth_supply_fraction": "1",
+      "in_situ": "20",
+      "productive_capacity": "5",
+      "quantity_per_operation": "2",
+      "recoverable": "8",
+      "unit_opex": "0.010",
+      "unit_sale_price": "0.050"
+    }
+  },
+  "merged_price_file": "precedence_merged_prices.json",
+  "merged_price_sha256": "49fbd0f1015268d24e931b9e1d7083cb8a0cd3f6c02a4942a130d0885695922f",
+  "mission_type": "rendezvous",
+  "names_in_policy": false,
+  "operating_events_available": 4,
+  "organics_placeholder_origin": "Original authored synthetic row retained unchanged; now eligible if study finds the family",
+  "price_multipliers": [
+    "1"
+  ],
+  "refill_rule": "For every owner return routed by existing table to country_treasury, after existing delay, appropriate authored share of actual receipt into that projects sponsor budget using existing appropriation operation. No change to financier or local reinvestment.",
+  "sales_caps": [
+    4
+  ],
+  "size_factor": null,
+  "treasury_return_appropriation_share_levels": [
+    "1"
+  ],
+  "world_id": "BUILD7-PERMANENT-RUNTIME-20261009-A",
+  "sponsor_owner_types": {
+    "NASA": "public_agency",
+    "ESA": "public_agency",
+    "CNES": "public_agency",
+    "DLR": "public_agency",
+    "CSA": "public_agency",
+    "JAXA": "public_agency",
+    "ISRO": "public_agency",
+    "CNSA": "public_agency",
+    "KASA": "public_agency",
+    "UAE Space Agency": "public_agency",
+    "Australian Space Agency": "public_agency",
+    "Roscosmos": "public_agency",
+    "SpaceX": "private_company",
+    "Blue Origin": "private_company",
+    "Axiom": "private_company",
+    "Starlab": "private_company",
+    "Interlune": "private_company",
+    "ispace": "private_company",
+    "Isar Aerospace": "private_company",
+    "LandSpace": "private_company"
+  },
+  "world_family_to_price_family": {
+    "VOLATILES": "VOLATILES",
+    "METALS": "METALS",
+    "SILICATES_ROCK": "SILICATES",
+    "CARBONACEOUS_ORGANICS": "ORGANICS"
+  },
+  "site_life_runs": [
+    {
+      "name": "A0",
+      "site_lifetime_years": 5,
+      "reserve_extractions": null
+    },
+    {
+      "name": "A",
+      "site_lifetime_years": 5,
+      "reserve_extractions": 4
+    },
+    {
+      "name": "B",
+      "site_lifetime_years": 25,
+      "reserve_extractions": 125
+    },
+    {
+      "name": "C",
+      "site_lifetime_years": 100,
+      "reserve_extractions": 125
+    },
+    {
+      "name": "D",
+      "site_lifetime_years": 100,
+      "reserve_extractions": 25
+    },
+    {
+      "name": "E",
+      "site_lifetime_years": 100,
+      "reserve_extractions": 50
+    }
+  ],
+  "reserve_basis": "Null uses original authored family reserves. Otherwise annual quantity times reserve_extractions; preserve original gaps from recoverable to accessible and in situ.",
+  "step6": {
+    "source_step4_commit": "efba1a84d284abd5c6b5f631132c8ff01227d9c2",
+    "source_step5_commit": "b50e6a7b572329fec926df4736ce1e0527131d2f",
+    "max_starts_per_sponsor_per_year": 1,
+    "default_discovery_units_per_operating_year": "0",
+    "default_second_project_cost_share": "1",
+    "discovery_placeholders": {
+      "low": {
+        "units": "0.25",
+        "reason": "One quarter of annual extraction; partial replenishment."
+      },
+      "high": {
+        "units": "1",
+        "reason": "One annual extraction replaced; no true ceiling asserted."
+      }
+    },
+    "funding_rule": "Earmarked receipts and unspent same-body pooled receipts may fund expansions. Ordinary spending consumes untagged pool funds first, then oldest pooled returns. Expansion spends earmarked receipts first, then same-body unspent pooled returns.",
+    "known_deposit_basis": "Exact authored annual-quantity equivalents; reveal on completed study only; all projects share one balance per body/family. Discovery follows each successful operating extraction; no hidden quantities used.",
+    "selection_rule": "Lowest commitment, earliest eligibility, roster index, existing one start per sponsor per year; stable input order for exact ties",
+    "starting_deposit_units_by_run": {
+      "A0": {
+        "AMUN": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "APOPHIS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "ARIEL": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "ARROKOTH": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "ASTEROID_6178": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "ATLAS3I": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "BENNU": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "BORISOV": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "BORRELLY": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "BRAILLE": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "CALLISTO": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "CERES": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "CHARON": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "CHIRON": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "COMET_67P": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "COMET_HALLEY": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "DACTYL": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "DAVIDA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "DEIMOS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "DIDYMOS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "DINKINESH": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "DIONE": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "DONALDJOHANSON": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "ENCELADUS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "ERIS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "EROS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "EUROPA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "EURYBATES": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "GANYMEDE": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "GASPRA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "GONGGONG": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "HARTLEY2": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "HAUMEA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "HYDRA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "HYGIEA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "HYPERION": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "IAPETUS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "IDA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "INTERAMNIA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "IO": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "ITOKAWA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "IXION": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "JUNO": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "KERBEROS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "KLEOPATRA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "LEUCUS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "LUTETIA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "MAKEMAKE": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "MARS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "MATHILDE": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "MERCURY": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "MIMAS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "MIRANDA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "MOON": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "MS4": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "NEREID": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "NIX": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "OBERON": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "ORCUS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "ORUS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "OUMUAMUA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "PALLAS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "PATROCLUS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "PHOBOS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "PHOEBE": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "PLUTO": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "POLYMELE": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "PROTEUS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "PSYCHE": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "QUAOAR": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "RHEA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "RYUGU": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "SALACIA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "SEDNA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "SELAM": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "STEINS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "STYX": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "SWIFTTUTTLE": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "TEMPEL1": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "TETHYS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "THEMIS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "TITAN": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "TITANIA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "TOUTATIS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "TRITON": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "UMBRIEL": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "VARUNA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "VENUS": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "VESTA": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        },
+        "WILD2": {
+          "METALS": "14/3",
+          "ORGANICS": "4",
+          "SILICATES": "9/2",
+          "VOLATILES": "4"
+        }
+      },
+      "C": {
+        "AMUN": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "APOPHIS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "ARIEL": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "ARROKOTH": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "ASTEROID_6178": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "ATLAS3I": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "BENNU": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "BORISOV": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "BORRELLY": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "BRAILLE": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "CALLISTO": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "CERES": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "CHARON": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "CHIRON": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "COMET_67P": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "COMET_HALLEY": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "DACTYL": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "DAVIDA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "DEIMOS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "DIDYMOS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "DINKINESH": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "DIONE": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "DONALDJOHANSON": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "ENCELADUS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "ERIS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "EROS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "EUROPA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "EURYBATES": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "GANYMEDE": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "GASPRA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "GONGGONG": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "HARTLEY2": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "HAUMEA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "HYDRA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "HYGIEA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "HYPERION": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "IAPETUS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "IDA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "INTERAMNIA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "IO": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "ITOKAWA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "IXION": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "JUNO": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "KERBEROS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "KLEOPATRA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "LEUCUS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "LUTETIA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "MAKEMAKE": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "MARS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "MATHILDE": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "MERCURY": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "MIMAS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "MIRANDA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "MOON": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "MS4": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "NEREID": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "NIX": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "OBERON": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "ORCUS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "ORUS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "OUMUAMUA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "PALLAS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "PATROCLUS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "PHOBOS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "PHOEBE": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "PLUTO": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "POLYMELE": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "PROTEUS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "PSYCHE": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "QUAOAR": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "RHEA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "RYUGU": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "SALACIA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "SEDNA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "SELAM": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "STEINS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "STYX": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "SWIFTTUTTLE": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "TEMPEL1": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "TETHYS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "THEMIS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "TITAN": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "TITANIA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "TOUTATIS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "TRITON": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "UMBRIEL": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "VARUNA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "VENUS": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "VESTA": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        },
+        "WILD2": {
+          "METALS": "125",
+          "ORGANICS": "125",
+          "SILICATES": "125",
+          "VOLATILES": "125"
+        }
+      },
+      "D": {
+        "AMUN": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "APOPHIS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "ARIEL": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "ARROKOTH": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "ASTEROID_6178": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "ATLAS3I": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "BENNU": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "BORISOV": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "BORRELLY": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "BRAILLE": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "CALLISTO": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "CERES": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "CHARON": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "CHIRON": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "COMET_67P": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "COMET_HALLEY": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "DACTYL": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "DAVIDA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "DEIMOS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "DIDYMOS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "DINKINESH": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "DIONE": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "DONALDJOHANSON": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "ENCELADUS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "ERIS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "EROS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "EUROPA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "EURYBATES": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "GANYMEDE": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "GASPRA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "GONGGONG": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "HARTLEY2": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "HAUMEA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "HYDRA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "HYGIEA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "HYPERION": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "IAPETUS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "IDA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "INTERAMNIA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "IO": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "ITOKAWA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "IXION": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "JUNO": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "KERBEROS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "KLEOPATRA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "LEUCUS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "LUTETIA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "MAKEMAKE": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "MARS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "MATHILDE": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "MERCURY": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "MIMAS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "MIRANDA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "MOON": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "MS4": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "NEREID": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "NIX": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "OBERON": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "ORCUS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "ORUS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "OUMUAMUA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "PALLAS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "PATROCLUS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "PHOBOS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "PHOEBE": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "PLUTO": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "POLYMELE": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "PROTEUS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "PSYCHE": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "QUAOAR": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "RHEA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "RYUGU": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "SALACIA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "SEDNA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "SELAM": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "STEINS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "STYX": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "SWIFTTUTTLE": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "TEMPEL1": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "TETHYS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "THEMIS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "TITAN": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "TITANIA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "TOUTATIS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "TRITON": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "UMBRIEL": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "VARUNA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "VENUS": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "VESTA": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        },
+        "WILD2": {
+          "METALS": "25",
+          "ORGANICS": "25",
+          "SILICATES": "25",
+          "VOLATILES": "25"
+        }
+      },
+      "E": {
+        "AMUN": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "APOPHIS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "ARIEL": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "ARROKOTH": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "ASTEROID_6178": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "ATLAS3I": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "BENNU": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "BORISOV": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "BORRELLY": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "BRAILLE": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "CALLISTO": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "CERES": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "CHARON": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "CHIRON": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "COMET_67P": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "COMET_HALLEY": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "DACTYL": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "DAVIDA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "DEIMOS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "DIDYMOS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "DINKINESH": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "DIONE": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "DONALDJOHANSON": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "ENCELADUS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "ERIS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "EROS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "EUROPA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "EURYBATES": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "GANYMEDE": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "GASPRA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "GONGGONG": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "HARTLEY2": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "HAUMEA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "HYDRA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "HYGIEA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "HYPERION": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "IAPETUS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "IDA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "INTERAMNIA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "IO": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "ITOKAWA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "IXION": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "JUNO": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "KERBEROS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "KLEOPATRA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "LEUCUS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "LUTETIA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "MAKEMAKE": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "MARS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "MATHILDE": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "MERCURY": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "MIMAS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "MIRANDA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "MOON": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "MS4": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "NEREID": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "NIX": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "OBERON": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "ORCUS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "ORUS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "OUMUAMUA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "PALLAS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "PATROCLUS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "PHOBOS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "PHOEBE": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "PLUTO": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "POLYMELE": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "PROTEUS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "PSYCHE": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "QUAOAR": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "RHEA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "RYUGU": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "SALACIA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "SEDNA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "SELAM": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "STEINS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "STYX": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "SWIFTTUTTLE": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "TEMPEL1": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "TETHYS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "THEMIS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "TITAN": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "TITANIA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "TOUTATIS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "TRITON": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "UMBRIEL": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "VARUNA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "VENUS": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "VESTA": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        },
+        "WILD2": {
+          "METALS": "50",
+          "ORGANICS": "50",
+          "SILICATES": "50",
+          "VOLATILES": "50"
+        }
+      }
+    },
+    "runs": [
+      {
+        "name": "E_R1_K1_G0.5",
+        "source": "E",
+        "second_projects_enabled": true,
+        "local_reinvestment_share": "1",
+        "second_project_cost_share": "1",
+        "discovery_units_per_operating_year": "0.5"
+      },
+      {
+        "name": "D_R1_K1_G0.5",
+        "source": "D",
+        "second_projects_enabled": true,
+        "local_reinvestment_share": "1",
+        "second_project_cost_share": "1",
+        "discovery_units_per_operating_year": "0.5"
+      },
+      {
+        "name": "E_R1_K1_G1",
+        "source": "E",
+        "second_projects_enabled": true,
+        "local_reinvestment_share": "1",
+        "second_project_cost_share": "1",
+        "discovery_units_per_operating_year": "1"
+      },
+      {
+        "name": "D_R1_K1_G1",
+        "source": "D",
+        "second_projects_enabled": true,
+        "local_reinvestment_share": "1",
+        "second_project_cost_share": "1",
+        "discovery_units_per_operating_year": "1"
+      }
+    ],
+    "expected_database_sha256": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde",
+    "recorded_control_sha256": "4df0a020fd3714650129f18d78cbfe7440fa35ecb3e4807873aea993c4656430",
+    "raw_file_limit_bytes": 25000000,
+    "discovery_placeholder_labels": {
+      "0": "no discovery control",
+      "0.25": "low placeholder, one quarter annual quantity per operating year",
+      "0.5": "medium placeholder, half annual quantity per operating year",
+      "1": "full replacement placeholder, one annual quantity per operating year; stress case, run last"
+    }
+  }
+}

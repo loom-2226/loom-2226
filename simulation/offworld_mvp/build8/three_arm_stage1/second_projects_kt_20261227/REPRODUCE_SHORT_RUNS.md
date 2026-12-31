@@ -1,0 +1,8 @@
+# Reproduce four shorter cases
+From repository root, using the same VM and read-only service as REPRODUCE.md (same Python and package versions):
+```
+export PGSERVICEFILE=/home/ubuntu/.config/loom/offworld.pg_service.conf
+CONTINUATION_OUTPUT=short_runs_kt_20261227 /home/ubuntu/worktrees/loom/offworld-runtime-b7/.venv/bin/python -B simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_continuation.py
+ONLY_RUN=A0_R1_K0.5 CONTINUATION_OUTPUT=resume_test_kt_20261227 RESUME_CHECKPOINT=/home/ubuntu/LOOM-output/.stage1_three_arm_20261018/simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/short_runs_kt_20261227/A0_R1_K0.5/checkpoint_2050.pkl /home/ubuntu/worktrees/loom/offworld-runtime-b7/.venv/bin/python -B simulation/offworld_mvp/build8/three_arm_stage1/second_projects_kt_20261227/run_continuation.py
+```
+Use fresh output paths for independent reproduction; do not overwrite committed outputs. Every 10 simulated years the progress log records year, project count, elapsed seconds. Checkpoints at 2050, 2075, 2100, 2125, 2150, 2175, 2200, 2225. Checkpoint files are VM-local private runtime state; do not commit them. Manifest records exact hash and size. Input settings in continuation_scenario.json and original Step 6 input files (manifest_10.json). First failed checkpoint attempt was due to inherited anonymous defaultdict factory; serialized equivalent Decimal zero factory; no economic behavior changed. First failed partial outputs are not committed. Resume test verified all substantive raw outputs exact. See REPORT_SHORT_RUNS.md for timings. Previously recorded Ceres equivalence: 8,798 transactions and 290 primary events, zero mismatch. No lifecycle edits for checkpointing.

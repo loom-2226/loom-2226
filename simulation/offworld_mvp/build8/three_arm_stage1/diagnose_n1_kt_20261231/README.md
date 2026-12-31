@@ -1,0 +1,2 @@
+# Bundle 12 — diagnose N1 collapse
+M7 remains accepted baseline. P0 reproduces N1; P1–P10 are diagnostic ablations only. No model compensation. P1 disables the dependent spin subsystem because population groups do not exist with WF off; other authored switches remain unchanged. P10 scales the five explicit Bundle 11 per-person cost coefficients; the inherited needs basket and physical housing prices remain unchanged. Diagnostic stage fields are observational only. No raw runs in Git.

@@ -1,0 +1,89 @@
+{
+  "attempts": [
+    {
+      "attempt": "discovery_E_full_kt_20261227",
+      "case": "E_R1_K1_G1",
+      "settings": {
+        "discovery_units_per_operating_year": "1",
+        "local_reinvestment_share": "1",
+        "name": "E_R1_K1_G1",
+        "second_project_cost_share": "1",
+        "second_projects_enabled": true,
+        "source": "E"
+      },
+      "run_identity": "27f86cadbfe4b6e31007723c48aea2bc57f1a4d5800295b7d840c615178a68b1",
+      "outcome": "VM_OOM_KILL_DURING_CHECKPOINT",
+      "pid": 695854,
+      "kill_time": "2026-12-27T20:53:17+11:00",
+      "kill_anonymous_rss_kib": 1374492,
+      "elapsed_to_last_year_seconds": "283.556589046",
+      "last_year": 2175,
+      "projects_started_so_far": 1501,
+      "elapsed_wall_from_identity_write_to_kill_seconds": 284.61179423332214,
+      "first_year_logged": 2026,
+      "resume_from": null,
+      "last_complete_checkpoint": "discovery_E_full_kt_20261227/E_R1_K1_G1/checkpoint_2150.pkl",
+      "incomplete_checkpoint_files": [
+        "discovery_E_full_kt_20261227/E_R1_K1_G1/checkpoint_2175.tmp"
+      ]
+    },
+    {
+      "attempt": "discovery_E_full_resume_kt_20261227",
+      "case": "E_R1_K1_G1",
+      "settings": {
+        "discovery_units_per_operating_year": "1",
+        "local_reinvestment_share": "1",
+        "name": "E_R1_K1_G1",
+        "second_project_cost_share": "1",
+        "second_projects_enabled": true,
+        "source": "E"
+      },
+      "run_identity": "27f86cadbfe4b6e31007723c48aea2bc57f1a4d5800295b7d840c615178a68b1",
+      "outcome": "VM_OOM_KILL_DURING_CHECKPOINT",
+      "pid": 697914,
+      "kill_time": "2026-12-27T20:57:28+11:00",
+      "kill_anonymous_rss_kib": 1459040,
+      "elapsed_to_last_year_seconds": "242.274209720",
+      "last_year": 2175,
+      "projects_started_so_far": 1501,
+      "elapsed_wall_from_identity_write_to_kill_seconds": 97.6339271068573,
+      "first_year_logged": 2151,
+      "resume_from": "discovery_E_full_kt_20261227/E_R1_K1_G1/checkpoint_2150.pkl",
+      "last_complete_checkpoint": "discovery_E_full_kt_20261227/E_R1_K1_G1/checkpoint_2150.pkl",
+      "incomplete_checkpoint_files": [
+        "discovery_E_full_resume_kt_20261227/E_R1_K1_G1/checkpoint_2175.tmp"
+      ]
+    },
+    {
+      "attempt": "discovery_D_full_kt_20261227",
+      "case": "D_R1_K1_G1",
+      "settings": {
+        "discovery_units_per_operating_year": "1",
+        "local_reinvestment_share": "1",
+        "name": "D_R1_K1_G1",
+        "second_project_cost_share": "1",
+        "second_projects_enabled": true,
+        "source": "D"
+      },
+      "run_identity": "14cd0a741af45377e2a9c8d8a9f028528bb792c654a8f3c499aa2a319d3fb43c",
+      "outcome": "VM_OOM_KILL_DURING_CHECKPOINT",
+      "pid": 698501,
+      "kill_time": "2026-12-27T21:03:09+11:00",
+      "kill_anonymous_rss_kib": 1462460,
+      "elapsed_to_last_year_seconds": "287.707176095",
+      "last_year": 2175,
+      "projects_started_so_far": 1501,
+      "elapsed_wall_from_identity_write_to_kill_seconds": 289.1788399219513,
+      "first_year_logged": 2026,
+      "resume_from": null,
+      "last_complete_checkpoint": "discovery_D_full_kt_20261227/D_R1_K1_G1/checkpoint_2150.pkl",
+      "incomplete_checkpoint_files": [
+        "discovery_D_full_kt_20261227/D_R1_K1_G1/checkpoint_2175.tmp"
+      ]
+    }
+  ],
+  "matched_E_D_annual_project_counts": 150,
+  "matched_E_resume_annual_project_counts": 25,
+  "partial_not_full_clock": true,
+  "original_database_sha256_after": "e21304e687e63e264edb44f36ff7c68fa3f119307315bce49008711547fa7cde"
+}
