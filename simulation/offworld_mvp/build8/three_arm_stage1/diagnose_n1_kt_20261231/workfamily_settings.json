@@ -1,0 +1,272 @@
+{
+  "classification": "PLACEHOLDER; speculative gravity fertility and all economic coefficients",
+  "baseline": "M7",
+  "execution_authorized": true,
+  "clock": {
+    "start": 2026,
+    "end": 2226
+  },
+  "switches": {
+    "CORRECT": false,
+    "WF": false,
+    "SPIN": false,
+    "LIVING": false,
+    "GRAVITY": false,
+    "FG": false,
+    "OUTPOST": false,
+    "FOOD": false,
+    "RADIATION": false,
+    "LOCAL_BUILD": false,
+    "GENERATIONS": false,
+    "QUALIFIED": false
+  },
+  "worker_to_family": "0.05",
+  "family_workforce_fraction": "0.40",
+  "family_income_saving_share": "0.10",
+  "spin_cost_multiple": "3.0",
+  "spin_investment_share": "0.20",
+  "spin_gravity_g": "1.0",
+  "full_birth_gravity_g": "0.9",
+  "qualified_birth_gravity_g": "0.35",
+  "pressure_target_bar": "1",
+  "temperature_target_K": "293",
+  "equilibrium_temperature_at_1_AU_K": "278",
+  "cost_pressure_per_person": "0.00012",
+  "cost_temperature_per_person": "0.00012",
+  "cost_radiation_per_person": "0.00010",
+  "cost_water_import_surcharge_per_person": "0.00015",
+  "native_housing_gravity_cost": "1",
+  "native_housing_pressure_cost": "1",
+  "native_housing_temperature_cost": "1",
+  "native_housing_radiation_cost": "1",
+  "spin_pressure_bar": "0",
+  "spin_temperature_K": "220",
+  "spin_radiation_multiplier": "1",
+  "water_access_by_class": {
+    "ASTEROID": "0.35",
+    "BINARY_ASTEROID_PRIMARY": "0.35",
+    "CENTAUR": "0.60",
+    "COMET": "0.80",
+    "DWARF_PLANET": "0.60",
+    "INTERSTELLAR_OBJECT": "0.35",
+    "NATURAL_SATELLITE": "0.45",
+    "NEAR_EARTH_ASTEROID": "0.25",
+    "PLANET": "0.35",
+    "TRANS_NEPTUNIAN_OBJECT": "0.65",
+    "TROJAN_ASTEROID": "0.40"
+  },
+  "surface_ice_access_guess": "0.7",
+  "inferred_internal_water_access_guess": "0.4",
+  "default_pressure_bar": "0",
+  "environment_overrides": {
+    "TITAN": {
+      "pressure_bar": "1.45",
+      "temperature_K": "94",
+      "label": "guess",
+      "source": "KT approximate Huygens values; public WSL profile records method, not a scalar"
+    },
+    "VENUS": {
+      "pressure_bar": "1",
+      "temperature_K": "293",
+      "label": "guess",
+      "source": "Canon Atlas cloud habitation; numerical cabin environment is an authored approximation"
+    },
+    "MARS": {
+      "pressure_bar": "0.006",
+      "temperature_K": "210",
+      "label": "guess",
+      "source": "approximate atmosphere and surface thermal mean"
+    },
+    "PLUTO": {
+      "pressure_bar": "0.00001",
+      "label": "guess",
+      "source": "WSL epoch-dependent atmosphere; scalar approximation"
+    },
+    "TRITON": {
+      "pressure_bar": "0.000014",
+      "label": "guess",
+      "source": "approximate tenuous atmosphere"
+    }
+  },
+  "grid": {
+    "P0": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": true,
+      "RADIATION": true,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": true
+    },
+    "P1": {
+      "CORRECT": true,
+      "WF": false,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": true,
+      "RADIATION": true,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": true
+    },
+    "P2": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": false,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": true,
+      "RADIATION": true,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": true
+    },
+    "P3": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": false,
+      "FOOD": true,
+      "RADIATION": true,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": true
+    },
+    "P4": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": false,
+      "RADIATION": true,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": true
+    },
+    "P5": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": true,
+      "RADIATION": false,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": true
+    },
+    "P6": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": true,
+      "RADIATION": true,
+      "LOCAL_BUILD": false,
+      "GENERATIONS": true
+    },
+    "P7": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": true,
+      "RADIATION": true,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": false
+    },
+    "P8": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": true,
+      "RADIATION": true,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": true,
+      "worker_to_family": "0"
+    },
+    "P9": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": true,
+      "RADIATION": true,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": true,
+      "family_workforce_fraction": "1.0"
+    },
+    "P10": {
+      "CORRECT": true,
+      "WF": true,
+      "SPIN": true,
+      "LIVING": true,
+      "GRAVITY": true,
+      "OUTPOST": true,
+      "FOOD": true,
+      "RADIATION": true,
+      "LOCAL_BUILD": true,
+      "GENERATIONS": true,
+      "cost_pressure_per_person": "0.000012",
+      "cost_temperature_per_person": "0.000012",
+      "cost_radiation_per_person": "0.000010",
+      "cost_water_import_surcharge_per_person": "0.000015",
+      "energy_cost_per_person": "0.000005"
+    }
+  },
+  "transfer_scale": "1",
+  "energy_cost_per_person": "0.00005",
+  "living_import_families": [
+    "VOLATILES"
+  ],
+  "life_service_need": "services",
+  "water_service_need": "water",
+  "milestones": [
+    {
+      "switch": "OUTPOST",
+      "year": 2040,
+      "effect": "water_import_multiplier",
+      "value": "0.5"
+    },
+    {
+      "switch": "FOOD",
+      "year": 2070,
+      "effect": "food_import_multiplier",
+      "value": "0.5"
+    },
+    {
+      "switch": "RADIATION",
+      "year": 2070,
+      "effect": "radiation_maintenance_multiplier",
+      "value": "0.5"
+    },
+    {
+      "switch": "LOCAL_BUILD",
+      "year": 2090,
+      "effect": "housing_cost_multiplier",
+      "value": "0.75"
+    },
+    {
+      "switch": "GENERATIONS",
+      "year": 2120,
+      "effect": "qualified_birth_gravity",
+      "value": "0.35"
+    }
+  ],
+  "orbital_speed_reference_km_s": "29.78"
+}

@@ -1,0 +1,3602 @@
+{
+  "AMUN": {
+    "class": "NEAR_EARTH_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "1.6705",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.3",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "243.8221293673541216921704838",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.25",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "APOPHIS": {
+    "class": "NEAR_EARTH_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "0.17",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.3",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "243.8221293673541216921704838",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.25",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "ARIEL": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.027476409199984364",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "578.9",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "19.161836799910745",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "63.50767701879749684297941368",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "ARROKOTH": {
+    "class": "TRANS_NEPTUNIAN_OBJECT",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "300",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "45",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "41.44179318299610237345001866",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.65",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "ASTEROID_6178": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "1.15",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "ATLAS3I": {
+    "class": "INTERSTELLAR_OBJECT",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "0.1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "50",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "39.31513703397204235668694653",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "BENNU": {
+    "class": "NEAR_EARTH_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.000008499702157016",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "0.24222",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.3",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "243.8221293673541216921704838",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.25",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "BORISOV": {
+    "class": "INTERSTELLAR_OBJECT",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "0.1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "50",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "39.31513703397204235668694653",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "BORRELLY": {
+    "class": "COMET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "2.4",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "124.3253795489883071203500560",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.80",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "BRAILLE": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "30",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "CALLISTO": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.126013930822504198",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "2410.3",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "5.208132564777571",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "121.8158446637307745236776834",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "0.5",
+      "label": "guess",
+      "source": "HABITAT_OVERRIDE_PLACEHOLDER: Canon Atlas 343\u2013345 lower radiation; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.4",
+      "label": "guess",
+      "source": "public inferred interior water; extractability coefficient remains a guess"
+    }
+  },
+  "CERES": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.028947397229695390",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "469.7",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.7672305819902916",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "167.1175736611513755832405625",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "CHARON": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.029400045918728840",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "606.0",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "39.401344394494664",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "44.28832706767641334979659125",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "CHIRON": {
+    "class": "CENTAUR",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "83",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "15",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "71.77929134971079293865571874",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.60",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "COMET_67P": {
+    "class": "COMET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.000023365262153425",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "1.7",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "124.3253795489883071203500560",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.80",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "COMET_HALLEY": {
+    "class": "COMET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "5.5",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "124.3253795489883071203500560",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.80",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "DACTYL": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "25",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "DAVIDA": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.021737535042973474",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "135.1635",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "3.1776816184823917",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "155.9515174913364502068878079",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "DEIMOS": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.000261295647706363",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "6.2",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.523577818841092",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "225.2228632079083649062785979",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "DIDYMOS": {
+    "class": "BINARY_ASTEROID_PRIMARY",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "0.5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "DINKINESH": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.000026037271692272",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "0.3595",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "DIONE": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.023654364880084490",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "561.4",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "9.528692521625183",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "90.05921132247762197972037171",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.4",
+      "label": "guess",
+      "source": "public inferred interior water; extractability coefficient remains a guess"
+    }
+  },
+  "DONALDJOHANSON": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "1.9475",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "ENCELADUS": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.011568282823443507",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "252.1",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "9.528692521625183",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "90.05921132247762197972037171",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.4",
+      "label": "guess",
+      "source": "public inferred interior water; extractability coefficient remains a guess"
+    }
+  },
+  "ERIS": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.03",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "400",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "40",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "43.95565947634047271478462027",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.60",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "EROS": {
+    "class": "NEAR_EARTH_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.000641921657308480",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "8.42",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.3",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "243.8221293673541216921704838",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.25",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "EUROPA": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.134062205522220864",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "1560.8",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "5.208132564777571",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "121.8158446637307745236776834",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "3",
+      "label": "guess",
+      "source": "HABITAT_OVERRIDE_PLACEHOLDER: Canon Atlas 375\u2013377 high radiation; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.4",
+      "label": "guess",
+      "source": "public inferred interior water; extractability coefficient remains a guess"
+    }
+  },
+  "EURYBATES": {
+    "class": "TROJAN_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "30",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "5.2",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "121.9110646836770608460852420",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.40",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "GANYMEDE": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.145316849765812133",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "2634.1",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "5.208132564777571",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "121.8158446637307745236776834",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "2",
+      "label": "guess",
+      "source": "HABITAT_OVERRIDE_PLACEHOLDER: Canon Atlas 359\u2013361 radiation-managed; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.4",
+      "label": "guess",
+      "source": "public inferred interior water; extractability coefficient remains a guess"
+    }
+  },
+  "GASPRA": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "6.1",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "GONGGONG": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.03",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "400",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "40",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "43.95565947634047271478462027",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.60",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "HARTLEY2": {
+    "class": "COMET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "0.8",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "124.3253795489883071203500560",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.80",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "HAUMEA": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.03",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "400",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "40",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "43.95565947634047271478462027",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.60",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "HYDRA": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "18.5",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "39.401344394494664",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "44.28832706767641334979659125",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "HYGIEA": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.011044092433875075",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "217.0",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "3.1555987483140533",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "156.4962402764537261456315564",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "HYPERION": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "135.00",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "9.528692521625183",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "90.05921132247762197972037171",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "IAPETUS": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.022776278841710365",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "734.5",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "9.528692521625183",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "90.05921132247762197972037171",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "IDA": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.001095398275659884",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "16.0",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "INTERAMNIA": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "153.1565",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "3.061091737346059",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "158.8936799616841551071301547",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "IO": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.183152743289070719",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "1821.6",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "5.208132564777571",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "121.8158446637307745236776834",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "4",
+      "label": "guess",
+      "source": "HABITAT_OVERRIDE_PLACEHOLDER: Canon Atlas 391\u2013393 extreme radiation; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "ITOKAWA": {
+    "class": "NEAR_EARTH_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.000007865579604237",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "0.165",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.3",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "243.8221293673541216921704838",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.25",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "IXION": {
+    "class": "TRANS_NEPTUNIAN_OBJECT",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "300",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "45",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "41.44179318299610237345001866",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.65",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "JUNO": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.012882423123251559",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "123.298",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.671292909840341",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "197.0",
+      "label": "evidence",
+      "source": "WSL SURFACE_BRIGHTNESS_TEMPERATURE_MEDIAN"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "KERBEROS": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.003144240701000160",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "6.0",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "39.401344394494664",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "44.28832706767641334979659125",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "KLEOPATRA": {
+    "class": "BINARY_ASTEROID_PRIMARY",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "0.5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "2.796682991350997",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "166.2352708461494794069885261",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "LEUCUS": {
+    "class": "TROJAN_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "17.0775",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "5.2",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "121.9110646836770608460852420",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.40",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "LUTETIA": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.004816152376163976",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "49.0",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.433706144112426",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "178.2012420269512360773804995",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "MAKEMAKE": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.03",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "400",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "40",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "43.95565947634047271478462027",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.60",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "MARS": {
+    "class": "PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.380136565644675799",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "3389.5",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.523577818841092",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "210",
+      "label": "guess",
+      "source": "approximate atmosphere and surface thermal mean"
+    },
+    "pressure_bar": {
+      "value": "0.006",
+      "label": "guess",
+      "source": "approximate atmosphere and surface thermal mean"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "MATHILDE": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.001008070005081773",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "26.4",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "MERCURY": {
+    "class": "PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.377448586909468985",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "2439.7",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "0.3870982161010872",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "446.8216530709147036314075951",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "MIMAS": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.006497299309027856",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "198.2",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "9.528692521625183",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "90.05921132247762197972037171",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.4",
+      "label": "guess",
+      "source": "public inferred interior water; extractability coefficient remains a guess"
+    }
+  },
+  "MIRANDA": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.008069458629462880",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "235.8",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "19.161836799910745",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "63.50767701879749684297941368",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "MOON": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.165624231577317643",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "1737.4",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.0003994874091884",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "277.9444878818634133365074838",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "MS4": {
+    "class": "TRANS_NEPTUNIAN_OBJECT",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "300",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "45",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "41.44179318299610237345001866",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.65",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "NEREID": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.007268565393545094",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "170.0",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "30.23994737765204",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "50.55385522384679366348161285",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "NIX": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "18.0",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "39.401344394494664",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "44.28832706767641334979659125",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "OBERON": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.033842204632127930",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "761.4",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "19.161836799910745",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "63.50767701879749684297941368",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "ORCUS": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.03",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "400",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "40",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "43.95565947634047271478462027",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.60",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "ORUS": {
+    "class": "TROJAN_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "25.405",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "5.2",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "121.9110646836770608460852420",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.40",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "OUMUAMUA": {
+    "class": "INTERSTELLAR_OBJECT",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "0.1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "50",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "39.31513703397204235668694653",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "PALLAS": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.022250277474341391",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "256.0",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.771981506740478",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "166.9743000675233303544255585",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "PATROCLUS": {
+    "class": "BINARY_ASTEROID_PRIMARY",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "0.5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "PHOBOS": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.000570983081773507",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "11.27",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.523577818841092",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "225.2228632079083649062785979",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "PHOEBE": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.004971703725246704",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "106.5",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "9.528692521625183",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "90.05921132247762197972037171",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "PLUTO": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.062799119296768949",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "1188.3",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "39.401344394494664",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "44.28832706767641334979659125",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0.00001",
+      "label": "guess",
+      "source": "WSL epoch-dependent atmosphere; scalar approximation"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.4",
+      "label": "guess",
+      "source": "public inferred interior water; extractability coefficient remains a guess"
+    }
+  },
+  "POLYMELE": {
+    "class": "TROJAN_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "10.5375",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "5.2",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "121.9110646836770608460852420",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.40",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "PROTEUS": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.007769266384593739",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "210.0",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "30.23994737765204",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "50.55385522384679366348161285",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "PSYCHE": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.012218386763695123",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "113.0",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.91920188406173",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "162.7094325934286087626089735",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "QUAOAR": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.03",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "400",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "40",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "43.95565947634047271478462027",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.60",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "RHEA": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.026907385356849912",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "763.8",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "9.528692521625183",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "90.05921132247762197972037171",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "RYUGU": {
+    "class": "NEAR_EARTH_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.000015242091034228",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "0.448",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.3",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "243.8221293673541216921704838",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.25",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "SALACIA": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.03",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "400",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "40",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "43.95565947634047271478462027",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.60",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "SEDNA": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.03",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "400",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "40",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "43.95565947634047271478462027",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.60",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "SELAM": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "25",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "STEINS": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "2.58",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.7",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "169.1854122071513106011528885",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "STYX": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "5.2",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "39.401344394494664",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "44.28832706767641334979659125",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.45",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "SWIFTTUTTLE": {
+    "class": "COMET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "13",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "124.3253795489883071203500560",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.80",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "TEMPEL1": {
+    "class": "COMET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "3.0",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "124.3253795489883071203500560",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.80",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "TETHYS": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.014898046865078866",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "531.1",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "9.528692521625183",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "90.05921132247762197972037171",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "THEMIS": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "99",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "3.133094674795231",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "157.0572672896695267850060554",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "TITAN": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.138105963362793776",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "2574.7",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "9.528692521625183",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "94",
+      "label": "guess",
+      "source": "KT approximate Huygens values; public WSL profile records method, not a scalar"
+    },
+    "pressure_bar": {
+      "value": "1.45",
+      "label": "guess",
+      "source": "KT approximate Huygens values; public WSL profile records method, not a scalar"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.4",
+      "label": "guess",
+      "source": "public inferred interior water; extractability coefficient remains a guess"
+    }
+  },
+  "TITANIA": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.037389620090423280",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "788.9",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "19.161836799910745",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "63.50767701879749684297941368",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "TOUTATIS": {
+    "class": "NEAR_EARTH_ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "2.7",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "1.3",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "243.8221293673541216921704838",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.25",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "TRITON": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.079475545852670215",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "1353.4",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "30.23994737765204",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "50.55385522384679366348161285",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0.000014",
+      "label": "guess",
+      "source": "approximate tenuous atmosphere"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.4",
+      "label": "guess",
+      "source": "public inferred interior water; extractability coefficient remains a guess"
+    }
+  },
+  "UMBRIEL": {
+    "class": "NATURAL_SATELLITE",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.024309204408471304",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "584.7",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "19.161836799910745",
+      "label": "evidence",
+      "source": "PUBLIC_PARENT_ORBIT"
+    },
+    "temperature_K": {
+      "value": "63.50767701879749684297941368",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "VARUNA": {
+    "class": "DWARF_PLANET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.03",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "450.0",
+      "label": "evidence",
+      "source": "PUBLIC_SCIENCE_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "40",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "43.95565947634047271478462027",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.7",
+      "label": "guess",
+      "source": "public ice evidence; extractability coefficient remains a guess"
+    }
+  },
+  "VENUS": {
+    "class": "PLANET",
+    "environment": "cloud aerostat",
+    "environment_label": "canon",
+    "gravity_g": {
+      "value": "0.904",
+      "label": "guess",
+      "source": "HABITAT_OVERRIDE_PLACEHOLDER: Canon I 2879\u20132882 cloud gravity; temperature and pressure PLACEHOLDER cloud layer, not surface"
+    },
+    "radius_km": {
+      "value": "6051.8",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "0.7233419196890942",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "293",
+      "label": "guess",
+      "source": "Canon Atlas cloud habitation; numerical cabin environment is an authored approximation"
+    },
+    "pressure_bar": {
+      "value": "1",
+      "label": "guess",
+      "source": "Canon Atlas cloud habitation; numerical cabin environment is an authored approximation"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "VESTA": {
+    "class": "ASTEROID",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.025544883873294389",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "radius_km": {
+      "value": "262.7",
+      "label": "evidence",
+      "source": "PUBLIC_DB_GM_RADIUS"
+    },
+    "r_AU": {
+      "value": "2.3616999973236608",
+      "label": "evidence",
+      "source": "PUBLIC_CATALOG"
+    },
+    "temperature_K": {
+      "value": "180.8974443543003334590855261",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.35",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  },
+  "WILD2": {
+    "class": "COMET",
+    "environment": "sealed habitat; exterior thermal placeholder",
+    "environment_label": "guess",
+    "gravity_g": {
+      "value": "0.01",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "radius_km": {
+      "value": "2.0",
+      "label": "evidence",
+      "source": "PUBLIC_RECONCILED_CANDIDATE_RADIUS"
+    },
+    "r_AU": {
+      "value": "5",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER"
+    },
+    "temperature_K": {
+      "value": "124.3253795489883071203500560",
+      "label": "guess",
+      "source": "radiative equilibrium approximation; not surface climate"
+    },
+    "pressure_bar": {
+      "value": "0",
+      "label": "guess",
+      "source": "vacuum fallback; unknown atmosphere is not a measurement"
+    },
+    "radiation": {
+      "value": "1",
+      "label": "guess",
+      "source": "CLASS_DEFAULT_PLACEHOLDER; burden coefficient, not dose"
+    },
+    "water_access": {
+      "value": "0.80",
+      "label": "guess",
+      "source": "class prior; no demonstrated extractable reserve"
+    }
+  }
+}

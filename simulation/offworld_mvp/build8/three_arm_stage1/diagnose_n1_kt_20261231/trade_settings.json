@@ -1,0 +1,21 @@
+{
+  "classification": "PLACEHOLDER",
+  "TR": false,
+  "SI": false,
+  "household_trade_share": "0.50",
+  "idle_investment_share": "0.25",
+  "rent_rate": "0.02",
+  "return_household_share": "0.50",
+  "quantity_quantum": "0.000000000001",
+  "household_families": ["METALS","ORGANICS","SILICATES","VOLATILES"],
+  "construction_families": ["METALS","SILICATES"],
+  "disk_minimum_free_bytes": 1200000000,
+  "grid": {
+    "M0": {"LR":false,"TR":false,"SI":false,"CX":true},
+    "M7": {"LR":true,"TR":true,"SI":true,"CX":true},
+    "M4": {"LR":true,"TR":true,"SI":false,"CX":true},
+    "M5": {"LR":true,"TR":false,"SI":true,"CX":true},
+    "M6": {"LR":false,"TR":true,"SI":true,"CX":true},
+    "M8": {"LR":true,"TR":true,"SI":true,"CX":false}
+  }
+}
